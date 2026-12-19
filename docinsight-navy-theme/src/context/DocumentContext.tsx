@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { sampleDocuments } from "../data/sampleData";
 import type { DocumentRecord } from "../types";
 
@@ -26,22 +26,28 @@ export function DocumentProvider({ children }: { children: ReactNode }) {
   const [selectedId, setSelectedId] = useState<string | null>(documents[0]?.id ?? null);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(documents));
+    const savedDocuments = documents.map(({ file: _file, ...document }) => document);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(savedDocuments));
   }, [documents]);
+
+  const addDocument = useCallback((document: DocumentRecord) => {
+    setDocuments((current) => [document, ...current]);
+    setSelectedId(document.id);
+  }, []);
+  const updateDocument = useCallback((id: string, updates: Partial<DocumentRecord>) => {
+    setDocuments((current) => current.map((doc) => doc.id === id ? { ...doc, ...updates } : doc));
+  }, []);
+  const selectDocument = useCallback((id: string) => setSelectedId(id), []);
+  const clearSelection = useCallback(() => setSelectedId(null), []);
 
   const value = useMemo<DocumentContextValue>(() => ({
     documents,
     selectedDocument: documents.find((doc) => doc.id === selectedId) ?? null,
-    addDocument: (document) => {
-      setDocuments((current) => [document, ...current]);
-      setSelectedId(document.id);
-    },
-    updateDocument: (id, updates) => setDocuments((current) =>
-      current.map((doc) => doc.id === id ? { ...doc, ...updates } : doc)
-    ),
-    selectDocument: setSelectedId,
-    clearSelection: () => setSelectedId(null)
-  }), [documents, selectedId]);
+    addDocument,
+    updateDocument,
+    selectDocument,
+    clearSelection
+  }), [addDocument, clearSelection, documents, selectedId, selectDocument, updateDocument]);
 
   return <DocumentContext.Provider value={value}>{children}</DocumentContext.Provider>;
 }

@@ -29,7 +29,7 @@ export default function Analysis() {
           <div className="analysis-main">
             <section className="content-card">
               <div className="card-heading"><div><h2><ScanText size={18} /> Extracted text</h2><p>OCR text output, organized by document page</p></div><button className="button button-outline button-small" onClick={copyText}><Copy size={14} /> Copy text</button></div>
-              <pre className="extracted-text">{text.replaceAll("\\n", "\n")}</pre>
+              <pre className="extracted-text">{text.replace(/\\n/g, "\n")}</pre>
             </section>
             <section className="content-card model-card">
               <div className="card-heading"><div><h2><BrainCircuit size={18} /> LayoutLMv3 processing</h2><p>Multimodal document understanding</p></div><span className="model-tag">CORE MODEL</span></div>

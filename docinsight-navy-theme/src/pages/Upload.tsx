@@ -35,7 +35,7 @@ export default function Upload() {
     const record: DocumentRecord = {
       id: `DOC-${Date.now()}`, name: title.trim() ? `${title.trim()}${file.name.match(/\.[^.]+$/)?.[0] ?? ""}` : file.name,
       type: kind, size: file.size, uploadedAt: new Date().toISOString(), status: "Processing", pages: 1,
-      previewUrl: file.type.startsWith("image/") ? URL.createObjectURL(file) : undefined
+      file
     };
     addDocument(record);
     window.setTimeout(() => navigate("/analysis"), 650);

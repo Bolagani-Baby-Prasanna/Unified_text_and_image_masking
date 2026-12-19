@@ -11,7 +11,7 @@ export interface DocumentRecord {
   pages: number;
   extractedText?: string;
   summary?: string;
-  previewUrl?: string;
+  file?: File;
 }
 
 export interface ChatMessage {
