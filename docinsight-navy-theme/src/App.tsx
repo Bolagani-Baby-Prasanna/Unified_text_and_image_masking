@@ -7,6 +7,7 @@ import Analysis from "./pages/Analysis";
 import Summary from "./pages/Summary";
 import Questions from "./pages/Questions";
 import Library from "./pages/Library";
+import DocumentPreview from "./pages/DocumentPreview";
 
 export default function App() {
   const location = useLocation();
@@ -17,6 +18,7 @@ export default function App() {
     <Route path="/summary" element={<Summary />} />
     <Route path="/questions" element={<Questions />} />
     <Route path="/library" element={<Library />} />
+    <Route path="/preview" element={<DocumentPreview />} />
     <Route path="*" element={<Navigate to="/" replace />} />
   </Routes></main><footer className="app-footer"><span>© 2026 DocInsight AI</span><span>Multimodal Document Understanding <i /> Demonstration frontend</span></footer></div></div>;
 }

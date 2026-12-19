@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
 import {
-  BrainCircuit, ChevronLeft, FileText, FolderOpen, LayoutDashboard,
+  BrainCircuit, ChevronLeft, FileSearch, FileText, FolderOpen, LayoutDashboard,
   MessageCircleQuestion, NotebookText, Settings2, UploadCloud
 } from "lucide-react";
 
@@ -8,6 +8,7 @@ const links = [
   { to: "/", label: "Dashboard", icon: LayoutDashboard, end: true },
   { to: "/upload", label: "Upload document", icon: UploadCloud },
   { to: "/analysis", label: "Document analysis", icon: FileText },
+  { to: "/preview", label: "Document Preview", icon: FileSearch },
   { to: "/summary", label: "AI summary", icon: NotebookText },
   { to: "/questions", label: "Ask questions", icon: MessageCircleQuestion },
   { to: "/library", label: "Document library", icon: FolderOpen },

@@ -5,9 +5,10 @@ export const sampleDocuments: DocumentRecord[] = [
     id: "DOC-1025",
     name: "invoice_sample.pdf",
     type: "Invoice",
+    mimeType: "application/pdf",
     size: 248000,
     uploadedAt: new Date(Date.now() - 1000 * 60 * 35).toISOString(),
-    status: "Completed",
+    status: "completed",
     pages: 2,
     extractedText:
       "INVOICE\\nInvoice Number: INV-1025\\nDate: 12/12/2026\\nCustomer: John Smith\\nBilling Address: 18 Lake View Road\\nDescription: Consulting services\\nSubtotal: ₹14,000\\nTax: ₹1,400\\nTotal Amount: ₹15,400\\nPayment Terms: Due within 15 days.",
@@ -18,9 +19,10 @@ export const sampleDocuments: DocumentRecord[] = [
     id: "DOC-1024",
     name: "receipt_december.jpg",
     type: "Receipt",
+    mimeType: "image/jpeg",
     size: 182000,
     uploadedAt: new Date(Date.now() - 1000 * 60 * 60 * 5).toISOString(),
-    status: "Completed",
+    status: "completed",
     pages: 1,
     extractedText:
       "PAYMENT RECEIPT\\nReceipt No: RC-204\\nDate: 10/12/2026\\nPaid by: A. Kumar\\nAmount: ₹2,450\\nPayment Method: UPI",
@@ -31,9 +33,10 @@ export const sampleDocuments: DocumentRecord[] = [
     id: "DOC-1023",
     name: "project_report.pdf",
     type: "Report",
+    mimeType: "application/pdf",
     size: 524000,
     uploadedAt: new Date(Date.now() - 1000 * 60 * 60 * 24).toISOString(),
-    status: "Processing",
+    status: "processing",
     pages: 5
   }
 ];
