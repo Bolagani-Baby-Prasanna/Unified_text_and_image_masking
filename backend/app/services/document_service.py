@@ -17,6 +17,7 @@ from app.config import get_settings
 from app.models.documents import (
     ANALYSIS_RESULTS_COLLECTION,
     CONVERSATIONS_COLLECTION,
+    DOCUMENT_TEXT_CHUNKS_COLLECTION,
     DOCUMENTS_COLLECTION,
     METADATA_COLLECTION,
     PROCESSING_STATUS_COLLECTION,
@@ -249,6 +250,7 @@ async def delete_document(database: AsyncDatabase, document_id: str) -> None:
         await database[ANALYSIS_RESULTS_COLLECTION].delete_many({"document_id": document_id})
         await database[SUMMARIES_COLLECTION].delete_many({"document_id": document_id})
         await database[CONVERSATIONS_COLLECTION].delete_many({"document_id": document_id})
+        await database[DOCUMENT_TEXT_CHUNKS_COLLECTION].delete_many({"document_id": document_id})
         path.unlink(missing_ok=True)
     except (OSError, PyMongoError) as exc:
         logger.exception("Could not delete document %s", document_id)
