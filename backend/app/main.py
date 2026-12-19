@@ -6,7 +6,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pymongo.errors import PyMongoError
 
-from app.api.routes import documents, health
+from app.api.routes import documents, health, questions
 from app.config import get_settings
 from app.database import connect_database
 
@@ -51,3 +51,4 @@ app.add_middleware(
 )
 app.include_router(health.router, prefix="/api/v1", tags=["health"])
 app.include_router(documents.router, prefix="/api/v1")
+app.include_router(questions.router, prefix="/api/v1")
