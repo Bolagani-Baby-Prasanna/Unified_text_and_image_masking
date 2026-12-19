@@ -1,17 +1,33 @@
-export type DocumentStatus = "Uploaded" | "Processing" | "Completed" | "Failed";
+export type DocumentStatus = "uploaded" | "processing" | "completed" | "failed";
 export type DocumentKind = "Invoice" | "Receipt" | "Form" | "Resume" | "Report" | "Other";
 
 export interface DocumentRecord {
   id: string;
   name: string;
   type: DocumentKind;
+  mimeType: string;
   size: number;
   uploadedAt: string;
   status: DocumentStatus;
   pages: number;
   extractedText?: string;
   summary?: string;
-  file?: File;
+}
+
+export interface DocumentMetadata {
+  documentId: string;
+  originalFilename: string;
+  extension: string;
+  mimeType: string;
+  width: number | null;
+  height: number | null;
+  pages: number;
+}
+
+export interface ProcessingStatus {
+  documentId: string;
+  status: DocumentStatus;
+  updatedAt: string;
 }
 
 export interface ChatMessage {

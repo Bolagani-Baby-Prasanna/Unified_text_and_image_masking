@@ -9,15 +9,16 @@ import pdfWorkerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import PageHeader from "../components/PageHeader";
 import StatusBadge from "../components/StatusBadge";
 import { useDocuments } from "../context/DocumentContext";
+import { getDocumentFile, getDocumentFileUrl } from "../services/api";
+import type { DocumentRecord } from "../types";
 
 type FitMode = "width" | "page" | "manual";
 type PreviewKind = "pdf" | "image";
 
-function getPreviewKind(file: File): PreviewKind | null {
-  const extension = file.name.split(".").pop()?.toLowerCase();
-  if (extension === "pdf" && (!file.type || file.type === "application/pdf" || file.type === "application/octet-stream")) return "pdf";
-  if (["jpg", "jpeg", "png"].includes(extension ?? "") &&
-    (!file.type || file.type === "application/octet-stream" || file.type.startsWith("image/"))) return "image";
+function getPreviewKind(document: DocumentRecord): PreviewKind | null {
+  const extension = document.name.split(".").pop()?.toLowerCase();
+  if (document.mimeType === "application/pdf" || extension === "pdf") return "pdf";
+  if (document.mimeType.startsWith("image/") || ["jpg", "jpeg", "png"].includes(extension ?? "")) return "image";
   return null;
 }
 
@@ -113,12 +114,13 @@ function PdfPage({ pdf, pageNumber, fitMode, zoom, viewerWidth, viewerHeight, pa
 }
 
 export default function DocumentPreview() {
-  const { selectedDocument, updateDocument } = useDocuments();
-  const doc = selectedDocument?.file ? selectedDocument : null;
+  const { selectedDocument } = useDocuments();
+  const doc = selectedDocument;
   const viewerCardRef = useRef<HTMLDivElement>(null);
   const viewerRef = useRef<HTMLDivElement>(null);
   const pageRefs = useRef(new Map<number, HTMLDivElement>());
   const [objectUrl, setObjectUrl] = useState("");
+  const [fileBlob, setFileBlob] = useState<Blob | null>(null);
   const [pdf, setPdf] = useState<PDFDocumentProxy | null>(null);
   const [pageCount, setPageCount] = useState(0);
   const [currentPage, setCurrentPage] = useState(1);
@@ -128,19 +130,29 @@ export default function DocumentPreview() {
   const [zoom, setZoom] = useState(1);
   const [viewerError, setViewerError] = useState("");
   const [isFullscreen, setIsFullscreen] = useState(false);
-  const previewKind = doc?.file ? getPreviewKind(doc.file) : null;
-  const file = doc?.file;
+  const previewKind = doc ? getPreviewKind(doc) : null;
   const documentId = doc?.id;
 
   useEffect(() => {
-    if (!doc?.file) {
-      setObjectUrl("");
-      return;
-    }
-    const url = URL.createObjectURL(doc.file);
-    setObjectUrl(url);
-    return () => URL.revokeObjectURL(url);
-  }, [doc?.file]);
+    setFileBlob(null);
+    setObjectUrl("");
+    setViewerError("");
+    if (!documentId) return;
+    let active = true;
+    let url: string | null = null;
+    void getDocumentFile(documentId).then((blob) => {
+      if (!active) return;
+      url = URL.createObjectURL(blob);
+      setFileBlob(blob);
+      setObjectUrl(url);
+    }).catch((error: unknown) => {
+      if (active) setViewerError(`The document file could not be loaded. ${getErrorMessage(error)}`);
+    });
+    return () => {
+      active = false;
+      if (url) URL.revokeObjectURL(url);
+    };
+  }, [documentId]);
 
   useEffect(() => {
     setPdf(null);
@@ -149,15 +161,15 @@ export default function DocumentPreview() {
     setViewerError("");
     setFitMode("width");
     setZoom(1);
-    const selectedFile = file;
     const selectedId = documentId;
-    if (!selectedFile || !selectedId || previewKind !== "pdf") return;
+    const selectedBlob = fileBlob;
+    if (!selectedBlob || !selectedId || previewKind !== "pdf") return;
 
     let cancelled = false;
     let loadingTask: PDFDocumentLoadingTask | undefined;
-    async function loadPdf(fileToLoad: File, idToUpdate: string) {
+    async function loadPdf(blobToLoad: Blob) {
       try {
-        const data = await fileToLoad.arrayBuffer();
+        const data = await blobToLoad.arrayBuffer();
         if (cancelled) return;
         const pdfjs = await import("pdfjs-dist");
         pdfjs.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
@@ -169,17 +181,16 @@ export default function DocumentPreview() {
         }
         setPdf(loadedPdf);
         setPageCount(loadedPdf.numPages);
-        updateDocument(idToUpdate, { pages: loadedPdf.numPages });
       } catch (error) {
         if (!cancelled) setViewerError(`This PDF could not be opened. ${getErrorMessage(error)}`);
       }
     }
-    void loadPdf(selectedFile, selectedId);
+    void loadPdf(selectedBlob);
     return () => {
       cancelled = true;
       void loadingTask?.destroy();
     };
-  }, [documentId, file, previewKind, updateDocument]);
+  }, [documentId, fileBlob, previewKind]);
 
   useEffect(() => {
     const viewer = viewerRef.current;
@@ -192,7 +203,7 @@ export default function DocumentPreview() {
     setViewerWidth(viewer.clientWidth);
     setViewerHeight(viewer.clientHeight);
     return () => resizeObserver.disconnect();
-  }, [doc, previewKind]);
+  }, [documentId, previewKind]);
 
   useEffect(() => {
     function onFullscreenChange() {
@@ -257,13 +268,13 @@ export default function DocumentPreview() {
         eyebrow="DOCUMENT WORKSPACE"
         title="Document Preview"
         description="Inspect the original file and review its available document details."
-        action={<a className="button button-outline" href={objectUrl} download={doc.file?.name}><Download size={16} /> Download</a>}
+        action={<a className="button button-outline" href={getDocumentFileUrl(doc.id)} download={doc.name}><Download size={16} /> Download</a>}
       />
       <div className="preview-document-heading">
         <div className="preview-file-icon">{previewKind === "image" ? <ImageIcon size={20} /> : <FileText size={20} />}</div>
         <div className="preview-file-copy">
           <strong title={doc.name}>{doc.name}</strong>
-          <span>{doc.file?.name.split(".").pop()?.toUpperCase()} · {formatFileSize(doc.size)}{pageCount ? ` · ${pageCount} page${pageCount === 1 ? "" : "s"}` : ""}</span>
+          <span>{doc.mimeType.split("/").pop()?.toUpperCase()} · {formatFileSize(doc.size)}{(pageCount || doc.pages) ? ` · ${pageCount || doc.pages} page${(pageCount || doc.pages) === 1 ? "" : "s"}` : ""}</span>
         </div>
       </div>
 
@@ -274,8 +285,8 @@ export default function DocumentPreview() {
               <>
                 <div className="preview-page-controls">
                   <button className="preview-control-button" aria-label="Previous page" disabled={currentPage <= 1} onClick={() => navigatePage(currentPage - 1)}><ArrowLeft size={16} /></button>
-                  <span><strong>{currentPage}</strong><i />{pageCount || "—"}</span>
-                  <button className="preview-control-button" aria-label="Next page" disabled={currentPage >= pageCount} onClick={() => navigatePage(currentPage + 1)}><ArrowRight size={16} /></button>
+                  <span><strong>{currentPage}</strong><i />{pageCount || doc.pages || "—"}</span>
+                  <button className="preview-control-button" aria-label="Next page" disabled={currentPage >= (pageCount || doc.pages)} onClick={() => navigatePage(currentPage + 1)}><ArrowRight size={16} /></button>
                 </div>
                 <div className="preview-zoom-controls">
                   <button className="preview-control-button" aria-label="Zoom out" disabled={zoom <= 0.4 && fitMode === "manual"} onClick={() => changeZoom(-0.2)}><Minus size={15} /></button>
@@ -324,6 +335,7 @@ export default function DocumentPreview() {
               </div>
             )}
             {previewKind === "pdf" && !pdf && !viewerError && <div className="preview-loading"><span className="button-spinner" /> Loading PDF pages…</div>}
+            {previewKind === "image" && !objectUrl && !viewerError && <div className="preview-loading"><span className="button-spinner" /> Loading document…</div>}
             {previewKind === "image" && objectUrl && (
               <div className="image-preview-stage">
                 <img
@@ -331,7 +343,6 @@ export default function DocumentPreview() {
                   alt={doc.name}
                   className={fitMode === "page" ? "image-fit-page" : fitMode === "width" ? "image-fit-width" : "image-fit-manual"}
                   style={fitMode === "manual" ? { width: `${zoom * 100}%` } : undefined}
-                  onLoad={() => updateDocument(doc.id, { pages: 1 })}
                   onError={() => setViewerError("This image could not be displayed. It may be damaged or use an unsupported encoding.")}
                 />
               </div>
@@ -344,9 +355,9 @@ export default function DocumentPreview() {
           <section className="content-card preview-info-card">
             <h2 className="panel-title">Document information</h2>
             <div className="preview-info-name"><div className="file-icon"><FileText size={17} /></div><div><strong title={doc.name}>{doc.name}</strong><small>{doc.type} document</small></div></div>
-            <div className="detail-row"><span>File type</span><strong>{doc.file?.name.split(".").pop()?.toUpperCase() ?? "—"}</strong></div>
+            <div className="detail-row"><span>File type</span><strong>{doc.mimeType.split("/").pop()?.toUpperCase() ?? "—"}</strong></div>
             <div className="detail-row"><span>File size</span><strong>{formatFileSize(doc.size)}</strong></div>
-            <div className="detail-row"><span>Pages</span><strong>{pageCount || (previewKind === "image" ? 1 : "Loading…")}</strong></div>
+            <div className="detail-row"><span>Pages</span><strong>{pageCount || doc.pages || "—"}</strong></div>
             <div className="detail-row"><span>Uploaded</span><strong>{new Date(doc.uploadedAt).toLocaleDateString()}</strong></div>
             <div className="preview-status-row"><span>Processing status</span><StatusBadge status={doc.status} /></div>
           </section>
@@ -358,7 +369,7 @@ export default function DocumentPreview() {
           </section>
           <section className="content-card preview-analysis-card">
             <div className="preview-analysis-heading"><Sparkles size={17} /><h2 className="panel-title">AI analysis</h2></div>
-            <p>{doc.status === "Completed" ? "Analysis completed for this document." : doc.status === "Failed" ? "Analysis failed for this document." : doc.status === "Processing" ? "Analysis is currently processing." : "Analysis has not started yet."}</p>
+            <p>{doc.status === "completed" ? "Analysis completed for this document." : doc.status === "failed" ? "Analysis failed for this document." : doc.status === "processing" ? "Analysis is currently processing." : "Analysis has not started yet."}</p>
             <Link to="/analysis" className="button button-primary preview-analyze-button"><Sparkles size={15} /> Analyze Document</Link>
           </section>
         </aside>
