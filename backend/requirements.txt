@@ -1,0 +1,14 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+pydantic-settings>=2.7,<3
+pymongo>=4.11,<5
+dnspython>=2.7,<3
+python-multipart>=0.0.20
+python-dotenv>=1.0,<2
+aiofiles>=24.1,<26
+PyMuPDF>=1.25,<2
+Pillow>=11,<13
+pytesseract>=0.3.13,<1
+opencv-python-headless>=4.10,<5
+pytest>=8.3,<9
+httpx>=0.28,<1
