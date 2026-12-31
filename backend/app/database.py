@@ -7,6 +7,7 @@ from pymongo.errors import PyMongoError
 from app.models.documents import (
     ANALYSIS_RESULTS_COLLECTION,
     CONVERSATIONS_COLLECTION,
+    DOCUMENT_TEXT_CHUNKS_COLLECTION,
     DOCUMENTS_COLLECTION,
     METADATA_COLLECTION,
     PROCESSING_STATUS_COLLECTION,
@@ -38,3 +39,10 @@ async def ensure_indexes(database: AsyncDatabase) -> None:
     await database[ANALYSIS_RESULTS_COLLECTION].create_index("document_id")
     await database[SUMMARIES_COLLECTION].create_index("document_id")
     await database[CONVERSATIONS_COLLECTION].create_index("document_id")
+    await database[CONVERSATIONS_COLLECTION].create_index(
+        [("document_id", ASCENDING), ("updated_at", DESCENDING)],
+        unique=True,
+    )
+    await database[DOCUMENT_TEXT_CHUNKS_COLLECTION].create_index(
+        [("document_id", ASCENDING), ("page_number", ASCENDING), ("chunk_index", ASCENDING)]
+    )

@@ -13,14 +13,28 @@ from app.api.dependencies import get_database
 from app.config import Settings
 from app.main import app
 from app.services import document_service
+from app.api.routes.questions import get_answer_provider
+from app.services.answer_provider import AnswerProvider, AnswerProviderError
+from app.services.retrieval_service import retrieve_relevant_chunks
+from app.utils.document_text import chunk_pages, ExtractedPage
 
 
 class FakeCursor:
     def __init__(self, records: list[dict[str, Any]]) -> None:
         self.records = records
 
-    def sort(self, key: str, direction: int) -> "FakeCursor":
-        self.records.sort(key=lambda record: record[key], reverse=direction < 0)
+    def sort(self, key: str | list[tuple[str, int]], direction: int | None = None) -> "FakeCursor":
+        if isinstance(key, list):
+            for sort_key, sort_direction in reversed(key):
+                self.records.sort(
+                    key=lambda record, field=sort_key: record.get(field, ""),
+                    reverse=sort_direction < 0,
+                )
+        else:
+            self.records.sort(
+                key=lambda record: record[key],
+                reverse=(direction or 1) < 0,
+            )
         return self
 
     def skip(self, count: int) -> "FakeCursor":
@@ -45,12 +59,30 @@ class FakeCollection:
     async def insert_one(self, record: dict[str, Any]) -> None:
         self.records[record["_id"]] = deepcopy(record)
 
+    async def insert_many(self, records: list[dict[str, Any]]) -> None:
+        for record in records:
+            self.records[record["_id"]] = deepcopy(record)
+
     async def find_one(self, query: dict[str, Any]) -> dict[str, Any] | None:
         key, value = next(iter(query.items()))
         return deepcopy(next((record for record in self.records.values() if record.get(key) == value), None))
 
     def find(self, _query: dict[str, Any]) -> FakeCursor:
         return FakeCursor(list(deepcopy(self.records).values()))
+
+    async def replace_one(
+        self,
+        query: dict[str, Any],
+        record: dict[str, Any],
+        upsert: bool = False,
+    ) -> None:
+        key, value = next(iter(query.items()))
+        for record_id, existing in list(self.records.items()):
+            if existing.get(key) == value:
+                del self.records[record_id]
+                break
+        if upsert or record["_id"] in self.records:
+            self.records[record["_id"]] = deepcopy(record)
 
     async def delete_one(self, query: dict[str, Any]) -> None:
         key, value = next(iter(query.items()))
@@ -205,3 +237,127 @@ def test_health_endpoints_report_database_state(api_client):
     client, _database = api_client
     assert client.get("/api/v1/health/live").json() == {"status": "ok", "database": "not_checked"}
     assert client.get("/api/v1/health").json() == {"status": "ok", "database": "connected"}
+
+
+class MockAnswerProvider(AnswerProvider):
+    def __init__(self, answer: str = "The invoice total is 125.00.") -> None:
+        self.answer_text = answer
+        self.calls = []
+
+    async def answer(self, question: str, passages: list[dict[str, Any]]) -> tuple[str, list[dict[str, Any]]]:
+        self.calls.append((question, deepcopy(passages)))
+        citations = [
+            {
+                "page": passage["page_number"],
+                "chunkId": passage["_id"],
+                "sourceText": passage["text"],
+            }
+            for passage in passages
+        ]
+        return self.answer_text, citations
+
+
+def test_document_question_returns_grounded_citations_and_saves_conversation(api_client):
+    client, database = api_client
+    provider = MockAnswerProvider()
+    app.dependency_overrides[get_answer_provider] = lambda: provider
+
+    upload = client.post(
+        "/api/v1/documents/upload",
+        files={"file": ("invoice.pdf", create_pdf(), "application/pdf")},
+    )
+    document_id = upload.json()["id"]
+    response = client.post(
+        f"/api/v1/documents/{document_id}/questions",
+        json={"question": "What document content is uploaded?"},
+    )
+
+    assert response.status_code == 200
+    body = response.json()
+    assert body["answer"] == "The invoice total is 125.00."
+    assert body["sourceText"]
+    assert body["citations"]
+    assert body["citations"][0]["page"] == 1
+    assert provider.calls
+    assert len(database["conversations"].records) == 1
+    conversation = database["conversations"].records[document_id]
+    assert [message["role"] for message in conversation["messages"]] == ["user", "assistant"]
+    assert len(database["document_text_chunks"].records) >= 1
+
+    deleted = client.delete(f"/api/v1/documents/{document_id}")
+    assert deleted.status_code == 204
+    assert database["conversations"].records == {}
+    assert database["document_text_chunks"].records == {}
+    app.dependency_overrides.pop(get_answer_provider, None)
+
+
+def test_document_question_rejects_unrelated_question_without_calling_ai(api_client):
+    client, _database = api_client
+    provider = MockAnswerProvider()
+    app.dependency_overrides[get_answer_provider] = lambda: provider
+
+    upload = client.post(
+        "/api/v1/documents/upload",
+        files={"file": ("invoice.pdf", create_pdf(), "application/pdf")},
+    )
+    document_id = upload.json()["id"]
+    response = client.post(
+        f"/api/v1/documents/{document_id}/questions",
+        json={"question": "What is the moon phase?"},
+    )
+
+    assert response.status_code == 422
+    assert "No relevant text" in response.json()["detail"]
+    assert provider.calls == []
+    app.dependency_overrides.pop(get_answer_provider, None)
+
+
+def test_document_question_handles_missing_api_key(api_client):
+    client, _database = api_client
+
+    class MissingKeyProvider(AnswerProvider):
+        async def answer(self, question: str, passages: list[dict[str, Any]]) -> tuple[str, list[dict[str, Any]]]:
+            raise AnswerProviderError("The AI API key is not configured.")
+
+    app.dependency_overrides[get_answer_provider] = lambda: MissingKeyProvider()
+    upload = client.post(
+        "/api/v1/documents/upload",
+        files={"file": ("invoice.pdf", create_pdf(), "application/pdf")},
+    )
+    document_id = upload.json()["id"]
+    response = client.post(
+        f"/api/v1/documents/{document_id}/questions",
+        json={"question": "What document content is uploaded?"},
+    )
+
+    assert response.status_code == 503
+    assert "API key" in response.json()["detail"]
+    app.dependency_overrides.pop(get_answer_provider, None)
+
+
+def test_document_question_returns_not_found(api_client):
+    client, _database = api_client
+    app.dependency_overrides[get_answer_provider] = lambda: MockAnswerProvider()
+    missing_document_id = f"DOC-{('0' * 32)}"
+    response = client.post(
+        f"/api/v1/documents/{missing_document_id}/questions",
+        json={"question": "What does this document say?"},
+    )
+    assert response.status_code == 404
+    app.dependency_overrides.pop(get_answer_provider, None)
+
+
+def test_lexical_retrieval_is_ranked_and_bounded():
+    chunks = [
+        {"page_number": 1, "chunk_index": 0, "text": "Invoice total is 125.00"},
+        {"page_number": 2, "chunk_index": 0, "text": "Customer name is Example Corp"},
+    ]
+    result = retrieve_relevant_chunks("What is the invoice total?", chunks, limit=1)
+    assert result == [chunks[0]]
+
+
+def test_text_chunking_preserves_pages_and_overlap():
+    chunks = chunk_pages([ExtractedPage(page_number=3, text="A" * 1900)], chunk_size=1800, overlap=200)
+    assert len(chunks) == 2
+    assert chunks[0]["page_number"] == 3
+    assert chunks[1]["character_start"] == 1600

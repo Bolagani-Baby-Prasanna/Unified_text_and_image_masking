@@ -49,3 +49,24 @@ and check the readiness endpoint for that.
 Tesseract OCR is not invoked by the document-management API. If a future
 processing worker uses `pytesseract`, install the Tesseract executable on the
 host in addition to the Python package.
+
+## Document Q&A
+
+PDF native text is extracted with PyMuPDF. PNG and JPEG files are OCR processed
+with Tesseract. Scanned or weak-text PDF pages also use Tesseract OCR.
+
+Configure the external AI provider through environment variables:
+
+```text
+AI_PROVIDER=openai
+AI_API_KEY=<provider-secret>
+AI_MODEL=gpt-4o-mini
+AI_API_BASE_URL=https://api.openai.com/v1
+AI_REQUEST_TIMEOUT_SECONDS=30
+AI_MAX_OUTPUT_TOKENS=700
+AI_TEMPERATURE=0
+```
+
+Never commit `AI_API_KEY` or provider credentials. Missing keys and provider
+failures return safe FastAPI errors. Answers are generated only from retrieved
+page-aware document chunks and include source passages and page citations.

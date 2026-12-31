@@ -41,4 +41,5 @@ export interface ChatMessage {
 export interface AskResponse {
   answer: string;
   sourceText?: string;
+  citations?: Array<{ page: number; chunkId: string; sourceText?: string }>;
 }
