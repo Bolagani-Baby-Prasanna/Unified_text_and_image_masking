@@ -1,6 +1,23 @@
-torch>=2.1
-transformers>=4.40
+
+# Core ML & Multimodal LayoutLMv3
+torch>=2.1.0
+transformers>=4.40.0
+huggingface-hub>=0.20.0
+numpy>=1.24.0
+Pillow>=10.0.0
+accelerate>=0.28
+
+# Dataset & Evaluation (Baseline Training)
 datasets>=2.19
 seqeval
-Pillow
-accelerate>=0.28
+
+# OCR & PDF Support (Offline)
+easyocr>=1.7.0
+pytesseract>=0.3.10
+pymupdf>=1.24.0
+
+# Backend API
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+pydantic>=2.6.0

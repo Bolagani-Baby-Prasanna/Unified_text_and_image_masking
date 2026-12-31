@@ -1,0 +1,106 @@
+{
+  "offline_mode": true,
+  "device": "auto",
+  "active": {
+    "layout_model": "layoutlmv3-base",
+    "ocr_engine": "auto",
+    "summarization_model": "offline-layout-extractive",
+    "qa_model": "offline-layout-hybrid"
+  },
+  "layout_models": {
+    "layoutlmv3-base": {
+      "label": "LayoutLMv3 Base (Microsoft - Local Cached)",
+      "model_id": "microsoft/layoutlmv3-base",
+      "task": "feature-extraction",
+      "max_length": 512,
+      "description": "Multimodal Transformer pre-trained with text, 2D bounding boxes, and image patches. Ideal default for offline layout processing."
+    },
+    "layoutlmv3-large": {
+      "label": "LayoutLMv3 Large (Microsoft)",
+      "model_id": "microsoft/layoutlmv3-large",
+      "task": "feature-extraction",
+      "max_length": 512,
+      "description": "Higher-capacity LayoutLMv3 model (download first with scripts/download_models.py for offline use)."
+    },
+    "layoutlmv3-funsd": {
+      "label": "LayoutLMv3 Fine-tuned (FUNSD Token Classification)",
+      "model_id": "nielsr/layoutlmv3-finetuned-funsd",
+      "task": "token-classification",
+      "max_length": 512,
+      "description": "Optional fine-tuned LayoutLMv3 for form header/question/answer entity extraction."
+    }
+  },
+  "summarization_models": {
+    "offline-layout-extractive": {
+      "label": "Built-in Offline Layout-Aware Extractive",
+      "model_id": "builtin:layout-extractive",
+      "type": "builtin",
+      "description": "Zero-download offline summarizer using LayoutLMv3 block importance, headings, position, and TF/keyword centrality."
+    },
+    "distilbart-cnn-6-6": {
+      "label": "DistilBART CNN 6-6 (Fast Abstractive)",
+      "model_id": "sshleifer/distilbart-cnn-6-6",
+      "type": "transformers-seq2seq",
+      "max_input_chars": 4000,
+      "description": "Compact abstractive summarization model (~1.2 GB). Download via scripts/download_models.py for offline use."
+    },
+    "falconsai-summarizer": {
+      "label": "Falconsai Text Summarization (T5-small)",
+      "model_id": "Falconsai/text_summarization",
+      "type": "transformers-seq2seq",
+      "max_input_chars": 3500,
+      "description": "Very lightweight T5-small abstractive summarizer (~240 MB) suitable for CPU offline machines."
+    },
+    "bart-large-cnn": {
+      "label": "BART Large CNN (High Quality Abstractive)",
+      "model_id": "facebook/bart-large-cnn",
+      "type": "transformers-seq2seq",
+      "max_input_chars": 4500,
+      "description": "High-quality news/document abstractive summarizer (~1.6 GB)."
+    }
+  },
+  "qa_models": {
+    "offline-layout-hybrid": {
+      "label": "Built-in Offline LayoutLMv3 Hybrid QA",
+      "model_id": "builtin:layout-hybrid",
+      "type": "builtin",
+      "description": "Zero-download offline QA combining LayoutLMv3 block embeddings, key-value structure, lexical BM25-like scoring, and page/bbox citations."
+    },
+    "roberta-base-squad2": {
+      "label": "RoBERTa Base SQuAD2 (Extractive QA)",
+      "model_id": "deepset/roberta-base-squad2",
+      "type": "transformers-qa",
+      "description": "Strong CPU-friendly extractive QA model (~500 MB) that runs over layout-ordered chunks and returns exact spans + bboxes."
+    },
+    "distilbert-squad": {
+      "label": "DistilBERT SQuAD (Fast Extractive QA)",
+      "model_id": "distilbert-base-cased-distilled-squad",
+      "type": "transformers-qa",
+      "description": "Fast lightweight extractive QA model (~260 MB) for offline CPU inference."
+    },
+    "layoutlm-docqa": {
+      "label": "Impira LayoutLM Document QA",
+      "model_id": "impira/layoutlm-document-qa",
+      "type": "transformers-docqa",
+      "description": "Multimodal Document VQA model that directly reads document page image + question."
+    }
+  },
+  "ocr_engines": {
+    "auto": "Auto (PyMuPDF for digital PDFs, EasyOCR / Tesseract for images & scans)",
+    "easyocr": "EasyOCR (Local neural OCR, CPU friendly)",
+    "tesseract": "Tesseract OCR (Requires Tesseract binary installed)",
+    "pymupdf": "PyMuPDF Native (Digital PDFs with embedded text only)"
+  },
+  "custom_models": {
+    "layout_model_id": "",
+    "summarization_model_id": "",
+    "qa_model_id": ""
+  },
+  "paths": {
+    "data_dir": "data",
+    "upload_dir": "data/uploads",
+    "export_dir": "data/exports",
+    "db_path": "data/documents.db",
+    "models_dir": "models"
+  }
+}

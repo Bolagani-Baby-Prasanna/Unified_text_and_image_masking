@@ -1,0 +1,13 @@
+page_number,block_id,key,value,confidence,bbox
+1,p1_b003,Invoice Number,INV-2026-0482,0.8334,"[57, 221, 373, 243]"
+1,p1_b004,Invoice Date,"December 18, 2026",0.6818,"[57, 259, 385, 281]"
+1,p1_b005,Due Date,"January 17 , 2027",0.6891,"[59, 295, 331, 323]"
+1,p1_b006,Vendor,Vertex Industrial Solutions Pvt Ltd,0.9205,"[59, 333, 471, 357]"
+1,p1_b011,Bill To,Meridian Robotics Corp,0.6463,"[659, 219, 963, 245]"
+1,p1_b012,Customer ID,MRC-9012,0.8312,"[659, 257, 901, 281]"
+1,p1_b013,Email,accounts@meridianrobotics example,0.7095,"[659, 297, 1085, 321]"
+1,p1_b014,Location,Bengaluru; India,0.8402,"[657, 335, 913, 361]"
+1,p1_b020,Subtotal,"53,400.00",0.6683,"[758, 779, 949, 805]"
+1,p1_b022,Total Amount,"$3,740.00",0.5512,"[759, 883, 1059, 913]"
+2,p2_b001,Prepared By,Dr. Ananya Rao,0.5032,"[58, 144, 351, 172]"
+2,p2_b002,Release Date,"December 22, 2026",0.6044,"[649, 145, 987, 169]"
