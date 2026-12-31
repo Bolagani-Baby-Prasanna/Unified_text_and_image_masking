@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LayoutLMv3 Studio — Offline Document Intelligence</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">L3</div>
+        <div>
+          <div class="brand-title">LayoutLMv3 Studio</div>
+          <div class="brand-sub">Offline Document AI</div>
+        </div>
+      </div>
+
+      <div class="status-pill" id="offlineBadge">
+        <span class="dot offline-dot"></span>
+        <span id="offlineBadgeText">Offline Mode</span>
+      </div>
+
+      <nav class="nav-list" aria-label="Primary Navigation">
+        <button class="nav-item active" data-tab="upload">
+          <span class="nav-icon">&#8679;</span> Upload &amp; Process
+        </button>
+        <button class="nav-item" data-tab="layout">
+          <span class="nav-icon">&#9635;</span> Layout Viewer
+        </button>
+        <button class="nav-item" data-tab="summary">
+          <span class="nav-icon">&#9776;</span> Summary
+        </button>
+        <button class="nav-item" data-tab="qa">
+          <span class="nav-icon">?</span> Ask Questions (QA)
+        </button>
+        <button class="nav-item" data-tab="data">
+          <span class="nav-icon">{ }</span> Structured Data
+        </button>
+        <button class="nav-item" data-tab="settings">
+          <span class="nav-icon">&#9881;</span> Model Settings
+        </button>
+      </nav>
+
+      <div class="sidebar-divider"></div>
+
+      <div class="sidebar-section-header">
+        <span>Stored Documents</span>
+        <button class="icon-btn" id="refreshDocsBtn" title="Refresh list">&#8635;</button>
+      </div>
+      <input type="search" id="docSearchInput" class="sidebar-search" placeholder="Search documents..." />
+      <div class="doc-list" id="sidebarDocList">
+        <div class="empty-hint">No documents yet.</div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-area">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-info">
+          <h1 id="activeDocTitle">Upload Documents to Begin</h1>
+          <div class="topbar-meta" id="activeDocMeta">
+            Uses LayoutLMv3 multimodal layout processing locally &bull; Zero external APIs
+          </div>
+        </div>
+        <div class="topbar-actions" id="topbarActions" hidden>
+          <a class="btn btn-sm btn-outline" id="exportJsonBtn" target="_blank">JSON</a>
+          <a class="btn btn-sm btn-outline" id="exportCsvBtn" target="_blank">Blocks CSV</a>
+          <a class="btn btn-sm btn-outline" id="exportMdBtn" target="_blank">Markdown</a>
+          <button class="btn btn-sm btn-danger-outline" id="deleteDocBtn">Delete</button>
+        </div>
+      </header>
+
+      <!-- Global Toast -->
+      <div class="toast-container" id="toastContainer"></div>
+
+      <!-- TAB: UPLOAD & PROCESS -->
+      <section class="tab-panel active" id="tab-upload">
+        <div class="grid-2-wide">
+          <div class="card upload-card">
+            <h2>Upload Single or Multiple Documents</h2>
+            <p class="muted">
+              Drop one or multiple document images (<code>PNG, JPG, WEBP, BMP, TIFF</code>) or multi-page
+              <code>PDF</code> files. All files are processed together with <strong>OCR + Layout Structure + LayoutLMv3</strong>.
+            </p>
+
+            <div class="dropzone" id="dropzone">
+              <div class="dropzone-icon">&#128196;</div>
+              <div class="dropzone-title">Drag &amp; drop document images or PDFs here</div>
+              <div class="dropzone-sub">or click to browse multiple files from your computer</div>
+              <input type="file" id="fileInput" multiple accept=".png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff,.pdf" hidden />
+            </div>
+
+            <div class="selected-files" id="selectedFilesList"></div>
+
+            <div class="form-row">
+              <label for="docTitleInput">Collection / Document Title (optional)</label>
+              <input type="text" id="docTitleInput" placeholder="e.g., Q4 Vendor Invoices or Research Paper Pages 1-4" />
+            </div>
+
+            <div class="form-row-inline">
+              <label class="checkbox-label">
+                <input type="checkbox" id="runLayoutCheckbox" checked />
+                <span>Run internal <strong>LayoutLMv3</strong> multimodal encoder (image + text + 0–1000 bboxes)</span>
+              </label>
+            </div>
+
+            <div class="actions-row">
+              <button class="btn btn-primary" id="processBtn" disabled>
+                Process Documents with LayoutLMv3
+              </button>
+              <button class="btn btn-outline" id="clearFilesBtn" hidden>Clear Queue</button>
+            </div>
+
+            <div class="progress-panel" id="progressPanel" hidden>
+              <div class="spinner"></div>
+              <div>
+                <div class="progress-title" id="progressTitle">Processing with OCR &amp; LayoutLMv3...</div>
+                <div class="progress-sub">Running completely offline on your machine. Larger CPU batches may take 15–60s.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card info-card">
+            <h3>Internal Processing Pipeline</h3>
+            <ol class="pipeline-steps">
+              <li>
+                <strong>Multi-Document Ingestion</strong>
+                <span>Normalizes single/multiple images &amp; rasterizes multi-page PDFs locally.</span>
+              </li>
+              <li>
+                <strong>Pluggable Offline OCR</strong>
+                <span>PyMuPDF native boxes for digital PDFs, EasyOCR neural OCR (cached offline), or Tesseract.</span>
+              </li>
+              <li>
+                <strong>Layout Structure Extraction</strong>
+                <span>Column detection, reading-order sorting, block typing (title, header, paragraph, list, key-value, table, footer).</span>
+              </li>
+              <li>
+                <strong>LayoutLMv3 Multimodal Encoding</strong>
+                <span>Feeds page image patches + words + normalized 0–1000 2D bounding boxes to compute hidden embeddings &amp; importance scores.</span>
+              </li>
+              <li>
+                <strong>Summarization &amp; Grounded QA</strong>
+                <span>Generates layout-weighted summary and supports Q&amp;A with exact page &amp; bounding-box citations.</span>
+              </li>
+              <li>
+                <strong>Structured Local Storage</strong>
+                <span>Saves to SQLite + <code>JSON</code>, <code>CSV</code>, <code>Markdown</code>, and <code>.npz</code> LayoutLMv3 embeddings.</span>
+              </li>
+            </ol>
+
+            <div class="active-models-box" id="uploadActiveModels"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: LAYOUT VIEWER -->
+      <section class="tab-panel" id="tab-layout">
+        <div class="viewer-toolbar card">
+          <div class="toolbar-group">
+            <button class="btn btn-sm btn-outline" id="prevPageBtn">&larr; Prev</button>
+            <span id="pageIndicator" class="page-indicator">Page 0 / 0</span>
+            <button class="btn btn-sm btn-outline" id="nextPageBtn">Next &rarr;</button>
+          </div>
+          <div class="toolbar-group">
+            <label class="inline-label">
+              Overlay:
+              <select id="overlayModeSelect">
+                <option value="blocks">Layout Blocks</option>
+                <option value="tokens">Word Tokens</option>
+                <option value="both">Blocks + Words</option>
+                <option value="none">Clean Image</option>
+              </select>
+            </label>
+            <label class="inline-label">
+              Filter Type:
+              <select id="blockTypeFilter">
+                <option value="all">All Types</option>
+                <option value="title">Title</option>
+                <option value="header">Header</option>
+                <option value="paragraph">Paragraph</option>
+                <option value="list_item">List Item</option>
+                <option value="key_value">Key-Value</option>
+                <option value="footer">Footer</option>
+              </select>
+            </label>
+          </div>
+          <div class="toolbar-group legend">
+            <span class="leg title">title</span>
+            <span class="leg header">header</span>
+            <span class="leg paragraph">paragraph</span>
+            <span class="leg list_item">list</span>
+            <span class="leg key_value">key-val</span>
+            <span class="leg footer">footer</span>
+          </div>
+        </div>
+
+        <div class="viewer-grid">
+          <div class="card canvas-card">
+            <div class="image-stage" id="imageStage">
+              <div class="empty-state">Upload or select a document to inspect its LayoutLMv3 layout overlay.</div>
+            </div>
+          </div>
+
+          <div class="card inspector-card">
+            <h3>LayoutLMv3 Telemetry &amp; Inspector</h3>
+            <div id="layoutStatsBox" class="stats-grid"></div>
+            <div class="inspector-divider"></div>
+            <h4 id="selectedBlockHeading">Click any box on the page</h4>
+            <div id="selectedBlockDetails" class="selected-block-details muted">
+              Select a bounding box to inspect its reading order, 0–1000 LayoutLMv3 coordinates, confidence, and salience norm.
+            </div>
+            <div class="inspector-divider"></div>
+            <h4>Reading-Order Blocks</h4>
+            <div id="blocksList" class="blocks-scroll"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: SUMMARY -->
+      <section class="tab-panel" id="tab-summary">
+        <div class="card summary-controls">
+          <div class="toolbar-group">
+            <label class="inline-label">
+              Style:
+              <select id="summaryStyleSelect">
+                <option value="concise">Concise</option>
+                <option value="balanced" selected>Balanced</option>
+                <option value="detailed">Detailed</option>
+              </select>
+            </label>
+            <label class="inline-label">
+              Target Sentences:
+              <input type="number" id="summarySentencesInput" min="2" max="15" value="5" style="width: 68px;" />
+            </label>
+            <button class="btn btn-primary btn-sm" id="resummarizeBtn">Regenerate Summary</button>
+          </div>
+          <div class="muted small" id="summaryModelLabel"></div>
+        </div>
+
+        <div class="grid-2-wide">
+          <div class="card">
+            <h3>Document Overview</h3>
+            <p id="summaryOverview" class="summary-prose">Select a processed document to view its layout-aware summary.</p>
+
+            <h3 class="mt-20">Key Points</h3>
+            <ul id="summaryKeyPoints" class="key-points-list"></ul>
+          </div>
+
+          <div class="card">
+            <h3>Section-by-Section Summary</h3>
+            <div id="summarySections" class="sections-list"></div>
+
+            <h3 class="mt-20">Detected Metadata Highlights</h3>
+            <div id="summaryMetadata" class="kv-chips"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: QUESTION ANSWERING -->
+      <section class="tab-panel" id="tab-qa">
+        <div class="qa-layout">
+          <div class="card qa-main">
+            <div class="qa-header">
+              <div>
+                <h2>Ask Questions About Your Documents</h2>
+                <p class="muted small">Answers use LayoutLMv3 embeddings, layout structure, and Key-Value extraction with visual bounding-box citations.</p>
+              </div>
+              <div class="qa-scope">
+                <label class="inline-label">
+                  Scope:
+                  <select id="qaScopeSelect">
+                    <option value="active">Active Document</option>
+                    <option value="all">All Stored Documents</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div class="suggested-prompts" id="suggestedPrompts">
+              <button class="chip" data-q="What is this document about?">What is this document about?</button>
+              <button class="chip" data-q="What is the date?">What is the date?</button>
+              <button class="chip" data-q="What is the total amount?">What is the total amount?</button>
+              <button class="chip" data-q="Who is listed or involved?">Who is listed?</button>
+            </div>
+
+            <div class="qa-thread" id="qaThread">
+              <div class="empty-state">Ask a question below to get a grounded answer with page &amp; bounding-box citations.</div>
+            </div>
+
+            <form class="qa-form" id="qaForm">
+              <input type="text" id="qaInput" placeholder="Ask anything about the uploaded document(s)..." required />
+              <button type="submit" class="btn btn-primary" id="qaSubmitBtn">Ask</button>
+            </form>
+          </div>
+
+          <div class="card qa-side">
+            <h3>Active QA Engine</h3>
+            <div id="qaModelInfo" class="muted small"></div>
+            <div class="inspector-divider"></div>
+            <h3>Recent Q&amp;A History</h3>
+            <div id="qaHistoryList" class="qa-history-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: STRUCTURED DATA -->
+      <section class="tab-panel" id="tab-data">
+        <div class="card data-toolbar">
+          <div class="toolbar-group">
+            <button class="subtab-btn active" data-subtab="kv">Key-Value Pairs</button>
+            <button class="subtab-btn" data-subtab="tables">Detected Tables</button>
+            <button class="subtab-btn" data-subtab="blocks">All Layout Blocks</button>
+            <button class="subtab-btn" data-subtab="json">Raw Structured JSON</button>
+          </div>
+          <div class="toolbar-group" id="dataExportGroup">
+            <a class="btn btn-sm btn-outline" id="dataJsonDl" target="_blank">Download JSON</a>
+            <a class="btn btn-sm btn-outline" id="dataCsvDl" target="_blank">Blocks CSV</a>
+            <a class="btn btn-sm btn-outline" id="dataKvCsvDl" target="_blank">Key-Value CSV</a>
+            <a class="btn btn-sm btn-outline" id="dataMdDl" target="_blank">Markdown</a>
+          </div>
+        </div>
+
+        <div class="card subtab-panel active" id="subtab-kv">
+          <div class="table-wrap" id="kvTableWrap"></div>
+        </div>
+
+        <div class="card subtab-panel" id="subtab-tables">
+          <div id="tablesWrap"></div>
+        </div>
+
+        <div class="card subtab-panel" id="subtab-blocks">
+          <div class="table-wrap" id="allBlocksTableWrap"></div>
+        </div>
+
+        <div class="card subtab-panel" id="subtab-json">
+          <pre class="json-view" id="rawJsonView">Select a document to inspect its structured JSON output.</pre>
+        </div>
+      </section>
+
+      <!-- TAB: MODEL SETTINGS -->
+      <section class="tab-panel" id="tab-settings">
+        <div class="grid-2-wide">
+          <div class="card">
+            <h2>Flexible Model Configuration</h2>
+            <p class="muted">
+              Switch models live or override with any local folder path / Hugging Face model ID.
+              Settings are persisted in <code>config/models.json</code>.
+            </p>
+
+            <form id="settingsForm">
+              <div class="form-row-inline setting-toggle-box">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="setOfflineMode" />
+                  <span><strong>Offline Mode</strong> (<code>local_files_only=True</code>, sets <code>HF_HUB_OFFLINE=1</code>)</span>
+                </label>
+              </div>
+
+              <div class="form-row">
+                <label for="setDevice">Compute Device</label>
+                <select id="setDevice">
+                  <option value="auto">Auto Detect (CUDA if available, else CPU)</option>
+                  <option value="cpu">CPU</option>
+                  <option value="cuda">CUDA GPU</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="setLayoutModel">LayoutLMv3 Processing Model</label>
+                <select id="setLayoutModel"></select>
+                <input type="text" id="setCustomLayout" class="mt-6" placeholder="Optional custom local path or HF model ID (overrides dropdown)" />
+              </div>
+
+              <div class="form-row">
+                <label for="setOcrEngine">OCR Engine</label>
+                <select id="setOcrEngine"></select>
+              </div>
+
+              <div class="form-row">
+                <label for="setSumModel">Summarization Model</label>
+                <select id="setSumModel"></select>
+                <input type="text" id="setCustomSum" class="mt-6" placeholder="Optional custom HF seq2seq model ID or local path" />
+              </div>
+
+              <div class="form-row">
+                <label for="setQaModel">Question Answering Model</label>
+                <select id="setQaModel"></select>
+                <input type="text" id="setCustomQa" class="mt-6" placeholder="Optional custom HF QA / DocVQA model ID or local path" />
+              </div>
+
+              <div class="actions-row">
+                <button type="submit" class="btn btn-primary">Save &amp; Apply Settings</button>
+                <button type="button" class="btn btn-outline" id="clearCacheBtn">Unload Cached Models</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3>Offline Cache &amp; Runtime Status</h3>
+            <div id="cacheStatusList" class="cache-list"></div>
+
+            <div class="inspector-divider"></div>
+            <h3>Pre-Download Models for Offline Use</h3>
+            <p class="muted small">
+              When online, run this command to cache any additional open-source model into your machine for 100% offline use:
+            </p>
+            <pre class="code-box">python scripts/download_models.py --list
+python scripts/download_models.py falconsai-summarizer distilbert-squad</pre>
+
+            <h3 class="mt-20">OCR Backend Status</h3>
+            <div id="ocrStatusList" class="kv-chips"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

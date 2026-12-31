@@ -1,0 +1,7663 @@
+{
+  "doc_id": "doc_20261230_075633_6ece56",
+  "title": "Demo Invoice & Technical Report",
+  "created_at": "2026-12-30T07:57:28.124246+00:00",
+  "source_files": [
+    "sample_invoice.png",
+    "sample_report.png"
+  ],
+  "page_count": 2,
+  "total_words": 323,
+  "layout_model_used": "microsoft/layoutlmv3-base",
+  "ocr_engines_used": [
+    "easyocr"
+  ],
+  "offline_mode": true,
+  "processing_time_sec": 55.04,
+  "pages": [
+    {
+      "page_number": 1,
+      "source_filename": "sample_invoice.png",
+      "image_filename": "page_001.png",
+      "width": 1200,
+      "height": 1550,
+      "ocr_engine_used": "easyocr",
+      "raw_text": "VERTEX INDUSTRIAL SOLUTIONS TAX INVOICE Invoice Number: INV-2026-0482 Bill To: Meridian Robotics Corp Invoice Date: December 18, 2026 Customer ID: MRC-9012 Due Date: January 17 , 2027 Email: accounts@meridianrobotics example Vendor: Vertex Industrial Solutions Pvt Ltd Location: Bengaluru; India LINE ITEMS SUMMARY Item Description Qty Unit Price Amount Edge Vision Compute Module S450.00 S1,800.00 Industrial Servo Actuator Kit S620.00 S1,240.00 Calibration and QA Service 5360.00 5360.00 Subtotal: 53,400.00 Tax (10%): S340.00 Total Amount: $3,740.00 PAYMENT TERMS AND NOTES AII hardware components include a 24-month standard manufacturing warranty_ Payment is due within 30 calendar days of the invoice date via wire transfer. Late balances may incur a 1.5 percent monthly administrative service fee_ Please reference invoice number INV-2026-0482 on all payment receipts_ Deliveries were completed and signed on December 16, 2026_ Vertex Industrial Solutions Confidential Billing Record - Page",
+      "ordered_text": "AII hardware components include a 24-month standard manufacturing warranty_ Payment is due within 30 calendar days of the invoice date via wire transfer.\n\nVERTEX INDUSTRIAL SOLUTIONS\n\nTAX INVOICE\n\nInvoice Number: INV-2026-0482\n\nInvoice Date: December 18, 2026\n\nDue Date: January 17 , 2027\n\nVendor: Vertex Industrial Solutions Pvt Ltd\n\nLINE ITEMS SUMMARY Item Description Edge Vision Compute Module Industrial Servo Actuator Kit Calibration and QA Service\n\nPAYMENT TERMS AND NOTES\n\nLate balances may incur a 1.5 percent monthly administrative service fee_ Please reference invoice number INV-2026-0482 on all payment receipts_ Deliveries were completed and signed on December 16, 2026_\n\nBill To: Meridian Robotics Corp\n\nCustomer ID: MRC-9012\n\nEmail: accounts@meridianrobotics example\n\nLocation: Bengaluru; India\n\nQty Unit Price Amount S450.00\n\nS1,800.00\n\nS620.00\n\nS1,240.00 5360.00\n\n5360.00\n\nSubtotal: 53,400.00\n\nTax (10%): S340.00\n\nTotal Amount: $3,740.00",
+      "word_count": 138,
+      "layoutlmv3_processed": true,
+      "layoutlmv3_model": "microsoft/layoutlmv3-base",
+      "layoutlmv3_stats": {
+        "processed": true,
+        "model_id": "microsoft/layoutlmv3-base",
+        "task": "feature-extraction",
+        "device": "cpu",
+        "chunks_processed": 1,
+        "tokens_encoded": 138,
+        "total_tokens": 138,
+        "subword_tokens_encoded": 259,
+        "visual_patch_tokens": 197,
+        "hidden_dim": 768,
+        "blocks_embedded": 23,
+        "mean_embedding_norm": 17.8327,
+        "entity_labels_detected": 0
+      },
+      "tokens": [
+        {
+          "text": "AII",
+          "bbox": [
+            59,
+            1045,
+            89,
+            1072
+          ],
+          "bbox_norm": [
+            49,
+            674,
+            74,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "hardware",
+          "bbox": [
+            100,
+            1045,
+            181,
+            1072
+          ],
+          "bbox_norm": [
+            83,
+            674,
+            151,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "components",
+          "bbox": [
+            191,
+            1045,
+            293,
+            1072
+          ],
+          "bbox_norm": [
+            159,
+            674,
+            244,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "include",
+          "bbox": [
+            303,
+            1045,
+            374,
+            1072
+          ],
+          "bbox_norm": [
+            252,
+            674,
+            312,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "a",
+          "bbox": [
+            384,
+            1045,
+            394,
+            1072
+          ],
+          "bbox_norm": [
+            320,
+            674,
+            328,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "24-month",
+          "bbox": [
+            404,
+            1045,
+            486,
+            1072
+          ],
+          "bbox_norm": [
+            337,
+            674,
+            405,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "standard",
+          "bbox": [
+            496,
+            1045,
+            577,
+            1072
+          ],
+          "bbox_norm": [
+            413,
+            674,
+            481,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "manufacturing",
+          "bbox": [
+            587,
+            1045,
+            719,
+            1072
+          ],
+          "bbox_norm": [
+            489,
+            674,
+            599,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "warranty_",
+          "bbox": [
+            730,
+            1045,
+            821,
+            1072
+          ],
+          "bbox_norm": [
+            608,
+            674,
+            684,
+            692
+          ],
+          "confidence": 0.8084285647405424,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "Payment",
+          "bbox": [
+            58,
+            1085,
+            124,
+            1113
+          ],
+          "bbox_norm": [
+            48,
+            700,
+            103,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "is",
+          "bbox": [
+            134,
+            1085,
+            153,
+            1113
+          ],
+          "bbox_norm": [
+            112,
+            700,
+            128,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "due",
+          "bbox": [
+            162,
+            1085,
+            191,
+            1113
+          ],
+          "bbox_norm": [
+            135,
+            700,
+            159,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "within",
+          "bbox": [
+            200,
+            1085,
+            257,
+            1113
+          ],
+          "bbox_norm": [
+            167,
+            700,
+            214,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "30",
+          "bbox": [
+            267,
+            1085,
+            286,
+            1113
+          ],
+          "bbox_norm": [
+            222,
+            700,
+            238,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "calendar",
+          "bbox": [
+            295,
+            1085,
+            371,
+            1113
+          ],
+          "bbox_norm": [
+            246,
+            700,
+            309,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "days",
+          "bbox": [
+            381,
+            1085,
+            419,
+            1113
+          ],
+          "bbox_norm": [
+            318,
+            700,
+            349,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "of",
+          "bbox": [
+            428,
+            1085,
+            447,
+            1113
+          ],
+          "bbox_norm": [
+            357,
+            700,
+            372,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "the",
+          "bbox": [
+            457,
+            1085,
+            485,
+            1113
+          ],
+          "bbox_norm": [
+            381,
+            700,
+            404,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "invoice",
+          "bbox": [
+            495,
+            1085,
+            561,
+            1113
+          ],
+          "bbox_norm": [
+            412,
+            700,
+            468,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "date",
+          "bbox": [
+            571,
+            1085,
+            609,
+            1113
+          ],
+          "bbox_norm": [
+            476,
+            700,
+            508,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "via",
+          "bbox": [
+            618,
+            1085,
+            647,
+            1113
+          ],
+          "bbox_norm": [
+            515,
+            700,
+            539,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "wire",
+          "bbox": [
+            656,
+            1085,
+            694,
+            1113
+          ],
+          "bbox_norm": [
+            547,
+            700,
+            578,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "transfer.",
+          "bbox": [
+            704,
+            1085,
+            789,
+            1113
+          ],
+          "bbox_norm": [
+            587,
+            700,
+            658,
+            718
+          ],
+          "confidence": 0.6874985245817311,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "VERTEX",
+          "bbox": [
+            61,
+            39,
+            215,
+            79
+          ],
+          "bbox_norm": [
+            51,
+            25,
+            179,
+            51
+          ],
+          "confidence": 0.9856424694166777,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "INDUSTRIAL",
+          "bbox": [
+            240,
+            39,
+            497,
+            79
+          ],
+          "bbox_norm": [
+            200,
+            25,
+            414,
+            51
+          ],
+          "confidence": 0.9856424694166777,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "SOLUTIONS",
+          "bbox": [
+            522,
+            39,
+            753,
+            79
+          ],
+          "bbox_norm": [
+            435,
+            25,
+            628,
+            51
+          ],
+          "confidence": 0.9856424694166777,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "TAX",
+          "bbox": [
+            59,
+            167,
+            105,
+            195
+          ],
+          "bbox_norm": [
+            49,
+            108,
+            88,
+            126
+          ],
+          "confidence": 0.9997081511260798,
+          "line_id": 2,
+          "block_id": "p1_b002",
+          "entity_label": null
+        },
+        {
+          "text": "INVOICE",
+          "bbox": [
+            120,
+            167,
+            227,
+            195
+          ],
+          "bbox_norm": [
+            100,
+            108,
+            189,
+            126
+          ],
+          "confidence": 0.9997081511260798,
+          "line_id": 2,
+          "block_id": "p1_b002",
+          "entity_label": null
+        },
+        {
+          "text": "Invoice",
+          "bbox": [
+            57,
+            221,
+            133,
+            243
+          ],
+          "bbox_norm": [
+            48,
+            143,
+            111,
+            157
+          ],
+          "confidence": 0.8333850612321049,
+          "line_id": 3,
+          "block_id": "p1_b003",
+          "entity_label": null
+        },
+        {
+          "text": "Number:",
+          "bbox": [
+            144,
+            221,
+            220,
+            243
+          ],
+          "bbox_norm": [
+            120,
+            143,
+            183,
+            157
+          ],
+          "confidence": 0.8333850612321049,
+          "line_id": 3,
+          "block_id": "p1_b003",
+          "entity_label": null
+        },
+        {
+          "text": "INV-2026-0482",
+          "bbox": [
+            231,
+            221,
+            373,
+            243
+          ],
+          "bbox_norm": [
+            192,
+            143,
+            311,
+            157
+          ],
+          "confidence": 0.8333850612321049,
+          "line_id": 3,
+          "block_id": "p1_b003",
+          "entity_label": null
+        },
+        {
+          "text": "Invoice",
+          "bbox": [
+            57,
+            259,
+            131,
+            281
+          ],
+          "bbox_norm": [
+            48,
+            167,
+            109,
+            181
+          ],
+          "confidence": 0.6818053386221385,
+          "line_id": 4,
+          "block_id": "p1_b004",
+          "entity_label": null
+        },
+        {
+          "text": "Date:",
+          "bbox": [
+            142,
+            259,
+            195,
+            281
+          ],
+          "bbox_norm": [
+            118,
+            167,
+            162,
+            181
+          ],
+          "confidence": 0.6818053386221385,
+          "line_id": 4,
+          "block_id": "p1_b004",
+          "entity_label": null
+        },
+        {
+          "text": "December",
+          "bbox": [
+            205,
+            259,
+            290,
+            281
+          ],
+          "bbox_norm": [
+            171,
+            167,
+            242,
+            181
+          ],
+          "confidence": 0.6818053386221385,
+          "line_id": 4,
+          "block_id": "p1_b004",
+          "entity_label": null
+        },
+        {
+          "text": "18,",
+          "bbox": [
+            300,
+            259,
+            332,
+            281
+          ],
+          "bbox_norm": [
+            250,
+            167,
+            277,
+            181
+          ],
+          "confidence": 0.6818053386221385,
+          "line_id": 4,
+          "block_id": "p1_b004",
+          "entity_label": null
+        },
+        {
+          "text": "2026",
+          "bbox": [
+            343,
+            259,
+            385,
+            281
+          ],
+          "bbox_norm": [
+            286,
+            167,
+            321,
+            181
+          ],
+          "confidence": 0.6818053386221385,
+          "line_id": 4,
+          "block_id": "p1_b004",
+          "entity_label": null
+        },
+        {
+          "text": "Due",
+          "bbox": [
+            59,
+            295,
+            89,
+            323
+          ],
+          "bbox_norm": [
+            49,
+            190,
+            74,
+            208
+          ],
+          "confidence": 0.6890842281818912,
+          "line_id": 5,
+          "block_id": "p1_b005",
+          "entity_label": null
+        },
+        {
+          "text": "Date:",
+          "bbox": [
+            99,
+            295,
+            150,
+            323
+          ],
+          "bbox_norm": [
+            82,
+            190,
+            125,
+            208
+          ],
+          "confidence": 0.6890842281818912,
+          "line_id": 5,
+          "block_id": "p1_b005",
+          "entity_label": null
+        },
+        {
+          "text": "January",
+          "bbox": [
+            160,
+            295,
+            230,
+            323
+          ],
+          "bbox_norm": [
+            133,
+            190,
+            192,
+            208
+          ],
+          "confidence": 0.6890842281818912,
+          "line_id": 5,
+          "block_id": "p1_b005",
+          "entity_label": null
+        },
+        {
+          "text": "17",
+          "bbox": [
+            240,
+            295,
+            260,
+            323
+          ],
+          "bbox_norm": [
+            200,
+            190,
+            217,
+            208
+          ],
+          "confidence": 0.6890842281818912,
+          "line_id": 5,
+          "block_id": "p1_b005",
+          "entity_label": null
+        },
+        {
+          "text": ",",
+          "bbox": [
+            271,
+            295,
+            281,
+            323
+          ],
+          "bbox_norm": [
+            226,
+            190,
+            234,
+            208
+          ],
+          "confidence": 0.6890842281818912,
+          "line_id": 5,
+          "block_id": "p1_b005",
+          "entity_label": null
+        },
+        {
+          "text": "2027",
+          "bbox": [
+            291,
+            295,
+            331,
+            323
+          ],
+          "bbox_norm": [
+            242,
+            190,
+            276,
+            208
+          ],
+          "confidence": 0.6890842281818912,
+          "line_id": 5,
+          "block_id": "p1_b005",
+          "entity_label": null
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            59,
+            333,
+            126,
+            357
+          ],
+          "bbox_norm": [
+            49,
+            215,
+            105,
+            230
+          ],
+          "confidence": 0.9205326447801041,
+          "line_id": 6,
+          "block_id": "p1_b006",
+          "entity_label": null
+        },
+        {
+          "text": "Vertex",
+          "bbox": [
+            136,
+            333,
+            193,
+            357
+          ],
+          "bbox_norm": [
+            113,
+            215,
+            161,
+            230
+          ],
+          "confidence": 0.9205326447801041,
+          "line_id": 6,
+          "block_id": "p1_b006",
+          "entity_label": null
+        },
+        {
+          "text": "Industrial",
+          "bbox": [
+            203,
+            333,
+            299,
+            357
+          ],
+          "bbox_norm": [
+            169,
+            215,
+            249,
+            230
+          ],
+          "confidence": 0.9205326447801041,
+          "line_id": 6,
+          "block_id": "p1_b006",
+          "entity_label": null
+        },
+        {
+          "text": "Solutions",
+          "bbox": [
+            308,
+            333,
+            394,
+            357
+          ],
+          "bbox_norm": [
+            257,
+            215,
+            328,
+            230
+          ],
+          "confidence": 0.9205326447801041,
+          "line_id": 6,
+          "block_id": "p1_b006",
+          "entity_label": null
+        },
+        {
+          "text": "Pvt",
+          "bbox": [
+            404,
+            333,
+            433,
+            357
+          ],
+          "bbox_norm": [
+            337,
+            215,
+            361,
+            230
+          ],
+          "confidence": 0.9205326447801041,
+          "line_id": 6,
+          "block_id": "p1_b006",
+          "entity_label": null
+        },
+        {
+          "text": "Ltd",
+          "bbox": [
+            442,
+            333,
+            471,
+            357
+          ],
+          "bbox_norm": [
+            368,
+            215,
+            392,
+            230
+          ],
+          "confidence": 0.9205326447801041,
+          "line_id": 6,
+          "block_id": "p1_b006",
+          "entity_label": null
+        },
+        {
+          "text": "LINE",
+          "bbox": [
+            59,
+            437,
+            123,
+            465
+          ],
+          "bbox_norm": [
+            49,
+            282,
+            102,
+            300
+          ],
+          "confidence": 0.8305995661802559,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "ITEMS",
+          "bbox": [
+            140,
+            437,
+            220,
+            465
+          ],
+          "bbox_norm": [
+            117,
+            282,
+            183,
+            300
+          ],
+          "confidence": 0.8305995661802559,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "SUMMARY",
+          "bbox": [
+            236,
+            437,
+            349,
+            465
+          ],
+          "bbox_norm": [
+            197,
+            282,
+            291,
+            300
+          ],
+          "confidence": 0.8305995661802559,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Item",
+          "bbox": [
+            77,
+            499,
+            129,
+            531
+          ],
+          "bbox_norm": [
+            64,
+            322,
+            108,
+            343
+          ],
+          "confidence": 0.9830009532289411,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            142,
+            499,
+            285,
+            531
+          ],
+          "bbox_norm": [
+            118,
+            322,
+            238,
+            343
+          ],
+          "confidence": 0.9830009532289411,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Edge",
+          "bbox": [
+            79,
+            561,
+            124,
+            585
+          ],
+          "bbox_norm": [
+            66,
+            362,
+            103,
+            377
+          ],
+          "confidence": 0.673064909776222,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Vision",
+          "bbox": [
+            135,
+            561,
+            203,
+            585
+          ],
+          "bbox_norm": [
+            112,
+            362,
+            169,
+            377
+          ],
+          "confidence": 0.673064909776222,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Compute",
+          "bbox": [
+            214,
+            561,
+            292,
+            585
+          ],
+          "bbox_norm": [
+            178,
+            362,
+            243,
+            377
+          ],
+          "confidence": 0.673064909776222,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Module",
+          "bbox": [
+            304,
+            561,
+            371,
+            585
+          ],
+          "bbox_norm": [
+            253,
+            362,
+            309,
+            377
+          ],
+          "confidence": 0.673064909776222,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Industrial",
+          "bbox": [
+            77,
+            621,
+            172,
+            643
+          ],
+          "bbox_norm": [
+            64,
+            401,
+            143,
+            415
+          ],
+          "confidence": 0.5623510071242184,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Servo",
+          "bbox": [
+            182,
+            621,
+            229,
+            643
+          ],
+          "bbox_norm": [
+            152,
+            401,
+            191,
+            415
+          ],
+          "confidence": 0.5623510071242184,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Actuator",
+          "bbox": [
+            239,
+            621,
+            315,
+            643
+          ],
+          "bbox_norm": [
+            199,
+            401,
+            262,
+            415
+          ],
+          "confidence": 0.5623510071242184,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Kit",
+          "bbox": [
+            324,
+            621,
+            353,
+            643
+          ],
+          "bbox_norm": [
+            270,
+            401,
+            294,
+            415
+          ],
+          "confidence": 0.5623510071242184,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Calibration",
+          "bbox": [
+            79,
+            679,
+            192,
+            703
+          ],
+          "bbox_norm": [
+            66,
+            438,
+            160,
+            454
+          ],
+          "confidence": 0.8274318881781794,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "and",
+          "bbox": [
+            202,
+            679,
+            232,
+            703
+          ],
+          "bbox_norm": [
+            168,
+            438,
+            193,
+            454
+          ],
+          "confidence": 0.8274318881781794,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "QA",
+          "bbox": [
+            243,
+            679,
+            263,
+            703
+          ],
+          "bbox_norm": [
+            202,
+            438,
+            219,
+            454
+          ],
+          "confidence": 0.8274318881781794,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Service",
+          "bbox": [
+            273,
+            679,
+            345,
+            703
+          ],
+          "bbox_norm": [
+            228,
+            438,
+            288,
+            454
+          ],
+          "confidence": 0.8274318881781794,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "PAYMENT",
+          "bbox": [
+            59,
+            991,
+            177,
+            1019
+          ],
+          "bbox_norm": [
+            49,
+            639,
+            148,
+            657
+          ],
+          "confidence": 0.8442269408095515,
+          "line_id": 8,
+          "block_id": "p1_b008",
+          "entity_label": null
+        },
+        {
+          "text": "TERMS",
+          "bbox": [
+            194,
+            991,
+            279,
+            1019
+          ],
+          "bbox_norm": [
+            162,
+            639,
+            232,
+            657
+          ],
+          "confidence": 0.8442269408095515,
+          "line_id": 8,
+          "block_id": "p1_b008",
+          "entity_label": null
+        },
+        {
+          "text": "AND",
+          "bbox": [
+            296,
+            991,
+            347,
+            1019
+          ],
+          "bbox_norm": [
+            247,
+            639,
+            289,
+            657
+          ],
+          "confidence": 0.8442269408095515,
+          "line_id": 8,
+          "block_id": "p1_b008",
+          "entity_label": null
+        },
+        {
+          "text": "NOTES",
+          "bbox": [
+            363,
+            991,
+            448,
+            1019
+          ],
+          "bbox_norm": [
+            302,
+            639,
+            373,
+            657
+          ],
+          "confidence": 0.8442269408095515,
+          "line_id": 8,
+          "block_id": "p1_b008",
+          "entity_label": null
+        },
+        {
+          "text": "Late",
+          "bbox": [
+            57,
+            1129,
+            96,
+            1155
+          ],
+          "bbox_norm": [
+            48,
+            728,
+            80,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "balances",
+          "bbox": [
+            105,
+            1129,
+            183,
+            1155
+          ],
+          "bbox_norm": [
+            88,
+            728,
+            152,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "may",
+          "bbox": [
+            192,
+            1129,
+            221,
+            1155
+          ],
+          "bbox_norm": [
+            160,
+            728,
+            184,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "incur",
+          "bbox": [
+            231,
+            1129,
+            279,
+            1155
+          ],
+          "bbox_norm": [
+            192,
+            728,
+            232,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "a",
+          "bbox": [
+            289,
+            1129,
+            299,
+            1155
+          ],
+          "bbox_norm": [
+            241,
+            728,
+            249,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "1.5",
+          "bbox": [
+            308,
+            1129,
+            337,
+            1155
+          ],
+          "bbox_norm": [
+            257,
+            728,
+            281,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "percent",
+          "bbox": [
+            347,
+            1129,
+            415,
+            1155
+          ],
+          "bbox_norm": [
+            289,
+            728,
+            346,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "monthly",
+          "bbox": [
+            425,
+            1129,
+            492,
+            1155
+          ],
+          "bbox_norm": [
+            354,
+            728,
+            410,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "administrative",
+          "bbox": [
+            502,
+            1129,
+            637,
+            1155
+          ],
+          "bbox_norm": [
+            418,
+            728,
+            531,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "service",
+          "bbox": [
+            647,
+            1129,
+            715,
+            1155
+          ],
+          "bbox_norm": [
+            539,
+            728,
+            596,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "fee_",
+          "bbox": [
+            724,
+            1129,
+            763,
+            1155
+          ],
+          "bbox_norm": [
+            603,
+            728,
+            636,
+            745
+          ],
+          "confidence": 0.8370287195113725,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "Please",
+          "bbox": [
+            69,
+            1170,
+            130,
+            1198
+          ],
+          "bbox_norm": [
+            58,
+            755,
+            108,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "reference",
+          "bbox": [
+            140,
+            1170,
+            230,
+            1198
+          ],
+          "bbox_norm": [
+            117,
+            755,
+            192,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "invoice",
+          "bbox": [
+            240,
+            1170,
+            311,
+            1198
+          ],
+          "bbox_norm": [
+            200,
+            755,
+            259,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "number",
+          "bbox": [
+            321,
+            1170,
+            382,
+            1198
+          ],
+          "bbox_norm": [
+            268,
+            755,
+            318,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "INV-2026-0482",
+          "bbox": [
+            392,
+            1170,
+            523,
+            1198
+          ],
+          "bbox_norm": [
+            327,
+            755,
+            436,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "on",
+          "bbox": [
+            533,
+            1170,
+            553,
+            1198
+          ],
+          "bbox_norm": [
+            444,
+            755,
+            461,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "all",
+          "bbox": [
+            563,
+            1170,
+            593,
+            1198
+          ],
+          "bbox_norm": [
+            469,
+            755,
+            494,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "payment",
+          "bbox": [
+            604,
+            1170,
+            674,
+            1198
+          ],
+          "bbox_norm": [
+            503,
+            755,
+            562,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "receipts_",
+          "bbox": [
+            684,
+            1170,
+            775,
+            1198
+          ],
+          "bbox_norm": [
+            570,
+            755,
+            646,
+            773
+          ],
+          "confidence": 0.820475560188208,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "Deliveries",
+          "bbox": [
+            71,
+            1212,
+            174,
+            1240
+          ],
+          "bbox_norm": [
+            59,
+            782,
+            145,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "were",
+          "bbox": [
+            184,
+            1212,
+            226,
+            1240
+          ],
+          "bbox_norm": [
+            153,
+            782,
+            188,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "completed",
+          "bbox": [
+            236,
+            1212,
+            329,
+            1240
+          ],
+          "bbox_norm": [
+            197,
+            782,
+            274,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "and",
+          "bbox": [
+            339,
+            1212,
+            370,
+            1240
+          ],
+          "bbox_norm": [
+            282,
+            782,
+            308,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "signed",
+          "bbox": [
+            380,
+            1212,
+            442,
+            1240
+          ],
+          "bbox_norm": [
+            317,
+            782,
+            368,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "on",
+          "bbox": [
+            452,
+            1212,
+            473,
+            1240
+          ],
+          "bbox_norm": [
+            377,
+            782,
+            394,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "December",
+          "bbox": [
+            483,
+            1212,
+            566,
+            1240
+          ],
+          "bbox_norm": [
+            402,
+            782,
+            472,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "16,",
+          "bbox": [
+            576,
+            1212,
+            607,
+            1240
+          ],
+          "bbox_norm": [
+            480,
+            782,
+            506,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "2026_",
+          "bbox": [
+            617,
+            1212,
+            669,
+            1240
+          ],
+          "bbox_norm": [
+            514,
+            782,
+            558,
+            800
+          ],
+          "confidence": 0.48693501918639803,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "Vertex",
+          "bbox": [
+            58,
+            1476,
+            105,
+            1494
+          ],
+          "bbox_norm": [
+            48,
+            952,
+            88,
+            964
+          ],
+          "confidence": 0.8242672570357212,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Industrial",
+          "bbox": [
+            113,
+            1476,
+            191,
+            1494
+          ],
+          "bbox_norm": [
+            94,
+            952,
+            159,
+            964
+          ],
+          "confidence": 0.8242672570357212,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Solutions",
+          "bbox": [
+            199,
+            1476,
+            270,
+            1494
+          ],
+          "bbox_norm": [
+            166,
+            952,
+            225,
+            964
+          ],
+          "confidence": 0.8242672570357212,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Confidential",
+          "bbox": [
+            283,
+            1474,
+            380,
+            1500
+          ],
+          "bbox_norm": [
+            236,
+            951,
+            317,
+            968
+          ],
+          "confidence": 0.9207364526595311,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Billing",
+          "bbox": [
+            388,
+            1474,
+            444,
+            1500
+          ],
+          "bbox_norm": [
+            323,
+            951,
+            370,
+            968
+          ],
+          "confidence": 0.9207364526595311,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Record",
+          "bbox": [
+            452,
+            1474,
+            501,
+            1500
+          ],
+          "bbox_norm": [
+            377,
+            951,
+            418,
+            968
+          ],
+          "confidence": 0.9207364526595311,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "-",
+          "bbox": [
+            509,
+            1474,
+            517,
+            1500
+          ],
+          "bbox_norm": [
+            424,
+            951,
+            431,
+            968
+          ],
+          "confidence": 0.9207364526595311,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Page",
+          "bbox": [
+            525,
+            1474,
+            557,
+            1500
+          ],
+          "bbox_norm": [
+            438,
+            951,
+            464,
+            968
+          ],
+          "confidence": 0.9207364526595311,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Bill",
+          "bbox": [
+            659,
+            219,
+            698,
+            245
+          ],
+          "bbox_norm": [
+            549,
+            141,
+            582,
+            158
+          ],
+          "confidence": 0.6463426384793395,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "To:",
+          "bbox": [
+            708,
+            219,
+            737,
+            245
+          ],
+          "bbox_norm": [
+            590,
+            141,
+            614,
+            158
+          ],
+          "confidence": 0.6463426384793395,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Meridian",
+          "bbox": [
+            747,
+            219,
+            826,
+            245
+          ],
+          "bbox_norm": [
+            622,
+            141,
+            688,
+            158
+          ],
+          "confidence": 0.6463426384793395,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Robotics",
+          "bbox": [
+            836,
+            219,
+            914,
+            245
+          ],
+          "bbox_norm": [
+            697,
+            141,
+            762,
+            158
+          ],
+          "confidence": 0.6463426384793395,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Corp",
+          "bbox": [
+            924,
+            219,
+            963,
+            245
+          ],
+          "bbox_norm": [
+            770,
+            141,
+            802,
+            158
+          ],
+          "confidence": 0.6463426384793395,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Customer",
+          "bbox": [
+            659,
+            257,
+            751,
+            281
+          ],
+          "bbox_norm": [
+            549,
+            166,
+            626,
+            181
+          ],
+          "confidence": 0.8312468683719616,
+          "line_id": 12,
+          "block_id": "p1_b012",
+          "entity_label": null
+        },
+        {
+          "text": "ID:",
+          "bbox": [
+            763,
+            257,
+            797,
+            281
+          ],
+          "bbox_norm": [
+            636,
+            166,
+            664,
+            181
+          ],
+          "confidence": 0.8312468683719616,
+          "line_id": 12,
+          "block_id": "p1_b012",
+          "entity_label": null
+        },
+        {
+          "text": "MRC-9012",
+          "bbox": [
+            809,
+            257,
+            901,
+            281
+          ],
+          "bbox_norm": [
+            674,
+            166,
+            751,
+            181
+          ],
+          "confidence": 0.8312468683719616,
+          "line_id": 12,
+          "block_id": "p1_b012",
+          "entity_label": null
+        },
+        {
+          "text": "Email:",
+          "bbox": [
+            659,
+            297,
+            723,
+            321
+          ],
+          "bbox_norm": [
+            549,
+            192,
+            602,
+            207
+          ],
+          "confidence": 0.7095089604260865,
+          "line_id": 13,
+          "block_id": "p1_b013",
+          "entity_label": null
+        },
+        {
+          "text": "accounts@meridianrobotics",
+          "bbox": [
+            734,
+            297,
+            1000,
+            321
+          ],
+          "bbox_norm": [
+            612,
+            192,
+            833,
+            207
+          ],
+          "confidence": 0.7095089604260865,
+          "line_id": 13,
+          "block_id": "p1_b013",
+          "entity_label": null
+        },
+        {
+          "text": "example",
+          "bbox": [
+            1010,
+            297,
+            1085,
+            321
+          ],
+          "bbox_norm": [
+            842,
+            192,
+            904,
+            207
+          ],
+          "confidence": 0.7095089604260865,
+          "line_id": 13,
+          "block_id": "p1_b013",
+          "entity_label": null
+        },
+        {
+          "text": "Location:",
+          "bbox": [
+            657,
+            335,
+            746,
+            361
+          ],
+          "bbox_norm": [
+            548,
+            216,
+            622,
+            233
+          ],
+          "confidence": 0.8402186823305358,
+          "line_id": 14,
+          "block_id": "p1_b014",
+          "entity_label": null
+        },
+        {
+          "text": "Bengaluru;",
+          "bbox": [
+            755,
+            335,
+            854,
+            361
+          ],
+          "bbox_norm": [
+            629,
+            216,
+            712,
+            233
+          ],
+          "confidence": 0.8402186823305358,
+          "line_id": 14,
+          "block_id": "p1_b014",
+          "entity_label": null
+        },
+        {
+          "text": "India",
+          "bbox": [
+            864,
+            335,
+            913,
+            361
+          ],
+          "bbox_norm": [
+            720,
+            216,
+            761,
+            233
+          ],
+          "confidence": 0.8402186823305358,
+          "line_id": 14,
+          "block_id": "p1_b014",
+          "entity_label": null
+        },
+        {
+          "text": "Qty",
+          "bbox": [
+            639,
+            501,
+            687,
+            531
+          ],
+          "bbox_norm": [
+            532,
+            323,
+            572,
+            343
+          ],
+          "confidence": 0.9999804535792165,
+          "line_id": 15,
+          "block_id": "p1_b015",
+          "entity_label": null
+        },
+        {
+          "text": "Unit",
+          "bbox": [
+            789,
+            499,
+            839,
+            527
+          ],
+          "bbox_norm": [
+            658,
+            322,
+            699,
+            340
+          ],
+          "confidence": 0.9997106316644275,
+          "line_id": 15,
+          "block_id": "p1_b015",
+          "entity_label": null
+        },
+        {
+          "text": "Price",
+          "bbox": [
+            851,
+            499,
+            913,
+            527
+          ],
+          "bbox_norm": [
+            709,
+            322,
+            761,
+            340
+          ],
+          "confidence": 0.9997106316644275,
+          "line_id": 15,
+          "block_id": "p1_b015",
+          "entity_label": null
+        },
+        {
+          "text": "Amount",
+          "bbox": [
+            991,
+            501,
+            1093,
+            527
+          ],
+          "bbox_norm": [
+            826,
+            323,
+            911,
+            340
+          ],
+          "confidence": 0.9998921770181184,
+          "line_id": 15,
+          "block_id": "p1_b015",
+          "entity_label": null
+        },
+        {
+          "text": "S450.00",
+          "bbox": [
+            787,
+            559,
+            871,
+            583
+          ],
+          "bbox_norm": [
+            656,
+            361,
+            726,
+            376
+          ],
+          "confidence": 0.7627776747459015,
+          "line_id": 15,
+          "block_id": "p1_b015",
+          "entity_label": null
+        },
+        {
+          "text": "S1,800.00",
+          "bbox": [
+            987,
+            561,
+            1089,
+            585
+          ],
+          "bbox_norm": [
+            822,
+            362,
+            908,
+            377
+          ],
+          "confidence": 0.9039991740054234,
+          "line_id": 16,
+          "block_id": "p1_b016",
+          "entity_label": null
+        },
+        {
+          "text": "S620.00",
+          "bbox": [
+            787,
+            619,
+            871,
+            643
+          ],
+          "bbox_norm": [
+            656,
+            399,
+            726,
+            415
+          ],
+          "confidence": 0.8703794064460846,
+          "line_id": 17,
+          "block_id": "p1_b017",
+          "entity_label": null
+        },
+        {
+          "text": "S1,240.00",
+          "bbox": [
+            987,
+            621,
+            1089,
+            645
+          ],
+          "bbox_norm": [
+            822,
+            401,
+            908,
+            416
+          ],
+          "confidence": 0.8314827066953822,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "5360.00",
+          "bbox": [
+            987,
+            679,
+            1071,
+            703
+          ],
+          "bbox_norm": [
+            822,
+            438,
+            892,
+            454
+          ],
+          "confidence": 0.5236921117366184,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "5360.00",
+          "bbox": [
+            787,
+            681,
+            871,
+            703
+          ],
+          "bbox_norm": [
+            656,
+            439,
+            726,
+            454
+          ],
+          "confidence": 0.70172285491392,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        },
+        {
+          "text": "Subtotal:",
+          "bbox": [
+            758,
+            779,
+            848,
+            805
+          ],
+          "bbox_norm": [
+            632,
+            503,
+            707,
+            519
+          ],
+          "confidence": 0.6683434449024346,
+          "line_id": 20,
+          "block_id": "p1_b020",
+          "entity_label": null
+        },
+        {
+          "text": "53,400.00",
+          "bbox": [
+            859,
+            779,
+            949,
+            805
+          ],
+          "bbox_norm": [
+            716,
+            503,
+            791,
+            519
+          ],
+          "confidence": 0.6683434449024346,
+          "line_id": 20,
+          "block_id": "p1_b020",
+          "entity_label": null
+        },
+        {
+          "text": "Tax",
+          "bbox": [
+            759,
+            819,
+            791,
+            849
+          ],
+          "bbox_norm": [
+            632,
+            528,
+            659,
+            548
+          ],
+          "confidence": 0.8818001843156822,
+          "line_id": 21,
+          "block_id": "p1_b021",
+          "entity_label": null
+        },
+        {
+          "text": "(10%):",
+          "bbox": [
+            802,
+            819,
+            867,
+            849
+          ],
+          "bbox_norm": [
+            668,
+            528,
+            722,
+            548
+          ],
+          "confidence": 0.8818001843156822,
+          "line_id": 21,
+          "block_id": "p1_b021",
+          "entity_label": null
+        },
+        {
+          "text": "S340.00",
+          "bbox": [
+            878,
+            819,
+            953,
+            849
+          ],
+          "bbox_norm": [
+            732,
+            528,
+            794,
+            548
+          ],
+          "confidence": 0.8818001843156822,
+          "line_id": 21,
+          "block_id": "p1_b021",
+          "entity_label": null
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            759,
+            883,
+            824,
+            913
+          ],
+          "bbox_norm": [
+            632,
+            570,
+            687,
+            589
+          ],
+          "confidence": 0.5511883894482281,
+          "line_id": 22,
+          "block_id": "p1_b022",
+          "entity_label": null
+        },
+        {
+          "text": "Amount:",
+          "bbox": [
+            837,
+            883,
+            929,
+            913
+          ],
+          "bbox_norm": [
+            698,
+            570,
+            774,
+            589
+          ],
+          "confidence": 0.5511883894482281,
+          "line_id": 22,
+          "block_id": "p1_b022",
+          "entity_label": null
+        },
+        {
+          "text": "$3,740.00",
+          "bbox": [
+            942,
+            883,
+            1059,
+            913
+          ],
+          "bbox_norm": [
+            785,
+            570,
+            882,
+            589
+          ],
+          "confidence": 0.5511883894482281,
+          "line_id": 22,
+          "block_id": "p1_b022",
+          "entity_label": null
+        }
+      ],
+      "blocks": [
+        {
+          "id": "p1_b000",
+          "page_number": 1,
+          "reading_order": 0,
+          "block_type": "paragraph",
+          "text": "AII hardware components include a 24-month standard manufacturing warranty_ Payment is due within 30 calendar days of the invoice date via wire transfer.",
+          "bbox": [
+            58,
+            1045,
+            821,
+            1113
+          ],
+          "bbox_norm": [
+            48,
+            674,
+            684,
+            718
+          ],
+          "confidence": 0.7348,
+          "word_count": 23,
+          "column_index": 0,
+          "importance_score": 0.8441,
+          "layoutlm_norm": 16.6106,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b001",
+          "page_number": 1,
+          "reading_order": 1,
+          "block_type": "title",
+          "text": "VERTEX INDUSTRIAL SOLUTIONS",
+          "bbox": [
+            61,
+            39,
+            753,
+            79
+          ],
+          "bbox_norm": [
+            51,
+            25,
+            628,
+            51
+          ],
+          "confidence": 0.9856,
+          "word_count": 3,
+          "column_index": 0,
+          "importance_score": 0.9401,
+          "layoutlm_norm": 17.2181,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b002",
+          "page_number": 1,
+          "reading_order": 2,
+          "block_type": "header",
+          "text": "TAX INVOICE",
+          "bbox": [
+            59,
+            167,
+            227,
+            195
+          ],
+          "bbox_norm": [
+            49,
+            108,
+            189,
+            126
+          ],
+          "confidence": 0.9997,
+          "word_count": 2,
+          "column_index": 0,
+          "importance_score": 0.9107,
+          "layoutlm_norm": 19.2322,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b003",
+          "page_number": 1,
+          "reading_order": 3,
+          "block_type": "key_value",
+          "text": "Invoice Number: INV-2026-0482",
+          "bbox": [
+            57,
+            221,
+            373,
+            243
+          ],
+          "bbox_norm": [
+            48,
+            143,
+            311,
+            157
+          ],
+          "confidence": 0.8334,
+          "word_count": 3,
+          "column_index": 0,
+          "importance_score": 0.8823,
+          "layoutlm_norm": 17.9709,
+          "key": "Invoice Number",
+          "value": "INV-2026-0482",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b004",
+          "page_number": 1,
+          "reading_order": 4,
+          "block_type": "key_value",
+          "text": "Invoice Date: December 18, 2026",
+          "bbox": [
+            57,
+            259,
+            385,
+            281
+          ],
+          "bbox_norm": [
+            48,
+            167,
+            321,
+            181
+          ],
+          "confidence": 0.6818,
+          "word_count": 5,
+          "column_index": 0,
+          "importance_score": 0.8904,
+          "layoutlm_norm": 17.1039,
+          "key": "Invoice Date",
+          "value": "December 18, 2026",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b005",
+          "page_number": 1,
+          "reading_order": 5,
+          "block_type": "key_value",
+          "text": "Due Date: January 17 , 2027",
+          "bbox": [
+            59,
+            295,
+            331,
+            323
+          ],
+          "bbox_norm": [
+            49,
+            190,
+            276,
+            208
+          ],
+          "confidence": 0.6891,
+          "word_count": 6,
+          "column_index": 0,
+          "importance_score": 0.8933,
+          "layoutlm_norm": 17.7005,
+          "key": "Due Date",
+          "value": "January 17 , 2027",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b006",
+          "page_number": 1,
+          "reading_order": 6,
+          "block_type": "key_value",
+          "text": "Vendor: Vertex Industrial Solutions Pvt Ltd",
+          "bbox": [
+            59,
+            333,
+            471,
+            357
+          ],
+          "bbox_norm": [
+            49,
+            215,
+            392,
+            230
+          ],
+          "confidence": 0.9205,
+          "word_count": 6,
+          "column_index": 0,
+          "importance_score": 0.8953,
+          "layoutlm_norm": 17.2994,
+          "key": "Vendor",
+          "value": "Vertex Industrial Solutions Pvt Ltd",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b007",
+          "page_number": 1,
+          "reading_order": 7,
+          "block_type": "paragraph",
+          "text": "LINE ITEMS SUMMARY Item Description Edge Vision Compute Module Industrial Servo Actuator Kit Calibration and QA Service",
+          "bbox": [
+            59,
+            437,
+            371,
+            703
+          ],
+          "bbox_norm": [
+            49,
+            282,
+            309,
+            454
+          ],
+          "confidence": 0.7476,
+          "word_count": 17,
+          "column_index": 0,
+          "importance_score": 0.8565,
+          "layoutlm_norm": 17.1904,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b008",
+          "page_number": 1,
+          "reading_order": 8,
+          "block_type": "header",
+          "text": "PAYMENT TERMS AND NOTES",
+          "bbox": [
+            59,
+            991,
+            448,
+            1019
+          ],
+          "bbox_norm": [
+            49,
+            639,
+            373,
+            657
+          ],
+          "confidence": 0.8442,
+          "word_count": 4,
+          "column_index": 0,
+          "importance_score": 0.9038,
+          "layoutlm_norm": 18.1084,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b009",
+          "page_number": 1,
+          "reading_order": 9,
+          "block_type": "paragraph",
+          "text": "Late balances may incur a 1.5 percent monthly administrative service fee_ Please reference invoice number INV-2026-0482 on all payment receipts_ Deliveries were completed and signed on December 16, 2026_",
+          "bbox": [
+            57,
+            1129,
+            775,
+            1240
+          ],
+          "bbox_norm": [
+            48,
+            728,
+            646,
+            800
+          ],
+          "confidence": 0.7232,
+          "word_count": 29,
+          "column_index": 0,
+          "importance_score": 0.8461,
+          "layoutlm_norm": 16.1157,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b010",
+          "page_number": 1,
+          "reading_order": 10,
+          "block_type": "footer",
+          "text": "Vertex Industrial Solutions Confidential Billing Record - Page",
+          "bbox": [
+            58,
+            1474,
+            557,
+            1500
+          ],
+          "bbox_norm": [
+            48,
+            951,
+            464,
+            968
+          ],
+          "confidence": 0.8846,
+          "word_count": 8,
+          "column_index": 0,
+          "importance_score": 0.4614,
+          "layoutlm_norm": 16.9983,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b011",
+          "page_number": 1,
+          "reading_order": 11,
+          "block_type": "key_value",
+          "text": "Bill To: Meridian Robotics Corp",
+          "bbox": [
+            659,
+            219,
+            963,
+            245
+          ],
+          "bbox_norm": [
+            549,
+            141,
+            802,
+            158
+          ],
+          "confidence": 0.6463,
+          "word_count": 5,
+          "column_index": 1,
+          "importance_score": 0.8975,
+          "layoutlm_norm": 17.9408,
+          "key": "Bill To",
+          "value": "Meridian Robotics Corp",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b012",
+          "page_number": 1,
+          "reading_order": 12,
+          "block_type": "key_value",
+          "text": "Customer ID: MRC-9012",
+          "bbox": [
+            659,
+            257,
+            901,
+            281
+          ],
+          "bbox_norm": [
+            549,
+            166,
+            751,
+            181
+          ],
+          "confidence": 0.8312,
+          "word_count": 3,
+          "column_index": 1,
+          "importance_score": 0.8928,
+          "layoutlm_norm": 18.0825,
+          "key": "Customer ID",
+          "value": "MRC-9012",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b013",
+          "page_number": 1,
+          "reading_order": 13,
+          "block_type": "key_value",
+          "text": "Email: accounts@meridianrobotics example",
+          "bbox": [
+            659,
+            297,
+            1085,
+            321
+          ],
+          "bbox_norm": [
+            549,
+            192,
+            904,
+            207
+          ],
+          "confidence": 0.7095,
+          "word_count": 3,
+          "column_index": 1,
+          "importance_score": 0.8931,
+          "layoutlm_norm": 17.5979,
+          "key": "Email",
+          "value": "accounts@meridianrobotics example",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b014",
+          "page_number": 1,
+          "reading_order": 14,
+          "block_type": "key_value",
+          "text": "Location: Bengaluru; India",
+          "bbox": [
+            657,
+            335,
+            913,
+            361
+          ],
+          "bbox_norm": [
+            548,
+            216,
+            761,
+            233
+          ],
+          "confidence": 0.8402,
+          "word_count": 3,
+          "column_index": 1,
+          "importance_score": 0.8877,
+          "layoutlm_norm": 18.2709,
+          "key": "Location",
+          "value": "Bengaluru; India",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b015",
+          "page_number": 1,
+          "reading_order": 15,
+          "block_type": "paragraph",
+          "text": "Qty Unit Price Amount S450.00",
+          "bbox": [
+            639,
+            499,
+            1093,
+            583
+          ],
+          "bbox_norm": [
+            532,
+            322,
+            911,
+            376
+          ],
+          "confidence": 0.9524,
+          "word_count": 5,
+          "column_index": 1,
+          "importance_score": 0.8146,
+          "layoutlm_norm": 17.5478,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b016",
+          "page_number": 1,
+          "reading_order": 16,
+          "block_type": "paragraph",
+          "text": "S1,800.00",
+          "bbox": [
+            987,
+            561,
+            1089,
+            585
+          ],
+          "bbox_norm": [
+            822,
+            362,
+            908,
+            377
+          ],
+          "confidence": 0.904,
+          "word_count": 1,
+          "column_index": 1,
+          "importance_score": 0.7826,
+          "layoutlm_norm": 18.6209,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b017",
+          "page_number": 1,
+          "reading_order": 17,
+          "block_type": "paragraph",
+          "text": "S620.00",
+          "bbox": [
+            787,
+            619,
+            871,
+            643
+          ],
+          "bbox_norm": [
+            656,
+            399,
+            726,
+            415
+          ],
+          "confidence": 0.8704,
+          "word_count": 1,
+          "column_index": 1,
+          "importance_score": 0.7826,
+          "layoutlm_norm": 18.8992,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b018",
+          "page_number": 1,
+          "reading_order": 18,
+          "block_type": "paragraph",
+          "text": "S1,240.00 5360.00",
+          "bbox": [
+            987,
+            621,
+            1089,
+            703
+          ],
+          "bbox_norm": [
+            822,
+            401,
+            908,
+            454
+          ],
+          "confidence": 0.6776,
+          "word_count": 2,
+          "column_index": 1,
+          "importance_score": 0.7821,
+          "layoutlm_norm": 18.6438,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b019",
+          "page_number": 1,
+          "reading_order": 19,
+          "block_type": "paragraph",
+          "text": "5360.00",
+          "bbox": [
+            787,
+            681,
+            871,
+            703
+          ],
+          "bbox_norm": [
+            656,
+            439,
+            726,
+            454
+          ],
+          "confidence": 0.7017,
+          "word_count": 1,
+          "column_index": 1,
+          "importance_score": 0.7707,
+          "layoutlm_norm": 18.972,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b020",
+          "page_number": 1,
+          "reading_order": 20,
+          "block_type": "key_value",
+          "text": "Subtotal: 53,400.00",
+          "bbox": [
+            758,
+            779,
+            949,
+            805
+          ],
+          "bbox_norm": [
+            632,
+            503,
+            791,
+            519
+          ],
+          "confidence": 0.6683,
+          "word_count": 2,
+          "column_index": 1,
+          "importance_score": 0.859,
+          "layoutlm_norm": 17.9538,
+          "key": "Subtotal",
+          "value": "53,400.00",
+          "entity_label": null
+        },
+        {
+          "id": "p1_b021",
+          "page_number": 1,
+          "reading_order": 21,
+          "block_type": "paragraph",
+          "text": "Tax (10%): S340.00",
+          "bbox": [
+            759,
+            819,
+            953,
+            849
+          ],
+          "bbox_norm": [
+            632,
+            528,
+            794,
+            548
+          ],
+          "confidence": 0.8818,
+          "word_count": 3,
+          "column_index": 1,
+          "importance_score": 0.784,
+          "layoutlm_norm": 18.1544,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b022",
+          "page_number": 1,
+          "reading_order": 22,
+          "block_type": "key_value",
+          "text": "Total Amount: $3,740.00",
+          "bbox": [
+            759,
+            883,
+            1059,
+            913
+          ],
+          "bbox_norm": [
+            632,
+            570,
+            882,
+            589
+          ],
+          "confidence": 0.5512,
+          "word_count": 3,
+          "column_index": 1,
+          "importance_score": 0.8638,
+          "layoutlm_norm": 17.9202,
+          "key": "Total Amount",
+          "value": "$3,740.00",
+          "entity_label": null
+        }
+      ],
+      "key_values": [
+        {
+          "key": "Invoice Number",
+          "value": "INV-2026-0482",
+          "page_number": 1,
+          "block_id": "p1_b003",
+          "bbox": [
+            57,
+            221,
+            373,
+            243
+          ],
+          "bbox_norm": [
+            48,
+            143,
+            311,
+            157
+          ],
+          "confidence": 0.8334
+        },
+        {
+          "key": "Invoice Date",
+          "value": "December 18, 2026",
+          "page_number": 1,
+          "block_id": "p1_b004",
+          "bbox": [
+            57,
+            259,
+            385,
+            281
+          ],
+          "bbox_norm": [
+            48,
+            167,
+            321,
+            181
+          ],
+          "confidence": 0.6818
+        },
+        {
+          "key": "Due Date",
+          "value": "January 17 , 2027",
+          "page_number": 1,
+          "block_id": "p1_b005",
+          "bbox": [
+            59,
+            295,
+            331,
+            323
+          ],
+          "bbox_norm": [
+            49,
+            190,
+            276,
+            208
+          ],
+          "confidence": 0.6891
+        },
+        {
+          "key": "Vendor",
+          "value": "Vertex Industrial Solutions Pvt Ltd",
+          "page_number": 1,
+          "block_id": "p1_b006",
+          "bbox": [
+            59,
+            333,
+            471,
+            357
+          ],
+          "bbox_norm": [
+            49,
+            215,
+            392,
+            230
+          ],
+          "confidence": 0.9205
+        },
+        {
+          "key": "Bill To",
+          "value": "Meridian Robotics Corp",
+          "page_number": 1,
+          "block_id": "p1_b011",
+          "bbox": [
+            659,
+            219,
+            963,
+            245
+          ],
+          "bbox_norm": [
+            549,
+            141,
+            802,
+            158
+          ],
+          "confidence": 0.6463
+        },
+        {
+          "key": "Customer ID",
+          "value": "MRC-9012",
+          "page_number": 1,
+          "block_id": "p1_b012",
+          "bbox": [
+            659,
+            257,
+            901,
+            281
+          ],
+          "bbox_norm": [
+            549,
+            166,
+            751,
+            181
+          ],
+          "confidence": 0.8312
+        },
+        {
+          "key": "Email",
+          "value": "accounts@meridianrobotics example",
+          "page_number": 1,
+          "block_id": "p1_b013",
+          "bbox": [
+            659,
+            297,
+            1085,
+            321
+          ],
+          "bbox_norm": [
+            549,
+            192,
+            904,
+            207
+          ],
+          "confidence": 0.7095
+        },
+        {
+          "key": "Location",
+          "value": "Bengaluru; India",
+          "page_number": 1,
+          "block_id": "p1_b014",
+          "bbox": [
+            657,
+            335,
+            913,
+            361
+          ],
+          "bbox_norm": [
+            548,
+            216,
+            761,
+            233
+          ],
+          "confidence": 0.8402
+        },
+        {
+          "key": "Subtotal",
+          "value": "53,400.00",
+          "page_number": 1,
+          "block_id": "p1_b020",
+          "bbox": [
+            758,
+            779,
+            949,
+            805
+          ],
+          "bbox_norm": [
+            632,
+            503,
+            791,
+            519
+          ],
+          "confidence": 0.6683
+        },
+        {
+          "key": "Total Amount",
+          "value": "$3,740.00",
+          "page_number": 1,
+          "block_id": "p1_b022",
+          "bbox": [
+            759,
+            883,
+            1059,
+            913
+          ],
+          "bbox_norm": [
+            632,
+            570,
+            882,
+            589
+          ],
+          "confidence": 0.5512
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p1_tbl_1",
+          "page_number": 1,
+          "rows": [
+            [
+              "Edge Vision Compute Module",
+              "S450.00",
+              "S1,800.00"
+            ],
+            [
+              "Industrial Servo Actuator Kit",
+              "S620.00",
+              "S1,240.00"
+            ],
+            [
+              "Calibration and QA Service",
+              "5360.00",
+              "5360.00"
+            ]
+          ],
+          "bbox": [
+            77,
+            559,
+            1089,
+            703
+          ],
+          "bbox_norm": [
+            64,
+            361,
+            908,
+            454
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "source_filename": "sample_report.png",
+      "image_filename": "page_002.png",
+      "width": 1200,
+      "height": 1550,
+      "ocr_engine_used": "easyocr",
+      "raw_text": "OFFLINE DOCUMENT INTELLIGENCE REPORT Prepared By: Dr. Ananya Rao Release Date: December 22, 2026 1. EXECUTIVE OVERVIEW This technical report evaluates offline multimodal document processing using Microsoft LayoutLMv3 inside an air-gapped enterprise environment Unlike plain OCR pipelines that flatten text; LayoutLMv3 jointly models words, 2D bounding boxes, and visual page patches to preserve reading order, headers, and forms_ 2. KEY EVALUATION RESULTS Structured field extraction accuracy reached 94.2 percent on invoice scans Multi-column reading order errors dropped by 61 percent after layout grouping_ Average CPU inference latency was 4.8 seconds per page with offline caching: Zero external API calls are required during document ingestion or Q&A_ 3. ARCHITECTURE FLEXIBILITY The platform separates OCR, layout modeling, summarization, and question answering behind a modular model registry in configlmodels json. Engineers can swap LayoutLMv3-base for LayoutLMv3-large, fine-tuned FUNSD checkpoints DistiIBART summarizers, or RoBERTa SQuAD2 QA models without rewriting code_ 4. DEPLOYMENT RECOMMENDATION For offline workstations without dedicated GPUs, keep EasyOCR and LayoutLMv3-base cached locally with SQLite structured export storage_ Enable abstractive summarization models only when additional RAM is available Internal Technical Brief - LayoutLMv3 Studio - Page 2",
+      "ordered_text": "OFFLINE DOCUMENT INTELLIGENCE REPORT\n\nPrepared By: Dr. Ananya Rao\n\nRelease Date: December 22, 2026\n\n1. EXECUTIVE OVERVIEW This technical report evaluates offline multimodal document processing using Microsoft LayoutLMv3 inside an air-gapped enterprise environment Unlike plain OCR pipelines that flatten text; LayoutLMv3 jointly models words, 2D bounding boxes, and visual page patches to preserve reading order, headers, and forms_\n\n2. KEY EVALUATION RESULTS Structured field extraction accuracy reached 94.2 percent on invoice scans Multi-column reading order errors dropped by 61 percent after layout grouping_ Average CPU inference latency was 4.8 seconds per page with offline caching: Zero external API calls are required during document ingestion or Q&A_\n\n3. ARCHITECTURE FLEXIBILITY The platform separates OCR, layout modeling, summarization, and question answering behind a modular model registry in configlmodels json. Engineers can swap LayoutLMv3-base for LayoutLMv3-large, fine-tuned FUNSD checkpoints DistiIBART summarizers, or RoBERTa SQuAD2 QA models without rewriting code_\n\n4. DEPLOYMENT RECOMMENDATION For offline workstations without dedicated GPUs, keep EasyOCR and LayoutLMv3-base cached locally with SQLite structured export storage_ Enable abstractive summarization models only when additional RAM is available",
+      "word_count": 185,
+      "layoutlmv3_processed": true,
+      "layoutlmv3_model": "microsoft/layoutlmv3-base",
+      "layoutlmv3_stats": {
+        "processed": true,
+        "model_id": "microsoft/layoutlmv3-base",
+        "task": "feature-extraction",
+        "device": "cpu",
+        "chunks_processed": 1,
+        "tokens_encoded": 185,
+        "total_tokens": 185,
+        "subword_tokens_encoded": 314,
+        "visual_patch_tokens": 197,
+        "hidden_dim": 768,
+        "blocks_embedded": 8,
+        "mean_embedding_norm": 16.6713,
+        "entity_labels_detected": 0
+      },
+      "tokens": [
+        {
+          "text": "OFFLINE",
+          "bbox": [
+            59,
+            57,
+            234,
+            97
+          ],
+          "bbox_norm": [
+            49,
+            37,
+            195,
+            63
+          ],
+          "confidence": 0.8733632187449913,
+          "line_id": 0,
+          "block_id": "p2_b000",
+          "entity_label": null
+        },
+        {
+          "text": "DOCUMENT",
+          "bbox": [
+            259,
+            57,
+            458,
+            97
+          ],
+          "bbox_norm": [
+            216,
+            37,
+            382,
+            63
+          ],
+          "confidence": 0.8733632187449913,
+          "line_id": 0,
+          "block_id": "p2_b000",
+          "entity_label": null
+        },
+        {
+          "text": "INTELLIGENCE",
+          "bbox": [
+            483,
+            57,
+            782,
+            97
+          ],
+          "bbox_norm": [
+            402,
+            37,
+            652,
+            63
+          ],
+          "confidence": 0.8733632187449913,
+          "line_id": 0,
+          "block_id": "p2_b000",
+          "entity_label": null
+        },
+        {
+          "text": "REPORT",
+          "bbox": [
+            807,
+            57,
+            957,
+            97
+          ],
+          "bbox_norm": [
+            672,
+            37,
+            798,
+            63
+          ],
+          "confidence": 0.8733632187449913,
+          "line_id": 0,
+          "block_id": "p2_b000",
+          "entity_label": null
+        },
+        {
+          "text": "Prepared",
+          "bbox": [
+            58,
+            144,
+            145,
+            172
+          ],
+          "bbox_norm": [
+            48,
+            93,
+            121,
+            111
+          ],
+          "confidence": 0.5031825184342855,
+          "line_id": 1,
+          "block_id": "p2_b001",
+          "entity_label": null
+        },
+        {
+          "text": "By:",
+          "bbox": [
+            156,
+            144,
+            188,
+            172
+          ],
+          "bbox_norm": [
+            130,
+            93,
+            157,
+            111
+          ],
+          "confidence": 0.5031825184342855,
+          "line_id": 1,
+          "block_id": "p2_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Dr.",
+          "bbox": [
+            199,
+            144,
+            232,
+            172
+          ],
+          "bbox_norm": [
+            166,
+            93,
+            193,
+            111
+          ],
+          "confidence": 0.5031825184342855,
+          "line_id": 1,
+          "block_id": "p2_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Ananya",
+          "bbox": [
+            242,
+            144,
+            308,
+            172
+          ],
+          "bbox_norm": [
+            202,
+            93,
+            257,
+            111
+          ],
+          "confidence": 0.5031825184342855,
+          "line_id": 1,
+          "block_id": "p2_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Rao",
+          "bbox": [
+            318,
+            144,
+            351,
+            172
+          ],
+          "bbox_norm": [
+            265,
+            93,
+            292,
+            111
+          ],
+          "confidence": 0.5031825184342855,
+          "line_id": 1,
+          "block_id": "p2_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Release",
+          "bbox": [
+            649,
+            145,
+            725,
+            169
+          ],
+          "bbox_norm": [
+            541,
+            94,
+            604,
+            109
+          ],
+          "confidence": 0.6044020233235567,
+          "line_id": 2,
+          "block_id": "p2_b002",
+          "entity_label": null
+        },
+        {
+          "text": "Date:",
+          "bbox": [
+            736,
+            145,
+            791,
+            169
+          ],
+          "bbox_norm": [
+            613,
+            94,
+            659,
+            109
+          ],
+          "confidence": 0.6044020233235567,
+          "line_id": 2,
+          "block_id": "p2_b002",
+          "entity_label": null
+        },
+        {
+          "text": "December",
+          "bbox": [
+            802,
+            145,
+            889,
+            169
+          ],
+          "bbox_norm": [
+            668,
+            94,
+            741,
+            109
+          ],
+          "confidence": 0.6044020233235567,
+          "line_id": 2,
+          "block_id": "p2_b002",
+          "entity_label": null
+        },
+        {
+          "text": "22,",
+          "bbox": [
+            900,
+            145,
+            932,
+            169
+          ],
+          "bbox_norm": [
+            750,
+            94,
+            777,
+            109
+          ],
+          "confidence": 0.6044020233235567,
+          "line_id": 2,
+          "block_id": "p2_b002",
+          "entity_label": null
+        },
+        {
+          "text": "2026",
+          "bbox": [
+            943,
+            145,
+            987,
+            169
+          ],
+          "bbox_norm": [
+            786,
+            94,
+            822,
+            109
+          ],
+          "confidence": 0.6044020233235567,
+          "line_id": 2,
+          "block_id": "p2_b002",
+          "entity_label": null
+        },
+        {
+          "text": "1.",
+          "bbox": [
+            59,
+            221,
+            90,
+            249
+          ],
+          "bbox_norm": [
+            49,
+            143,
+            75,
+            161
+          ],
+          "confidence": 0.8052645186768859,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "EXECUTIVE",
+          "bbox": [
+            105,
+            221,
+            244,
+            249
+          ],
+          "bbox_norm": [
+            88,
+            143,
+            203,
+            161
+          ],
+          "confidence": 0.8052645186768859,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "OVERVIEW",
+          "bbox": [
+            260,
+            221,
+            383,
+            249
+          ],
+          "bbox_norm": [
+            217,
+            143,
+            319,
+            161
+          ],
+          "confidence": 0.8052645186768859,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "This",
+          "bbox": [
+            59,
+            266,
+            98,
+            296
+          ],
+          "bbox_norm": [
+            49,
+            172,
+            82,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "technical",
+          "bbox": [
+            108,
+            266,
+            196,
+            296
+          ],
+          "bbox_norm": [
+            90,
+            172,
+            163,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "report",
+          "bbox": [
+            206,
+            266,
+            264,
+            296
+          ],
+          "bbox_norm": [
+            172,
+            172,
+            220,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "evaluates",
+          "bbox": [
+            274,
+            266,
+            362,
+            296
+          ],
+          "bbox_norm": [
+            228,
+            172,
+            302,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "offline",
+          "bbox": [
+            372,
+            266,
+            440,
+            296
+          ],
+          "bbox_norm": [
+            310,
+            172,
+            367,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "multimodal",
+          "bbox": [
+            450,
+            266,
+            548,
+            296
+          ],
+          "bbox_norm": [
+            375,
+            172,
+            457,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "document",
+          "bbox": [
+            558,
+            266,
+            636,
+            296
+          ],
+          "bbox_norm": [
+            465,
+            172,
+            530,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "processing",
+          "bbox": [
+            646,
+            266,
+            743,
+            296
+          ],
+          "bbox_norm": [
+            538,
+            172,
+            619,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "using",
+          "bbox": [
+            753,
+            266,
+            802,
+            296
+          ],
+          "bbox_norm": [
+            628,
+            172,
+            668,
+            191
+          ],
+          "confidence": 0.7121241837075524,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "Microsoft",
+          "bbox": [
+            59,
+            304,
+            150,
+            332
+          ],
+          "bbox_norm": [
+            49,
+            196,
+            125,
+            214
+          ],
+          "confidence": 0.9261463216896145,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "LayoutLMv3",
+          "bbox": [
+            160,
+            304,
+            261,
+            332
+          ],
+          "bbox_norm": [
+            133,
+            196,
+            218,
+            214
+          ],
+          "confidence": 0.9261463216896145,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "inside",
+          "bbox": [
+            271,
+            304,
+            332,
+            332
+          ],
+          "bbox_norm": [
+            226,
+            196,
+            277,
+            214
+          ],
+          "confidence": 0.9261463216896145,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "an",
+          "bbox": [
+            342,
+            304,
+            362,
+            332
+          ],
+          "bbox_norm": [
+            285,
+            196,
+            302,
+            214
+          ],
+          "confidence": 0.9261463216896145,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "air-gapped",
+          "bbox": [
+            372,
+            304,
+            473,
+            332
+          ],
+          "bbox_norm": [
+            310,
+            196,
+            394,
+            214
+          ],
+          "confidence": 0.9261463216896145,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "enterprise",
+          "bbox": [
+            483,
+            304,
+            584,
+            332
+          ],
+          "bbox_norm": [
+            402,
+            196,
+            487,
+            214
+          ],
+          "confidence": 0.9261463216896145,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "environment",
+          "bbox": [
+            594,
+            304,
+            705,
+            332
+          ],
+          "bbox_norm": [
+            495,
+            196,
+            588,
+            214
+          ],
+          "confidence": 0.9261463216896145,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "Unlike",
+          "bbox": [
+            713,
+            305,
+            771,
+            329
+          ],
+          "bbox_norm": [
+            594,
+            197,
+            642,
+            212
+          ],
+          "confidence": 0.9992380682962472,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "plain",
+          "bbox": [
+            781,
+            305,
+            829,
+            329
+          ],
+          "bbox_norm": [
+            651,
+            197,
+            691,
+            212
+          ],
+          "confidence": 0.9992380682962472,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "OCR",
+          "bbox": [
+            59,
+            338,
+            89,
+            368
+          ],
+          "bbox_norm": [
+            49,
+            218,
+            74,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "pipelines",
+          "bbox": [
+            98,
+            338,
+            187,
+            368
+          ],
+          "bbox_norm": [
+            82,
+            218,
+            156,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "that",
+          "bbox": [
+            197,
+            338,
+            237,
+            368
+          ],
+          "bbox_norm": [
+            164,
+            218,
+            198,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "flatten",
+          "bbox": [
+            247,
+            338,
+            316,
+            368
+          ],
+          "bbox_norm": [
+            206,
+            218,
+            263,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "text;",
+          "bbox": [
+            325,
+            338,
+            375,
+            368
+          ],
+          "bbox_norm": [
+            271,
+            218,
+            312,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "LayoutLMv3",
+          "bbox": [
+            385,
+            338,
+            483,
+            368
+          ],
+          "bbox_norm": [
+            321,
+            218,
+            402,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "jointly",
+          "bbox": [
+            493,
+            338,
+            562,
+            368
+          ],
+          "bbox_norm": [
+            411,
+            218,
+            468,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "models",
+          "bbox": [
+            572,
+            338,
+            631,
+            368
+          ],
+          "bbox_norm": [
+            477,
+            218,
+            526,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "words,",
+          "bbox": [
+            641,
+            338,
+            701,
+            368
+          ],
+          "bbox_norm": [
+            534,
+            218,
+            584,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "2D",
+          "bbox": [
+            710,
+            338,
+            730,
+            368
+          ],
+          "bbox_norm": [
+            592,
+            218,
+            608,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "bounding",
+          "bbox": [
+            740,
+            338,
+            819,
+            368
+          ],
+          "bbox_norm": [
+            617,
+            218,
+            682,
+            237
+          ],
+          "confidence": 0.5719212716065981,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "boxes,",
+          "bbox": [
+            58,
+            373,
+            117,
+            403
+          ],
+          "bbox_norm": [
+            48,
+            241,
+            98,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "and",
+          "bbox": [
+            127,
+            373,
+            156,
+            403
+          ],
+          "bbox_norm": [
+            106,
+            241,
+            130,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "visual",
+          "bbox": [
+            166,
+            373,
+            225,
+            403
+          ],
+          "bbox_norm": [
+            138,
+            241,
+            188,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "page",
+          "bbox": [
+            234,
+            373,
+            274,
+            403
+          ],
+          "bbox_norm": [
+            195,
+            241,
+            228,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "patches",
+          "bbox": [
+            284,
+            373,
+            352,
+            403
+          ],
+          "bbox_norm": [
+            237,
+            241,
+            293,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "to",
+          "bbox": [
+            362,
+            373,
+            382,
+            403
+          ],
+          "bbox_norm": [
+            302,
+            241,
+            318,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "preserve",
+          "bbox": [
+            391,
+            373,
+            470,
+            403
+          ],
+          "bbox_norm": [
+            326,
+            241,
+            392,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "reading",
+          "bbox": [
+            480,
+            373,
+            548,
+            403
+          ],
+          "bbox_norm": [
+            400,
+            241,
+            457,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "order,",
+          "bbox": [
+            558,
+            373,
+            617,
+            403
+          ],
+          "bbox_norm": [
+            465,
+            241,
+            514,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "headers,",
+          "bbox": [
+            627,
+            373,
+            705,
+            403
+          ],
+          "bbox_norm": [
+            522,
+            241,
+            588,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "and",
+          "bbox": [
+            715,
+            373,
+            744,
+            403
+          ],
+          "bbox_norm": [
+            596,
+            241,
+            620,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "forms_",
+          "bbox": [
+            754,
+            373,
+            813,
+            403
+          ],
+          "bbox_norm": [
+            628,
+            241,
+            678,
+            260
+          ],
+          "confidence": 0.7659194857248177,
+          "line_id": 3,
+          "block_id": "p2_b003",
+          "entity_label": null
+        },
+        {
+          "text": "2.",
+          "bbox": [
+            59,
+            445,
+            90,
+            475
+          ],
+          "bbox_norm": [
+            49,
+            287,
+            75,
+            306
+          ],
+          "confidence": 0.8511652464356091,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "KEY",
+          "bbox": [
+            106,
+            445,
+            152,
+            475
+          ],
+          "bbox_norm": [
+            88,
+            287,
+            127,
+            306
+          ],
+          "confidence": 0.8511652464356091,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "EVALUATION",
+          "bbox": [
+            168,
+            445,
+            324,
+            475
+          ],
+          "bbox_norm": [
+            140,
+            287,
+            270,
+            306
+          ],
+          "confidence": 0.8511652464356091,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "RESULTS",
+          "bbox": [
+            339,
+            445,
+            448,
+            475
+          ],
+          "bbox_norm": [
+            282,
+            287,
+            373,
+            306
+          ],
+          "confidence": 0.8511652464356091,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "Structured",
+          "bbox": [
+            71,
+            495,
+            168,
+            521
+          ],
+          "bbox_norm": [
+            59,
+            319,
+            140,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "field",
+          "bbox": [
+            178,
+            495,
+            227,
+            521
+          ],
+          "bbox_norm": [
+            148,
+            319,
+            189,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "extraction",
+          "bbox": [
+            236,
+            495,
+            334,
+            521
+          ],
+          "bbox_norm": [
+            197,
+            319,
+            278,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "accuracy",
+          "bbox": [
+            343,
+            495,
+            421,
+            521
+          ],
+          "bbox_norm": [
+            286,
+            319,
+            351,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "reached",
+          "bbox": [
+            431,
+            495,
+            499,
+            521
+          ],
+          "bbox_norm": [
+            359,
+            319,
+            416,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "94.2",
+          "bbox": [
+            509,
+            495,
+            548,
+            521
+          ],
+          "bbox_norm": [
+            424,
+            319,
+            457,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "percent",
+          "bbox": [
+            557,
+            495,
+            626,
+            521
+          ],
+          "bbox_norm": [
+            464,
+            319,
+            522,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "on",
+          "bbox": [
+            635,
+            495,
+            655,
+            521
+          ],
+          "bbox_norm": [
+            529,
+            319,
+            546,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "invoice",
+          "bbox": [
+            665,
+            495,
+            733,
+            521
+          ],
+          "bbox_norm": [
+            554,
+            319,
+            611,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "scans",
+          "bbox": [
+            742,
+            495,
+            791,
+            521
+          ],
+          "bbox_norm": [
+            618,
+            319,
+            659,
+            336
+          ],
+          "confidence": 0.880320403664605,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "Multi-column",
+          "bbox": [
+            71,
+            537,
+            186,
+            565
+          ],
+          "bbox_norm": [
+            59,
+            346,
+            155,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "reading",
+          "bbox": [
+            196,
+            537,
+            263,
+            565
+          ],
+          "bbox_norm": [
+            163,
+            346,
+            219,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "order",
+          "bbox": [
+            273,
+            537,
+            321,
+            565
+          ],
+          "bbox_norm": [
+            228,
+            346,
+            268,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "errors",
+          "bbox": [
+            331,
+            537,
+            388,
+            565
+          ],
+          "bbox_norm": [
+            276,
+            346,
+            323,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "dropped",
+          "bbox": [
+            398,
+            537,
+            465,
+            565
+          ],
+          "bbox_norm": [
+            332,
+            346,
+            388,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "by",
+          "bbox": [
+            475,
+            537,
+            494,
+            565
+          ],
+          "bbox_norm": [
+            396,
+            346,
+            412,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "61",
+          "bbox": [
+            504,
+            537,
+            523,
+            565
+          ],
+          "bbox_norm": [
+            420,
+            346,
+            436,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "percent",
+          "bbox": [
+            533,
+            537,
+            600,
+            565
+          ],
+          "bbox_norm": [
+            444,
+            346,
+            500,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "after",
+          "bbox": [
+            609,
+            537,
+            658,
+            565
+          ],
+          "bbox_norm": [
+            508,
+            346,
+            548,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "layout",
+          "bbox": [
+            667,
+            537,
+            725,
+            565
+          ],
+          "bbox_norm": [
+            556,
+            346,
+            604,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "grouping_",
+          "bbox": [
+            734,
+            537,
+            821,
+            565
+          ],
+          "bbox_norm": [
+            612,
+            346,
+            684,
+            365
+          ],
+          "confidence": 0.763127284280543,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "Average",
+          "bbox": [
+            72,
+            577,
+            142,
+            605
+          ],
+          "bbox_norm": [
+            60,
+            372,
+            118,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "CPU",
+          "bbox": [
+            152,
+            577,
+            182,
+            605
+          ],
+          "bbox_norm": [
+            127,
+            372,
+            152,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "inference",
+          "bbox": [
+            192,
+            577,
+            282,
+            605
+          ],
+          "bbox_norm": [
+            160,
+            372,
+            235,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "latency",
+          "bbox": [
+            292,
+            577,
+            362,
+            605
+          ],
+          "bbox_norm": [
+            243,
+            372,
+            302,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "was",
+          "bbox": [
+            372,
+            577,
+            402,
+            605
+          ],
+          "bbox_norm": [
+            310,
+            372,
+            335,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "4.8",
+          "bbox": [
+            412,
+            577,
+            442,
+            605
+          ],
+          "bbox_norm": [
+            343,
+            372,
+            368,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "seconds",
+          "bbox": [
+            452,
+            577,
+            521,
+            605
+          ],
+          "bbox_norm": [
+            377,
+            372,
+            434,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "per",
+          "bbox": [
+            531,
+            577,
+            561,
+            605
+          ],
+          "bbox_norm": [
+            442,
+            372,
+            468,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "page",
+          "bbox": [
+            571,
+            577,
+            611,
+            605
+          ],
+          "bbox_norm": [
+            476,
+            372,
+            509,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "with",
+          "bbox": [
+            621,
+            577,
+            661,
+            605
+          ],
+          "bbox_norm": [
+            518,
+            372,
+            551,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "offline",
+          "bbox": [
+            671,
+            577,
+            741,
+            605
+          ],
+          "bbox_norm": [
+            559,
+            372,
+            618,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "caching:",
+          "bbox": [
+            751,
+            577,
+            831,
+            605
+          ],
+          "bbox_norm": [
+            626,
+            372,
+            692,
+            390
+          ],
+          "confidence": 0.7603733060912539,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "Zero",
+          "bbox": [
+            71,
+            619,
+            110,
+            648
+          ],
+          "bbox_norm": [
+            59,
+            399,
+            92,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "external",
+          "bbox": [
+            120,
+            619,
+            198,
+            648
+          ],
+          "bbox_norm": [
+            100,
+            399,
+            165,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "API",
+          "bbox": [
+            208,
+            619,
+            237,
+            648
+          ],
+          "bbox_norm": [
+            173,
+            399,
+            198,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "calls",
+          "bbox": [
+            247,
+            619,
+            296,
+            648
+          ],
+          "bbox_norm": [
+            206,
+            399,
+            247,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "are",
+          "bbox": [
+            306,
+            619,
+            335,
+            648
+          ],
+          "bbox_norm": [
+            255,
+            399,
+            279,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "required",
+          "bbox": [
+            345,
+            619,
+            423,
+            648
+          ],
+          "bbox_norm": [
+            288,
+            399,
+            352,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "during",
+          "bbox": [
+            433,
+            619,
+            491,
+            648
+          ],
+          "bbox_norm": [
+            361,
+            399,
+            409,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "document",
+          "bbox": [
+            501,
+            619,
+            579,
+            648
+          ],
+          "bbox_norm": [
+            418,
+            399,
+            482,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "ingestion",
+          "bbox": [
+            589,
+            619,
+            677,
+            648
+          ],
+          "bbox_norm": [
+            491,
+            399,
+            564,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "or",
+          "bbox": [
+            687,
+            619,
+            706,
+            648
+          ],
+          "bbox_norm": [
+            572,
+            399,
+            588,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "Q&A_",
+          "bbox": [
+            716,
+            619,
+            755,
+            648
+          ],
+          "bbox_norm": [
+            597,
+            399,
+            629,
+            418
+          ],
+          "confidence": 0.9796404284881097,
+          "line_id": 4,
+          "block_id": "p2_b004",
+          "entity_label": null
+        },
+        {
+          "text": "3.",
+          "bbox": [
+            59,
+            701,
+            89,
+            729
+          ],
+          "bbox_norm": [
+            49,
+            452,
+            74,
+            470
+          ],
+          "confidence": 0.9058037595675759,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "ARCHITECTURE",
+          "bbox": [
+            103,
+            701,
+            281,
+            729
+          ],
+          "bbox_norm": [
+            86,
+            452,
+            234,
+            470
+          ],
+          "confidence": 0.9058037595675759,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "FLEXIBILITY",
+          "bbox": [
+            296,
+            701,
+            459,
+            729
+          ],
+          "bbox_norm": [
+            247,
+            452,
+            382,
+            470
+          ],
+          "confidence": 0.9058037595675759,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "The",
+          "bbox": [
+            59,
+            747,
+            90,
+            775
+          ],
+          "bbox_norm": [
+            49,
+            482,
+            75,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "platform",
+          "bbox": [
+            100,
+            747,
+            181,
+            775
+          ],
+          "bbox_norm": [
+            83,
+            482,
+            151,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "separates",
+          "bbox": [
+            191,
+            747,
+            283,
+            775
+          ],
+          "bbox_norm": [
+            159,
+            482,
+            236,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "OCR,",
+          "bbox": [
+            293,
+            747,
+            334,
+            775
+          ],
+          "bbox_norm": [
+            244,
+            482,
+            278,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "layout",
+          "bbox": [
+            344,
+            747,
+            405,
+            775
+          ],
+          "bbox_norm": [
+            287,
+            482,
+            338,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "modeling,",
+          "bbox": [
+            415,
+            747,
+            506,
+            775
+          ],
+          "bbox_norm": [
+            346,
+            482,
+            422,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "summarization,",
+          "bbox": [
+            516,
+            747,
+            659,
+            775
+          ],
+          "bbox_norm": [
+            430,
+            482,
+            549,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "and",
+          "bbox": [
+            669,
+            747,
+            700,
+            775
+          ],
+          "bbox_norm": [
+            558,
+            482,
+            583,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "question",
+          "bbox": [
+            710,
+            747,
+            791,
+            775
+          ],
+          "bbox_norm": [
+            592,
+            482,
+            659,
+            500
+          ],
+          "confidence": 0.6216144652492624,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "answering",
+          "bbox": [
+            56,
+            781,
+            146,
+            811
+          ],
+          "bbox_norm": [
+            47,
+            504,
+            122,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "behind",
+          "bbox": [
+            156,
+            781,
+            216,
+            811
+          ],
+          "bbox_norm": [
+            130,
+            504,
+            180,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "a",
+          "bbox": [
+            226,
+            781,
+            236,
+            811
+          ],
+          "bbox_norm": [
+            188,
+            504,
+            197,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "modular",
+          "bbox": [
+            246,
+            781,
+            316,
+            811
+          ],
+          "bbox_norm": [
+            205,
+            504,
+            263,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "model",
+          "bbox": [
+            326,
+            781,
+            376,
+            811
+          ],
+          "bbox_norm": [
+            272,
+            504,
+            313,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "registry",
+          "bbox": [
+            386,
+            781,
+            465,
+            811
+          ],
+          "bbox_norm": [
+            322,
+            504,
+            388,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "in",
+          "bbox": [
+            475,
+            781,
+            495,
+            811
+          ],
+          "bbox_norm": [
+            396,
+            504,
+            412,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "configlmodels",
+          "bbox": [
+            505,
+            781,
+            635,
+            811
+          ],
+          "bbox_norm": [
+            421,
+            504,
+            529,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "json.",
+          "bbox": [
+            645,
+            781,
+            695,
+            811
+          ],
+          "bbox_norm": [
+            538,
+            504,
+            579,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "Engineers",
+          "bbox": [
+            705,
+            781,
+            795,
+            811
+          ],
+          "bbox_norm": [
+            588,
+            504,
+            662,
+            523
+          ],
+          "confidence": 0.5899536945300834,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "can",
+          "bbox": [
+            59,
+            818,
+            91,
+            847
+          ],
+          "bbox_norm": [
+            49,
+            528,
+            76,
+            546
+          ],
+          "confidence": 0.8588039423685857,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "swap",
+          "bbox": [
+            101,
+            818,
+            144,
+            847
+          ],
+          "bbox_norm": [
+            84,
+            528,
+            120,
+            546
+          ],
+          "confidence": 0.8588039423685857,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "LayoutLMv3-base",
+          "bbox": [
+            154,
+            818,
+            313,
+            847
+          ],
+          "bbox_norm": [
+            128,
+            528,
+            261,
+            546
+          ],
+          "confidence": 0.8588039423685857,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "for",
+          "bbox": [
+            323,
+            818,
+            355,
+            847
+          ],
+          "bbox_norm": [
+            269,
+            528,
+            296,
+            546
+          ],
+          "confidence": 0.8588039423685857,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "LayoutLMv3-large,",
+          "bbox": [
+            366,
+            818,
+            545,
+            847
+          ],
+          "bbox_norm": [
+            305,
+            528,
+            454,
+            546
+          ],
+          "confidence": 0.8588039423685857,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "fine-tuned",
+          "bbox": [
+            556,
+            818,
+            662,
+            847
+          ],
+          "bbox_norm": [
+            463,
+            528,
+            552,
+            546
+          ],
+          "confidence": 0.8588039423685857,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "FUNSD",
+          "bbox": [
+            672,
+            818,
+            725,
+            847
+          ],
+          "bbox_norm": [
+            560,
+            528,
+            604,
+            546
+          ],
+          "confidence": 0.8588039423685857,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "checkpoints",
+          "bbox": [
+            736,
+            818,
+            852,
+            847
+          ],
+          "bbox_norm": [
+            613,
+            528,
+            710,
+            546
+          ],
+          "confidence": 0.8588039423685857,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "DistiIBART",
+          "bbox": [
+            59,
+            853,
+            166,
+            883
+          ],
+          "bbox_norm": [
+            49,
+            550,
+            138,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "summarizers,",
+          "bbox": [
+            176,
+            853,
+            304,
+            883
+          ],
+          "bbox_norm": [
+            147,
+            550,
+            253,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "or",
+          "bbox": [
+            315,
+            853,
+            336,
+            883
+          ],
+          "bbox_norm": [
+            262,
+            550,
+            280,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "RoBERTa",
+          "bbox": [
+            347,
+            853,
+            422,
+            883
+          ],
+          "bbox_norm": [
+            289,
+            550,
+            352,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "SQuAD2",
+          "bbox": [
+            432,
+            853,
+            496,
+            883
+          ],
+          "bbox_norm": [
+            360,
+            550,
+            413,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "QA",
+          "bbox": [
+            507,
+            853,
+            528,
+            883
+          ],
+          "bbox_norm": [
+            422,
+            550,
+            440,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "models",
+          "bbox": [
+            539,
+            853,
+            603,
+            883
+          ],
+          "bbox_norm": [
+            449,
+            550,
+            502,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "without",
+          "bbox": [
+            614,
+            853,
+            688,
+            883
+          ],
+          "bbox_norm": [
+            512,
+            550,
+            573,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "rewriting",
+          "bbox": [
+            699,
+            853,
+            795,
+            883
+          ],
+          "bbox_norm": [
+            582,
+            550,
+            662,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "code_",
+          "bbox": [
+            806,
+            853,
+            859,
+            883
+          ],
+          "bbox_norm": [
+            672,
+            550,
+            716,
+            570
+          ],
+          "confidence": 0.6835738656304748,
+          "line_id": 5,
+          "block_id": "p2_b005",
+          "entity_label": null
+        },
+        {
+          "text": "4.",
+          "bbox": [
+            59,
+            935,
+            93,
+            965
+          ],
+          "bbox_norm": [
+            49,
+            603,
+            78,
+            623
+          ],
+          "confidence": 0.844793306450468,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "DEPLOYMENT",
+          "bbox": [
+            110,
+            935,
+            279,
+            965
+          ],
+          "bbox_norm": [
+            92,
+            603,
+            232,
+            623
+          ],
+          "confidence": 0.844793306450468,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "RECOMMENDATION",
+          "bbox": [
+            296,
+            935,
+            533,
+            965
+          ],
+          "bbox_norm": [
+            247,
+            603,
+            444,
+            623
+          ],
+          "confidence": 0.844793306450468,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "For",
+          "bbox": [
+            59,
+            981,
+            90,
+            1009
+          ],
+          "bbox_norm": [
+            49,
+            633,
+            75,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "offline",
+          "bbox": [
+            100,
+            981,
+            173,
+            1009
+          ],
+          "bbox_norm": [
+            83,
+            633,
+            144,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "workstations",
+          "bbox": [
+            183,
+            981,
+            307,
+            1009
+          ],
+          "bbox_norm": [
+            152,
+            633,
+            256,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "without",
+          "bbox": [
+            317,
+            981,
+            390,
+            1009
+          ],
+          "bbox_norm": [
+            264,
+            633,
+            325,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "dedicated",
+          "bbox": [
+            400,
+            981,
+            493,
+            1009
+          ],
+          "bbox_norm": [
+            333,
+            633,
+            411,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "GPUs,",
+          "bbox": [
+            504,
+            981,
+            555,
+            1009
+          ],
+          "bbox_norm": [
+            420,
+            633,
+            462,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "keep",
+          "bbox": [
+            566,
+            981,
+            607,
+            1009
+          ],
+          "bbox_norm": [
+            472,
+            633,
+            506,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "EasyOCR",
+          "bbox": [
+            617,
+            981,
+            690,
+            1009
+          ],
+          "bbox_norm": [
+            514,
+            633,
+            575,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "and",
+          "bbox": [
+            700,
+            981,
+            731,
+            1009
+          ],
+          "bbox_norm": [
+            583,
+            633,
+            609,
+            651
+          ],
+          "confidence": 0.8284859400413991,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "LayoutLMv3-base",
+          "bbox": [
+            59,
+            1018,
+            208,
+            1045
+          ],
+          "bbox_norm": [
+            49,
+            657,
+            173,
+            674
+          ],
+          "confidence": 0.6996891194296236,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "cached",
+          "bbox": [
+            218,
+            1018,
+            277,
+            1045
+          ],
+          "bbox_norm": [
+            182,
+            657,
+            231,
+            674
+          ],
+          "confidence": 0.6996891194296236,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "locally",
+          "bbox": [
+            287,
+            1018,
+            356,
+            1045
+          ],
+          "bbox_norm": [
+            239,
+            657,
+            297,
+            674
+          ],
+          "confidence": 0.6996891194296236,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "with",
+          "bbox": [
+            366,
+            1018,
+            406,
+            1045
+          ],
+          "bbox_norm": [
+            305,
+            657,
+            338,
+            674
+          ],
+          "confidence": 0.6996891194296236,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "SQLite",
+          "bbox": [
+            416,
+            1018,
+            475,
+            1045
+          ],
+          "bbox_norm": [
+            347,
+            657,
+            396,
+            674
+          ],
+          "confidence": 0.6996891194296236,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "structured",
+          "bbox": [
+            485,
+            1018,
+            584,
+            1045
+          ],
+          "bbox_norm": [
+            404,
+            657,
+            487,
+            674
+          ],
+          "confidence": 0.6996891194296236,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "export",
+          "bbox": [
+            594,
+            1018,
+            654,
+            1045
+          ],
+          "bbox_norm": [
+            495,
+            657,
+            545,
+            674
+          ],
+          "confidence": 0.6996891194296236,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "storage_",
+          "bbox": [
+            664,
+            1018,
+            743,
+            1045
+          ],
+          "bbox_norm": [
+            553,
+            657,
+            619,
+            674
+          ],
+          "confidence": 0.6996891194296236,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "Enable",
+          "bbox": [
+            59,
+            1054,
+            120,
+            1079
+          ],
+          "bbox_norm": [
+            49,
+            680,
+            100,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "abstractive",
+          "bbox": [
+            130,
+            1054,
+            241,
+            1079
+          ],
+          "bbox_norm": [
+            108,
+            680,
+            201,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "summarization",
+          "bbox": [
+            251,
+            1054,
+            382,
+            1079
+          ],
+          "bbox_norm": [
+            209,
+            680,
+            318,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "models",
+          "bbox": [
+            392,
+            1054,
+            453,
+            1079
+          ],
+          "bbox_norm": [
+            327,
+            680,
+            378,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "only",
+          "bbox": [
+            463,
+            1054,
+            504,
+            1079
+          ],
+          "bbox_norm": [
+            386,
+            680,
+            420,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "when",
+          "bbox": [
+            514,
+            1054,
+            554,
+            1079
+          ],
+          "bbox_norm": [
+            428,
+            680,
+            462,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "additional",
+          "bbox": [
+            564,
+            1054,
+            665,
+            1079
+          ],
+          "bbox_norm": [
+            470,
+            680,
+            554,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "RAM",
+          "bbox": [
+            675,
+            1054,
+            706,
+            1079
+          ],
+          "bbox_norm": [
+            562,
+            680,
+            588,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "is",
+          "bbox": [
+            716,
+            1054,
+            736,
+            1079
+          ],
+          "bbox_norm": [
+            597,
+            680,
+            613,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "available",
+          "bbox": [
+            746,
+            1054,
+            837,
+            1079
+          ],
+          "bbox_norm": [
+            622,
+            680,
+            698,
+            696
+          ],
+          "confidence": 0.815372360895801,
+          "line_id": 6,
+          "block_id": "p2_b006",
+          "entity_label": null
+        },
+        {
+          "text": "Internal",
+          "bbox": [
+            57,
+            1474,
+            122,
+            1500
+          ],
+          "bbox_norm": [
+            48,
+            951,
+            102,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Technical",
+          "bbox": [
+            130,
+            1474,
+            204,
+            1500
+          ],
+          "bbox_norm": [
+            108,
+            951,
+            170,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Brief",
+          "bbox": [
+            212,
+            1474,
+            253,
+            1500
+          ],
+          "bbox_norm": [
+            177,
+            951,
+            211,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        },
+        {
+          "text": "-",
+          "bbox": [
+            261,
+            1474,
+            269,
+            1500
+          ],
+          "bbox_norm": [
+            218,
+            951,
+            224,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        },
+        {
+          "text": "LayoutLMv3",
+          "bbox": [
+            277,
+            1474,
+            359,
+            1500
+          ],
+          "bbox_norm": [
+            231,
+            951,
+            299,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Studio",
+          "bbox": [
+            367,
+            1474,
+            416,
+            1500
+          ],
+          "bbox_norm": [
+            306,
+            951,
+            347,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        },
+        {
+          "text": "-",
+          "bbox": [
+            424,
+            1474,
+            432,
+            1500
+          ],
+          "bbox_norm": [
+            353,
+            951,
+            360,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        },
+        {
+          "text": "Page",
+          "bbox": [
+            440,
+            1474,
+            473,
+            1500
+          ],
+          "bbox_norm": [
+            367,
+            951,
+            394,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        },
+        {
+          "text": "2",
+          "bbox": [
+            481,
+            1474,
+            489,
+            1500
+          ],
+          "bbox_norm": [
+            401,
+            951,
+            408,
+            968
+          ],
+          "confidence": 0.8246349763259094,
+          "line_id": 7,
+          "block_id": "p2_b007",
+          "entity_label": null
+        }
+      ],
+      "blocks": [
+        {
+          "id": "p2_b000",
+          "page_number": 2,
+          "reading_order": 0,
+          "block_type": "title",
+          "text": "OFFLINE DOCUMENT INTELLIGENCE REPORT",
+          "bbox": [
+            59,
+            57,
+            957,
+            97
+          ],
+          "bbox_norm": [
+            49,
+            37,
+            798,
+            63
+          ],
+          "confidence": 0.8734,
+          "word_count": 4,
+          "column_index": 0,
+          "importance_score": 0.9729,
+          "layoutlm_norm": 17.0145,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p2_b001",
+          "page_number": 2,
+          "reading_order": 1,
+          "block_type": "key_value",
+          "text": "Prepared By: Dr. Ananya Rao",
+          "bbox": [
+            58,
+            144,
+            351,
+            172
+          ],
+          "bbox_norm": [
+            48,
+            93,
+            292,
+            111
+          ],
+          "confidence": 0.5032,
+          "word_count": 5,
+          "column_index": 0,
+          "importance_score": 0.898,
+          "layoutlm_norm": 17.8806,
+          "key": "Prepared By",
+          "value": "Dr. Ananya Rao",
+          "entity_label": null
+        },
+        {
+          "id": "p2_b002",
+          "page_number": 2,
+          "reading_order": 2,
+          "block_type": "key_value",
+          "text": "Release Date: December 22, 2026",
+          "bbox": [
+            649,
+            145,
+            987,
+            169
+          ],
+          "bbox_norm": [
+            541,
+            94,
+            822,
+            109
+          ],
+          "confidence": 0.6044,
+          "word_count": 5,
+          "column_index": 0,
+          "importance_score": 0.8978,
+          "layoutlm_norm": 17.5705,
+          "key": "Release Date",
+          "value": "December 22, 2026",
+          "entity_label": null
+        },
+        {
+          "id": "p2_b003",
+          "page_number": 2,
+          "reading_order": 3,
+          "block_type": "list_item",
+          "text": "1. EXECUTIVE OVERVIEW This technical report evaluates offline multimodal document processing using Microsoft LayoutLMv3 inside an air-gapped enterprise environment Unlike plain OCR pipelines that flatten text; LayoutLMv3 jointly models words, 2D bounding boxes, and visual page patches to preserve reading order, headers, and forms_",
+          "bbox": [
+            58,
+            221,
+            829,
+            403
+          ],
+          "bbox_norm": [
+            48,
+            143,
+            691,
+            260
+          ],
+          "confidence": 0.7452,
+          "word_count": 44,
+          "column_index": 0,
+          "importance_score": 0.8699,
+          "layoutlm_norm": 15.9126,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p2_b004",
+          "page_number": 2,
+          "reading_order": 4,
+          "block_type": "list_item",
+          "text": "2. KEY EVALUATION RESULTS Structured field extraction accuracy reached 94.2 percent on invoice scans Multi-column reading order errors dropped by 61 percent after layout grouping_ Average CPU inference latency was 4.8 seconds per page with offline caching: Zero external API calls are required during document ingestion or Q&A_",
+          "bbox": [
+            59,
+            445,
+            831,
+            648
+          ],
+          "bbox_norm": [
+            49,
+            287,
+            692,
+            418
+          ],
+          "confidence": 0.8438,
+          "word_count": 48,
+          "column_index": 0,
+          "importance_score": 0.8511,
+          "layoutlm_norm": 16.0714,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p2_b005",
+          "page_number": 2,
+          "reading_order": 5,
+          "block_type": "list_item",
+          "text": "3. ARCHITECTURE FLEXIBILITY The platform separates OCR, layout modeling, summarization, and question answering behind a modular model registry in configlmodels json. Engineers can swap LayoutLMv3-base for LayoutLMv3-large, fine-tuned FUNSD checkpoints DistiIBART summarizers, or RoBERTa SQuAD2 QA models without rewriting code_",
+          "bbox": [
+            56,
+            701,
+            859,
+            883
+          ],
+          "bbox_norm": [
+            47,
+            452,
+            716,
+            570
+          ],
+          "confidence": 0.6979,
+          "word_count": 40,
+          "column_index": 0,
+          "importance_score": 0.832,
+          "layoutlm_norm": 15.83,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p2_b006",
+          "page_number": 2,
+          "reading_order": 6,
+          "block_type": "list_item",
+          "text": "4. DEPLOYMENT RECOMMENDATION For offline workstations without dedicated GPUs, keep EasyOCR and LayoutLMv3-base cached locally with SQLite structured export storage_ Enable abstractive summarization models only when additional RAM is available",
+          "bbox": [
+            59,
+            935,
+            837,
+            1079
+          ],
+          "bbox_norm": [
+            49,
+            603,
+            698,
+            696
+          ],
+          "confidence": 0.7914,
+          "word_count": 30,
+          "column_index": 0,
+          "importance_score": 0.8326,
+          "layoutlm_norm": 15.8207,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p2_b007",
+          "page_number": 2,
+          "reading_order": 7,
+          "block_type": "footer",
+          "text": "Internal Technical Brief - LayoutLMv3 Studio - Page 2",
+          "bbox": [
+            57,
+            1474,
+            489,
+            1500
+          ],
+          "bbox_norm": [
+            48,
+            951,
+            408,
+            968
+          ],
+          "confidence": 0.8246,
+          "word_count": 9,
+          "column_index": 0,
+          "importance_score": 0.4777,
+          "layoutlm_norm": 17.2701,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        }
+      ],
+      "key_values": [
+        {
+          "key": "Prepared By",
+          "value": "Dr. Ananya Rao",
+          "page_number": 2,
+          "block_id": "p2_b001",
+          "bbox": [
+            58,
+            144,
+            351,
+            172
+          ],
+          "bbox_norm": [
+            48,
+            93,
+            292,
+            111
+          ],
+          "confidence": 0.5032
+        },
+        {
+          "key": "Release Date",
+          "value": "December 22, 2026",
+          "page_number": 2,
+          "block_id": "p2_b002",
+          "bbox": [
+            649,
+            145,
+            987,
+            169
+          ],
+          "bbox_norm": [
+            541,
+            94,
+            822,
+            109
+          ],
+          "confidence": 0.6044
+        }
+      ],
+      "tables": []
+    }
+  ],
+  "key_values": [
+    {
+      "key": "Invoice Number",
+      "value": "INV-2026-0482",
+      "page_number": 1,
+      "block_id": "p1_b003",
+      "bbox": [
+        57,
+        221,
+        373,
+        243
+      ],
+      "bbox_norm": [
+        48,
+        143,
+        311,
+        157
+      ],
+      "confidence": 0.8334
+    },
+    {
+      "key": "Invoice Date",
+      "value": "December 18, 2026",
+      "page_number": 1,
+      "block_id": "p1_b004",
+      "bbox": [
+        57,
+        259,
+        385,
+        281
+      ],
+      "bbox_norm": [
+        48,
+        167,
+        321,
+        181
+      ],
+      "confidence": 0.6818
+    },
+    {
+      "key": "Due Date",
+      "value": "January 17 , 2027",
+      "page_number": 1,
+      "block_id": "p1_b005",
+      "bbox": [
+        59,
+        295,
+        331,
+        323
+      ],
+      "bbox_norm": [
+        49,
+        190,
+        276,
+        208
+      ],
+      "confidence": 0.6891
+    },
+    {
+      "key": "Vendor",
+      "value": "Vertex Industrial Solutions Pvt Ltd",
+      "page_number": 1,
+      "block_id": "p1_b006",
+      "bbox": [
+        59,
+        333,
+        471,
+        357
+      ],
+      "bbox_norm": [
+        49,
+        215,
+        392,
+        230
+      ],
+      "confidence": 0.9205
+    },
+    {
+      "key": "Bill To",
+      "value": "Meridian Robotics Corp",
+      "page_number": 1,
+      "block_id": "p1_b011",
+      "bbox": [
+        659,
+        219,
+        963,
+        245
+      ],
+      "bbox_norm": [
+        549,
+        141,
+        802,
+        158
+      ],
+      "confidence": 0.6463
+    },
+    {
+      "key": "Customer ID",
+      "value": "MRC-9012",
+      "page_number": 1,
+      "block_id": "p1_b012",
+      "bbox": [
+        659,
+        257,
+        901,
+        281
+      ],
+      "bbox_norm": [
+        549,
+        166,
+        751,
+        181
+      ],
+      "confidence": 0.8312
+    },
+    {
+      "key": "Email",
+      "value": "accounts@meridianrobotics example",
+      "page_number": 1,
+      "block_id": "p1_b013",
+      "bbox": [
+        659,
+        297,
+        1085,
+        321
+      ],
+      "bbox_norm": [
+        549,
+        192,
+        904,
+        207
+      ],
+      "confidence": 0.7095
+    },
+    {
+      "key": "Location",
+      "value": "Bengaluru; India",
+      "page_number": 1,
+      "block_id": "p1_b014",
+      "bbox": [
+        657,
+        335,
+        913,
+        361
+      ],
+      "bbox_norm": [
+        548,
+        216,
+        761,
+        233
+      ],
+      "confidence": 0.8402
+    },
+    {
+      "key": "Subtotal",
+      "value": "53,400.00",
+      "page_number": 1,
+      "block_id": "p1_b020",
+      "bbox": [
+        758,
+        779,
+        949,
+        805
+      ],
+      "bbox_norm": [
+        632,
+        503,
+        791,
+        519
+      ],
+      "confidence": 0.6683
+    },
+    {
+      "key": "Total Amount",
+      "value": "$3,740.00",
+      "page_number": 1,
+      "block_id": "p1_b022",
+      "bbox": [
+        759,
+        883,
+        1059,
+        913
+      ],
+      "bbox_norm": [
+        632,
+        570,
+        882,
+        589
+      ],
+      "confidence": 0.5512
+    },
+    {
+      "key": "Prepared By",
+      "value": "Dr. Ananya Rao",
+      "page_number": 2,
+      "block_id": "p2_b001",
+      "bbox": [
+        58,
+        144,
+        351,
+        172
+      ],
+      "bbox_norm": [
+        48,
+        93,
+        292,
+        111
+      ],
+      "confidence": 0.5032
+    },
+    {
+      "key": "Release Date",
+      "value": "December 22, 2026",
+      "page_number": 2,
+      "block_id": "p2_b002",
+      "bbox": [
+        649,
+        145,
+        987,
+        169
+      ],
+      "bbox_norm": [
+        541,
+        94,
+        822,
+        109
+      ],
+      "confidence": 0.6044
+    }
+  ],
+  "combined_text": "[Page 1 - sample_invoice.png]\nAII hardware components include a 24-month standard manufacturing warranty_ Payment is due within 30 calendar days of the invoice date via wire transfer.\n\nVERTEX INDUSTRIAL SOLUTIONS\n\nTAX INVOICE\n\nInvoice Number: INV-2026-0482\n\nInvoice Date: December 18, 2026\n\nDue Date: January 17 , 2027\n\nVendor: Vertex Industrial Solutions Pvt Ltd\n\nLINE ITEMS SUMMARY Item Description Edge Vision Compute Module Industrial Servo Actuator Kit Calibration and QA Service\n\nPAYMENT TERMS AND NOTES\n\nLate balances may incur a 1.5 percent monthly administrative service fee_ Please reference invoice number INV-2026-0482 on all payment receipts_ Deliveries were completed and signed on December 16, 2026_\n\nBill To: Meridian Robotics Corp\n\nCustomer ID: MRC-9012\n\nEmail: accounts@meridianrobotics example\n\nLocation: Bengaluru; India\n\nQty Unit Price Amount S450.00\n\nS1,800.00\n\nS620.00\n\nS1,240.00 5360.00\n\n5360.00\n\nSubtotal: 53,400.00\n\nTax (10%): S340.00\n\nTotal Amount: $3,740.00\n\n---\n\n[Page 2 - sample_report.png]\nOFFLINE DOCUMENT INTELLIGENCE REPORT\n\nPrepared By: Dr. Ananya Rao\n\nRelease Date: December 22, 2026\n\n1. EXECUTIVE OVERVIEW This technical report evaluates offline multimodal document processing using Microsoft LayoutLMv3 inside an air-gapped enterprise environment Unlike plain OCR pipelines that flatten text; LayoutLMv3 jointly models words, 2D bounding boxes, and visual page patches to preserve reading order, headers, and forms_\n\n2. KEY EVALUATION RESULTS Structured field extraction accuracy reached 94.2 percent on invoice scans Multi-column reading order errors dropped by 61 percent after layout grouping_ Average CPU inference latency was 4.8 seconds per page with offline caching: Zero external API calls are required during document ingestion or Q&A_\n\n3. ARCHITECTURE FLEXIBILITY The platform separates OCR, layout modeling, summarization, and question answering behind a modular model registry in configlmodels json. Engineers can swap LayoutLMv3-base for LayoutLMv3-large, fine-tuned FUNSD checkpoints DistiIBART summarizers, or RoBERTa SQuAD2 QA models without rewriting code_\n\n4. DEPLOYMENT RECOMMENDATION For offline workstations without dedicated GPUs, keep EasyOCR and LayoutLMv3-base cached locally with SQLite structured export storage_ Enable abstractive summarization models only when additional RAM is available",
+  "summary": {
+    "model_used": "builtin:layout-extractive (LayoutLMv3-weighted)",
+    "method": "layout-extractive",
+    "overview": "Payment is due within 30 calendar days of the invoice date via wire transfer. EXECUTIVE OVERVIEW This technical report evaluates offline multimodal document processing using Microsoft LayoutLMv3 inside an air-gapped enterprise environment Unlike plain OCR pipelines that flatten text; LayoutLMv3 jointly models words, 2D bounding boxes, and visual page patches to preserve reading order, headers, and forms. KEY EVALUATION RESULTS Structured field extraction accuracy reached 94.2 percent on invoice scans Multi-column reading order errors dropped by 61 percent after layout grouping. Engineers can swap LayoutLMv3-base for LayoutLMv3-large, fine-tuned FUNSD checkpoints DistiIBART summarizers, or RoBERTa SQuAD2 QA models without rewriting code. DEPLOYMENT RECOMMENDATION For offline workstations without dedicated GPUs, keep EasyOCR and LayoutLMv3-base cached locally with SQLite structured export storage.",
+    "key_points": [
+      "[Page 2] EXECUTIVE OVERVIEW This technical report evaluates offline multimodal document processing using Microsoft LayoutLMv3 inside an air-gapped enterprise environment Unlike plain OCR pipelines that flatten text;...",
+      "[Page 2] KEY EVALUATION RESULTS Structured field extraction accuracy reached 94.2 percent on invoice scans Multi-column reading order errors dropped by 61 percent after layout grouping.",
+      "[Page 2] DEPLOYMENT RECOMMENDATION For offline workstations without dedicated GPUs, keep EasyOCR and LayoutLMv3-base cached locally with SQLite structured export storage.",
+      "[Page 2] Engineers can swap LayoutLMv3-base for LayoutLMv3-large, fine-tuned FUNSD checkpoints DistiIBART summarizers, or RoBERTa SQuAD2 QA models without rewriting code.",
+      "[Page 1] Payment is due within 30 calendar days of the invoice date via wire transfer."
+    ],
+    "section_summaries": [
+      {
+        "section": "Document Overview",
+        "page": 1,
+        "summary": "AII hardware components include a 24-month standard manufacturing warranty. Payment is due within 30 calendar days of the invoice date via wire transfer.",
+        "block_count": 1
+      },
+      {
+        "section": "TAX INVOICE",
+        "page": 1,
+        "summary": "Invoice Number: INV-2026-0482 Invoice Date: December 18, 2026 Due Date: January 17 , 2027 Vendor: Vertex Industrial Solutions Pvt Ltd LINE ITEMS SUMMARY Item Description Edge Vision Compute Module Industrial Servo Actuator Kit Calibration and QA Service",
+        "block_count": 5
+      },
+      {
+        "section": "PAYMENT TERMS AND NOTES",
+        "page": 1,
+        "summary": "Late balances may incur a 1.5 percent monthly administrative service fee. Please reference invoice number INV-2026-0482 on all payment receipts.",
+        "block_count": 13
+      },
+      {
+        "section": "OFFLINE DOCUMENT INTELLIGENCE REPORT",
+        "page": 2,
+        "summary": "Ananya Rao Release Date: December 22, 2026 1. EXECUTIVE OVERVIEW This technical report evaluates offline multimodal document processing using Microsoft LayoutLMv3 inside an air-gapped enterprise environment Unlike plain OCR pipelines that flatten text; LayoutLMv3 jointly models words, 2D bounding boxes, and visual page patches to preserve reading order, headers, and forms.",
+        "block_count": 6
+      }
+    ],
+    "metadata_highlights": [
+      {
+        "key": "Invoice Number",
+        "value": "INV-2026-0482",
+        "page": "1"
+      },
+      {
+        "key": "Invoice Date",
+        "value": "December 18, 2026",
+        "page": "1"
+      },
+      {
+        "key": "Due Date",
+        "value": "January 17 , 2027",
+        "page": "1"
+      },
+      {
+        "key": "Vendor",
+        "value": "Vertex Industrial Solutions Pvt Ltd",
+        "page": "1"
+      },
+      {
+        "key": "Bill To",
+        "value": "Meridian Robotics Corp",
+        "page": "1"
+      },
+      {
+        "key": "Customer ID",
+        "value": "MRC-9012",
+        "page": "1"
+      },
+      {
+        "key": "Email",
+        "value": "accounts@meridianrobotics example",
+        "page": "1"
+      },
+      {
+        "key": "Location",
+        "value": "Bengaluru; India",
+        "page": "1"
+      },
+      {
+        "key": "Subtotal",
+        "value": "53,400.00",
+        "page": "1"
+      },
+      {
+        "key": "Total Amount",
+        "value": "$3,740.00",
+        "page": "1"
+      },
+      {
+        "key": "Prepared By",
+        "value": "Dr. Ananya Rao",
+        "page": "2"
+      },
+      {
+        "key": "Release Date",
+        "value": "December 22, 2026",
+        "page": "2"
+      }
+    ],
+    "stats": {
+      "candidate_sentences": 20,
+      "selected_sentences": 5,
+      "sections_found": 4,
+      "header_terms_used": 12
+    }
+  },
+  "export_paths": {}
+}

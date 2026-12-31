@@ -1,0 +1,3 @@
+page_number,block_id,key,value,confidence,bbox
+1,p1_kv_adj_1,Kantech Solutions Private Limited,Invoice date Vijaya Traders Private Limited,0.8322,"[40, 114, 748, 128]"
+1,p1_kv_adj_5,GSTIN O4ARCPD98743125,14/07/2017 GSTIN O4ARCPD98743125,0.9164,"[40, 176, 729, 196]"

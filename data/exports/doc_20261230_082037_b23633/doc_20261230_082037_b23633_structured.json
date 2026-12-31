@@ -1,0 +1,2501 @@
+{
+  "doc_id": "doc_20261230_082037_b23633",
+  "title": "Invoice",
+  "created_at": "2026-12-30T08:21:02.820145+00:00",
+  "source_files": [
+    "SampleInvoice.png"
+  ],
+  "page_count": 1,
+  "total_words": 91,
+  "layout_model_used": "microsoft/layoutlmv3-base",
+  "ocr_engines_used": [
+    "easyocr"
+  ],
+  "offline_mode": true,
+  "processing_time_sec": 25.44,
+  "pages": [
+    {
+      "page_number": 1,
+      "source_filename": "SampleInvoice.png",
+      "image_filename": "page_001.png",
+      "width": 823,
+      "height": 574,
+      "ocr_engine_used": "easyocr",
+      "raw_text": "Invoice Kantech Solutions Private Limited Invoice date Vijaya Traders Private Limited Ground Floor; Building 24 23 & 24 30/06/2017 5/1,Penthouse 01,6th Rich AMR Tech Park Internal Rd, Hongasandra Homes ~parment Richmond Road Due date Bengaluru; Karnataka 560068 Bengaluru; Karnataka 560025 14/07/2017 GSTIN O4ARCPD98743125 GSTIN O4ARCPD98743125 Invoice number Description HSN Unit price Tax Amount Shampoo 34011111 10,000 10.0U CGST 14\" SGST 149 1,00,000.00 Soap 34011110 5,000 5.00 CGST 99 SGST 99 25,000.00 Sub-tota {1,25,000.00 CGST {16,250.00 3GST {16,250.00 Total {1,57,500.00 Total in words Rupees One Lakh Filly Seven Thousand Five Hundred Floor",
+      "ordered_text": "Invoice\n\nKantech Solutions Private Limited Ground Floor; Building 24 23 & 24 AMR Tech Park Internal Rd, Hongasandra\n\nBengaluru; Karnataka 560068\n\nGSTIN O4ARCPD98743125\n\nDescription\n\nHSN 34011111\n\nShampoo\n\n34011110\n\n5,000\n\nSoap\n\nTotal in words Rupees One Lakh Filly Seven Thousand Five Hundred\n\nInvoice date Vijaya Traders Private Limited 30/06/2017 5/1,Penthouse 01,6th Floor Rich Homes ~parment Richmond Road\n\nDue date\n\nBengaluru; Karnataka 560025\n\n14/07/2017 GSTIN O4ARCPD98743125\n\nInvoice number\n\nUnit price\n\nTax\n\nAmount 10,000 10.0U CGST 14\" SGST 149 1,00,000.00 5.00 CGST 99 SGST 99 25,000.00\n\nSub-tota {1,25,000.00 CGST {16,250.00 3GST {16,250.00 Total {1,57,500.00",
+      "word_count": 91,
+      "layoutlmv3_processed": true,
+      "layoutlmv3_model": "microsoft/layoutlmv3-base",
+      "layoutlmv3_stats": {
+        "processed": true,
+        "model_id": "microsoft/layoutlmv3-base",
+        "task": "feature-extraction",
+        "device": "cpu",
+        "chunks_processed": 1,
+        "tokens_encoded": 91,
+        "total_tokens": 91,
+        "subword_tokens_encoded": 212,
+        "visual_patch_tokens": 197,
+        "hidden_dim": 768,
+        "blocks_embedded": 20,
+        "mean_embedding_norm": 18.6365,
+        "entity_labels_detected": 0
+      },
+      "tokens": [
+        {
+          "text": "Invoice",
+          "bbox": [
+            36,
+            55,
+            152,
+            85
+          ],
+          "bbox_norm": [
+            44,
+            96,
+            185,
+            148
+          ],
+          "confidence": 0.999921554984912,
+          "line_id": 0,
+          "block_id": "p1_b000",
+          "entity_label": null
+        },
+        {
+          "text": "Kantech",
+          "bbox": [
+            40,
+            114,
+            81,
+            126
+          ],
+          "bbox_norm": [
+            49,
+            199,
+            98,
+            220
+          ],
+          "confidence": 0.7153898618392976,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Solutions",
+          "bbox": [
+            87,
+            114,
+            139,
+            126
+          ],
+          "bbox_norm": [
+            106,
+            199,
+            169,
+            220
+          ],
+          "confidence": 0.7153898618392976,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Private",
+          "bbox": [
+            145,
+            114,
+            185,
+            126
+          ],
+          "bbox_norm": [
+            176,
+            199,
+            225,
+            220
+          ],
+          "confidence": 0.7153898618392976,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Limited",
+          "bbox": [
+            191,
+            114,
+            232,
+            126
+          ],
+          "bbox_norm": [
+            232,
+            199,
+            282,
+            220
+          ],
+          "confidence": 0.7153898618392976,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Ground",
+          "bbox": [
+            40,
+            132,
+            74,
+            146
+          ],
+          "bbox_norm": [
+            49,
+            230,
+            90,
+            254
+          ],
+          "confidence": 0.6992672932911624,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Floor;",
+          "bbox": [
+            79,
+            132,
+            113,
+            146
+          ],
+          "bbox_norm": [
+            96,
+            230,
+            137,
+            254
+          ],
+          "confidence": 0.6992672932911624,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Building",
+          "bbox": [
+            118,
+            132,
+            163,
+            146
+          ],
+          "bbox_norm": [
+            143,
+            230,
+            198,
+            254
+          ],
+          "confidence": 0.6992672932911624,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "24",
+          "bbox": [
+            169,
+            132,
+            180,
+            146
+          ],
+          "bbox_norm": [
+            205,
+            230,
+            219,
+            254
+          ],
+          "confidence": 0.6992672932911624,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "23",
+          "bbox": [
+            186,
+            132,
+            198,
+            144
+          ],
+          "bbox_norm": [
+            226,
+            230,
+            241,
+            251
+          ],
+          "confidence": 0.9771920334587246,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "&",
+          "bbox": [
+            204,
+            132,
+            210,
+            144
+          ],
+          "bbox_norm": [
+            248,
+            230,
+            255,
+            251
+          ],
+          "confidence": 0.9771920334587246,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "24",
+          "bbox": [
+            216,
+            132,
+            228,
+            144
+          ],
+          "bbox_norm": [
+            262,
+            230,
+            277,
+            251
+          ],
+          "confidence": 0.9771920334587246,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "AMR",
+          "bbox": [
+            40,
+            150,
+            58,
+            162
+          ],
+          "bbox_norm": [
+            49,
+            261,
+            70,
+            282
+          ],
+          "confidence": 0.698228049437359,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Tech",
+          "bbox": [
+            64,
+            150,
+            88,
+            162
+          ],
+          "bbox_norm": [
+            78,
+            261,
+            107,
+            282
+          ],
+          "confidence": 0.698228049437359,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Park",
+          "bbox": [
+            94,
+            150,
+            118,
+            162
+          ],
+          "bbox_norm": [
+            114,
+            261,
+            143,
+            282
+          ],
+          "confidence": 0.698228049437359,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Internal",
+          "bbox": [
+            124,
+            150,
+            172,
+            162
+          ],
+          "bbox_norm": [
+            151,
+            261,
+            209,
+            282
+          ],
+          "confidence": 0.698228049437359,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Rd,",
+          "bbox": [
+            178,
+            150,
+            196,
+            162
+          ],
+          "bbox_norm": [
+            216,
+            261,
+            238,
+            282
+          ],
+          "confidence": 0.698228049437359,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Hongasandra",
+          "bbox": [
+            202,
+            150,
+            268,
+            162
+          ],
+          "bbox_norm": [
+            245,
+            261,
+            326,
+            282
+          ],
+          "confidence": 0.698228049437359,
+          "line_id": 1,
+          "block_id": "p1_b001",
+          "entity_label": null
+        },
+        {
+          "text": "Bengaluru;",
+          "bbox": [
+            39,
+            165,
+            101,
+            181
+          ],
+          "bbox_norm": [
+            47,
+            287,
+            123,
+            315
+          ],
+          "confidence": 0.748359808168509,
+          "line_id": 2,
+          "block_id": "p1_b002",
+          "entity_label": null
+        },
+        {
+          "text": "Karnataka",
+          "bbox": [
+            107,
+            165,
+            163,
+            181
+          ],
+          "bbox_norm": [
+            130,
+            287,
+            198,
+            315
+          ],
+          "confidence": 0.748359808168509,
+          "line_id": 2,
+          "block_id": "p1_b002",
+          "entity_label": null
+        },
+        {
+          "text": "560068",
+          "bbox": [
+            169,
+            165,
+            206,
+            181
+          ],
+          "bbox_norm": [
+            205,
+            287,
+            250,
+            315
+          ],
+          "confidence": 0.748359808168509,
+          "line_id": 2,
+          "block_id": "p1_b002",
+          "entity_label": null
+        },
+        {
+          "text": "GSTIN",
+          "bbox": [
+            40,
+            181,
+            76,
+            196
+          ],
+          "bbox_norm": [
+            49,
+            315,
+            92,
+            341
+          ],
+          "confidence": 0.9608333008058619,
+          "line_id": 3,
+          "block_id": "p1_b003",
+          "entity_label": null
+        },
+        {
+          "text": "O4ARCPD98743125",
+          "bbox": [
+            83,
+            181,
+            191,
+            196
+          ],
+          "bbox_norm": [
+            101,
+            315,
+            232,
+            341
+          ],
+          "confidence": 0.9608333008058619,
+          "line_id": 3,
+          "block_id": "p1_b003",
+          "entity_label": null
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            50,
+            274,
+            118,
+            286
+          ],
+          "bbox_norm": [
+            61,
+            477,
+            143,
+            498
+          ],
+          "confidence": 0.6771654955592374,
+          "line_id": 4,
+          "block_id": "p1_b004",
+          "entity_label": null
+        },
+        {
+          "text": "HSN",
+          "bbox": [
+            224,
+            274,
+            252,
+            286
+          ],
+          "bbox_norm": [
+            272,
+            477,
+            306,
+            498
+          ],
+          "confidence": 0.767848636487698,
+          "line_id": 5,
+          "block_id": "p1_b005",
+          "entity_label": null
+        },
+        {
+          "text": "34011111",
+          "bbox": [
+            224,
+            300,
+            278,
+            314
+          ],
+          "bbox_norm": [
+            272,
+            523,
+            338,
+            547
+          ],
+          "confidence": 0.8918039310499716,
+          "line_id": 5,
+          "block_id": "p1_b005",
+          "entity_label": null
+        },
+        {
+          "text": "Shampoo",
+          "bbox": [
+            52,
+            302,
+            106,
+            314
+          ],
+          "bbox_norm": [
+            63,
+            526,
+            129,
+            547
+          ],
+          "confidence": 0.9965164043928563,
+          "line_id": 6,
+          "block_id": "p1_b006",
+          "entity_label": null
+        },
+        {
+          "text": "34011110",
+          "bbox": [
+            224,
+            328,
+            280,
+            342
+          ],
+          "bbox_norm": [
+            272,
+            571,
+            340,
+            596
+          ],
+          "confidence": 0.9357532300501371,
+          "line_id": 7,
+          "block_id": "p1_b007",
+          "entity_label": null
+        },
+        {
+          "text": "5,000",
+          "bbox": [
+            388,
+            328,
+            422,
+            342
+          ],
+          "bbox_norm": [
+            471,
+            571,
+            513,
+            596
+          ],
+          "confidence": 0.9978327491481973,
+          "line_id": 8,
+          "block_id": "p1_b008",
+          "entity_label": null
+        },
+        {
+          "text": "Soap",
+          "bbox": [
+            52,
+            330,
+            82,
+            342
+          ],
+          "bbox_norm": [
+            63,
+            575,
+            100,
+            596
+          ],
+          "confidence": 0.9379865527153015,
+          "line_id": 9,
+          "block_id": "p1_b009",
+          "entity_label": null
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            40,
+            502,
+            69,
+            514
+          ],
+          "bbox_norm": [
+            49,
+            875,
+            84,
+            895
+          ],
+          "confidence": 0.9850079454304862,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "in",
+          "bbox": [
+            74,
+            502,
+            86,
+            514
+          ],
+          "bbox_norm": [
+            90,
+            875,
+            104,
+            895
+          ],
+          "confidence": 0.9850079454304862,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "words",
+          "bbox": [
+            91,
+            502,
+            120,
+            514
+          ],
+          "bbox_norm": [
+            111,
+            875,
+            146,
+            895
+          ],
+          "confidence": 0.9850079454304862,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Rupees",
+          "bbox": [
+            40,
+            520,
+            76,
+            532
+          ],
+          "bbox_norm": [
+            49,
+            906,
+            92,
+            927
+          ],
+          "confidence": 0.5230512864320146,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "One",
+          "bbox": [
+            83,
+            520,
+            101,
+            532
+          ],
+          "bbox_norm": [
+            101,
+            906,
+            123,
+            927
+          ],
+          "confidence": 0.5230512864320146,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Lakh",
+          "bbox": [
+            107,
+            520,
+            131,
+            532
+          ],
+          "bbox_norm": [
+            130,
+            906,
+            159,
+            927
+          ],
+          "confidence": 0.5230512864320146,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Filly",
+          "bbox": [
+            137,
+            520,
+            168,
+            532
+          ],
+          "bbox_norm": [
+            166,
+            906,
+            204,
+            927
+          ],
+          "confidence": 0.5230512864320146,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Seven",
+          "bbox": [
+            174,
+            520,
+            204,
+            532
+          ],
+          "bbox_norm": [
+            211,
+            906,
+            248,
+            927
+          ],
+          "confidence": 0.5230512864320146,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Thousand",
+          "bbox": [
+            210,
+            520,
+            259,
+            532
+          ],
+          "bbox_norm": [
+            255,
+            906,
+            315,
+            927
+          ],
+          "confidence": 0.5230512864320146,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Five",
+          "bbox": [
+            265,
+            520,
+            289,
+            532
+          ],
+          "bbox_norm": [
+            322,
+            906,
+            351,
+            927
+          ],
+          "confidence": 0.5230512864320146,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Hundred",
+          "bbox": [
+            295,
+            520,
+            338,
+            532
+          ],
+          "bbox_norm": [
+            358,
+            906,
+            411,
+            927
+          ],
+          "confidence": 0.5230512864320146,
+          "line_id": 10,
+          "block_id": "p1_b010",
+          "entity_label": null
+        },
+        {
+          "text": "Invoice",
+          "bbox": [
+            468,
+            114,
+            509,
+            126
+          ],
+          "bbox_norm": [
+            569,
+            199,
+            618,
+            220
+          ],
+          "confidence": 0.84739624663298,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "date",
+          "bbox": [
+            515,
+            114,
+            538,
+            126
+          ],
+          "bbox_norm": [
+            626,
+            199,
+            654,
+            220
+          ],
+          "confidence": 0.84739624663298,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Vijaya",
+          "bbox": [
+            578,
+            114,
+            612,
+            128
+          ],
+          "bbox_norm": [
+            702,
+            199,
+            744,
+            223
+          ],
+          "confidence": 0.9998074727770903,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Traders",
+          "bbox": [
+            618,
+            114,
+            657,
+            128
+          ],
+          "bbox_norm": [
+            751,
+            199,
+            798,
+            223
+          ],
+          "confidence": 0.9998074727770903,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Private",
+          "bbox": [
+            663,
+            114,
+            703,
+            128
+          ],
+          "bbox_norm": [
+            806,
+            199,
+            854,
+            223
+          ],
+          "confidence": 0.9998074727770903,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Limited",
+          "bbox": [
+            708,
+            114,
+            748,
+            128
+          ],
+          "bbox_norm": [
+            860,
+            199,
+            909,
+            223
+          ],
+          "confidence": 0.9998074727770903,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "30/06/2017",
+          "bbox": [
+            474,
+            132,
+            538,
+            144
+          ],
+          "bbox_norm": [
+            576,
+            230,
+            654,
+            251
+          ],
+          "confidence": 0.9975387887003624,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "5/1,Penthouse",
+          "bbox": [
+            578,
+            132,
+            659,
+            144
+          ],
+          "bbox_norm": [
+            702,
+            230,
+            801,
+            251
+          ],
+          "confidence": 0.8134507614682949,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "01,6th",
+          "bbox": [
+            665,
+            132,
+            702,
+            144
+          ],
+          "bbox_norm": [
+            808,
+            230,
+            853,
+            251
+          ],
+          "confidence": 0.8134507614682949,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Floor",
+          "bbox": [
+            703,
+            131,
+            735,
+            146
+          ],
+          "bbox_norm": [
+            854,
+            228,
+            893,
+            254
+          ],
+          "confidence": 0.3271210324880318,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Rich",
+          "bbox": [
+            736,
+            132,
+            762,
+            144
+          ],
+          "bbox_norm": [
+            894,
+            230,
+            926,
+            251
+          ],
+          "confidence": 0.6914316970845442,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Homes",
+          "bbox": [
+            576,
+            150,
+            613,
+            162
+          ],
+          "bbox_norm": [
+            700,
+            261,
+            745,
+            282
+          ],
+          "confidence": 0.5142162325022855,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "~parment",
+          "bbox": [
+            621,
+            150,
+            680,
+            162
+          ],
+          "bbox_norm": [
+            755,
+            261,
+            826,
+            282
+          ],
+          "confidence": 0.5142162325022855,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Richmond",
+          "bbox": [
+            686,
+            150,
+            743,
+            162
+          ],
+          "bbox_norm": [
+            834,
+            261,
+            903,
+            282
+          ],
+          "confidence": 0.812721895465837,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Road",
+          "bbox": [
+            750,
+            150,
+            778,
+            162
+          ],
+          "bbox_norm": [
+            911,
+            261,
+            945,
+            282
+          ],
+          "confidence": 0.812721895465837,
+          "line_id": 11,
+          "block_id": "p1_b011",
+          "entity_label": null
+        },
+        {
+          "text": "Due",
+          "bbox": [
+            486,
+            160,
+            506,
+            172
+          ],
+          "bbox_norm": [
+            591,
+            279,
+            615,
+            300
+          ],
+          "confidence": 0.7335051232296486,
+          "line_id": 12,
+          "block_id": "p1_b012",
+          "entity_label": null
+        },
+        {
+          "text": "date",
+          "bbox": [
+            512,
+            160,
+            538,
+            172
+          ],
+          "bbox_norm": [
+            622,
+            279,
+            654,
+            300
+          ],
+          "confidence": 0.7335051232296486,
+          "line_id": 12,
+          "block_id": "p1_b012",
+          "entity_label": null
+        },
+        {
+          "text": "Bengaluru;",
+          "bbox": [
+            577,
+            165,
+            638,
+            181
+          ],
+          "bbox_norm": [
+            701,
+            287,
+            775,
+            315
+          ],
+          "confidence": 0.664024822777028,
+          "line_id": 13,
+          "block_id": "p1_b013",
+          "entity_label": null
+        },
+        {
+          "text": "Karnataka",
+          "bbox": [
+            644,
+            165,
+            699,
+            181
+          ],
+          "bbox_norm": [
+            783,
+            287,
+            849,
+            315
+          ],
+          "confidence": 0.664024822777028,
+          "line_id": 13,
+          "block_id": "p1_b013",
+          "entity_label": null
+        },
+        {
+          "text": "560025",
+          "bbox": [
+            705,
+            165,
+            742,
+            181
+          ],
+          "bbox_norm": [
+            857,
+            287,
+            902,
+            315
+          ],
+          "confidence": 0.664024822777028,
+          "line_id": 13,
+          "block_id": "p1_b013",
+          "entity_label": null
+        },
+        {
+          "text": "14/07/2017",
+          "bbox": [
+            476,
+            176,
+            538,
+            188
+          ],
+          "bbox_norm": [
+            578,
+            307,
+            654,
+            328
+          ],
+          "confidence": 0.6717737864835692,
+          "line_id": 14,
+          "block_id": "p1_b014",
+          "entity_label": null
+        },
+        {
+          "text": "GSTIN",
+          "bbox": [
+            578,
+            181,
+            614,
+            196
+          ],
+          "bbox_norm": [
+            702,
+            315,
+            746,
+            341
+          ],
+          "confidence": 0.9720134874702875,
+          "line_id": 14,
+          "block_id": "p1_b014",
+          "entity_label": null
+        },
+        {
+          "text": "O4ARCPD98743125",
+          "bbox": [
+            621,
+            181,
+            729,
+            196
+          ],
+          "bbox_norm": [
+            755,
+            315,
+            886,
+            341
+          ],
+          "confidence": 0.9720134874702875,
+          "line_id": 14,
+          "block_id": "p1_b014",
+          "entity_label": null
+        },
+        {
+          "text": "Invoice",
+          "bbox": [
+            448,
+            204,
+            493,
+            216
+          ],
+          "bbox_norm": [
+            544,
+            355,
+            599,
+            376
+          ],
+          "confidence": 0.9722949969589735,
+          "line_id": 15,
+          "block_id": "p1_b015",
+          "entity_label": null
+        },
+        {
+          "text": "number",
+          "bbox": [
+            499,
+            204,
+            538,
+            216
+          ],
+          "bbox_norm": [
+            606,
+            355,
+            654,
+            376
+          ],
+          "confidence": 0.9722949969589735,
+          "line_id": 15,
+          "block_id": "p1_b015",
+          "entity_label": null
+        },
+        {
+          "text": "Unit",
+          "bbox": [
+            460,
+            274,
+            482,
+            286
+          ],
+          "bbox_norm": [
+            559,
+            477,
+            586,
+            498
+          ],
+          "confidence": 0.9293437310295519,
+          "line_id": 16,
+          "block_id": "p1_b016",
+          "entity_label": null
+        },
+        {
+          "text": "price",
+          "bbox": [
+            488,
+            274,
+            516,
+            286
+          ],
+          "bbox_norm": [
+            593,
+            477,
+            627,
+            498
+          ],
+          "confidence": 0.9293437310295519,
+          "line_id": 16,
+          "block_id": "p1_b016",
+          "entity_label": null
+        },
+        {
+          "text": "Tax",
+          "bbox": [
+            592,
+            274,
+            614,
+            286
+          ],
+          "bbox_norm": [
+            719,
+            477,
+            746,
+            498
+          ],
+          "confidence": 0.3704471079117059,
+          "line_id": 17,
+          "block_id": "p1_b017",
+          "entity_label": null
+        },
+        {
+          "text": "Amount",
+          "bbox": [
+            722,
+            274,
+            768,
+            286
+          ],
+          "bbox_norm": [
+            877,
+            477,
+            933,
+            498
+          ],
+          "confidence": 0.9643635597130937,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "10,000",
+          "bbox": [
+            386,
+            300,
+            426,
+            314
+          ],
+          "bbox_norm": [
+            469,
+            523,
+            518,
+            547
+          ],
+          "confidence": 0.9136391134910835,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "10.0U",
+          "bbox": [
+            484,
+            302,
+            516,
+            314
+          ],
+          "bbox_norm": [
+            588,
+            526,
+            627,
+            547
+          ],
+          "confidence": 0.2420834022738957,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "CGST",
+          "bbox": [
+            536,
+            302,
+            567,
+            314
+          ],
+          "bbox_norm": [
+            651,
+            526,
+            689,
+            547
+          ],
+          "confidence": 0.26031400837097135,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "14\"",
+          "bbox": [
+            575,
+            302,
+            598,
+            314
+          ],
+          "bbox_norm": [
+            699,
+            526,
+            727,
+            547
+          ],
+          "confidence": 0.26031400837097135,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "SGST",
+          "bbox": [
+            608,
+            300,
+            639,
+            314
+          ],
+          "bbox_norm": [
+            739,
+            523,
+            776,
+            547
+          ],
+          "confidence": 0.8232740055114591,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "149",
+          "bbox": [
+            647,
+            300,
+            670,
+            314
+          ],
+          "bbox_norm": [
+            786,
+            523,
+            814,
+            547
+          ],
+          "confidence": 0.8232740055114591,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "1,00,000.00",
+          "bbox": [
+            700,
+            300,
+            766,
+            314
+          ],
+          "bbox_norm": [
+            851,
+            523,
+            931,
+            547
+          ],
+          "confidence": 0.934330209983858,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "5.00",
+          "bbox": [
+            490,
+            328,
+            516,
+            342
+          ],
+          "bbox_norm": [
+            595,
+            571,
+            627,
+            596
+          ],
+          "confidence": 0.9880101084709167,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "CGST",
+          "bbox": [
+            542,
+            328,
+            574,
+            342
+          ],
+          "bbox_norm": [
+            659,
+            571,
+            697,
+            596
+          ],
+          "confidence": 0.49127233629574646,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "99",
+          "bbox": [
+            582,
+            328,
+            598,
+            342
+          ],
+          "bbox_norm": [
+            707,
+            571,
+            727,
+            596
+          ],
+          "confidence": 0.49127233629574646,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "SGST",
+          "bbox": [
+            608,
+            328,
+            640,
+            342
+          ],
+          "bbox_norm": [
+            739,
+            571,
+            778,
+            596
+          ],
+          "confidence": 0.4709773232394248,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "99",
+          "bbox": [
+            648,
+            328,
+            664,
+            342
+          ],
+          "bbox_norm": [
+            787,
+            571,
+            807,
+            596
+          ],
+          "confidence": 0.4709773232394248,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "25,000.00",
+          "bbox": [
+            710,
+            328,
+            766,
+            342
+          ],
+          "bbox_norm": [
+            863,
+            571,
+            931,
+            596
+          ],
+          "confidence": 0.9943682642023072,
+          "line_id": 18,
+          "block_id": "p1_b018",
+          "entity_label": null
+        },
+        {
+          "text": "Sub-tota",
+          "bbox": [
+            620,
+            374,
+            668,
+            386
+          ],
+          "bbox_norm": [
+            753,
+            652,
+            812,
+            672
+          ],
+          "confidence": 0.6932012711173214,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        },
+        {
+          "text": "{1,25,000.00",
+          "bbox": [
+            690,
+            374,
+            766,
+            388
+          ],
+          "bbox_norm": [
+            838,
+            652,
+            931,
+            676
+          ],
+          "confidence": 0.9371923290740706,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        },
+        {
+          "text": "CGST",
+          "bbox": [
+            636,
+            402,
+            670,
+            414
+          ],
+          "bbox_norm": [
+            773,
+            700,
+            814,
+            721
+          ],
+          "confidence": 0.997096836566925,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        },
+        {
+          "text": "{16,250.00",
+          "bbox": [
+            700,
+            402,
+            766,
+            416
+          ],
+          "bbox_norm": [
+            851,
+            700,
+            931,
+            725
+          ],
+          "confidence": 0.7307031606128106,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        },
+        {
+          "text": "3GST",
+          "bbox": [
+            638,
+            430,
+            670,
+            442
+          ],
+          "bbox_norm": [
+            775,
+            749,
+            814,
+            770
+          ],
+          "confidence": 0.6707234382629395,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        },
+        {
+          "text": "{16,250.00",
+          "bbox": [
+            700,
+            430,
+            766,
+            444
+          ],
+          "bbox_norm": [
+            851,
+            749,
+            931,
+            774
+          ],
+          "confidence": 0.7307031606128106,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            642,
+            458,
+            672,
+            470
+          ],
+          "bbox_norm": [
+            780,
+            798,
+            817,
+            819
+          ],
+          "confidence": 0.9999711048385961,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        },
+        {
+          "text": "{1,57,500.00",
+          "bbox": [
+            690,
+            458,
+            766,
+            472
+          ],
+          "bbox_norm": [
+            838,
+            798,
+            931,
+            822
+          ],
+          "confidence": 0.7895711514007555,
+          "line_id": 19,
+          "block_id": "p1_b019",
+          "entity_label": null
+        }
+      ],
+      "blocks": [
+        {
+          "id": "p1_b000",
+          "page_number": 1,
+          "reading_order": 0,
+          "block_type": "title",
+          "text": "Invoice",
+          "bbox": [
+            36,
+            55,
+            152,
+            85
+          ],
+          "bbox_norm": [
+            44,
+            96,
+            185,
+            148
+          ],
+          "confidence": 0.9999,
+          "word_count": 1,
+          "column_index": 0,
+          "importance_score": 0.9585,
+          "layoutlm_norm": 19.8081,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b001",
+          "page_number": 1,
+          "reading_order": 1,
+          "block_type": "paragraph",
+          "text": "Kantech Solutions Private Limited Ground Floor; Building 24 23 & 24 AMR Tech Park Internal Rd, Hongasandra",
+          "bbox": [
+            40,
+            114,
+            268,
+            162
+          ],
+          "bbox_norm": [
+            49,
+            199,
+            326,
+            282
+          ],
+          "confidence": 0.7517,
+          "word_count": 17,
+          "column_index": 0,
+          "importance_score": 0.8589,
+          "layoutlm_norm": 17.4439,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b002",
+          "page_number": 1,
+          "reading_order": 2,
+          "block_type": "header",
+          "text": "Bengaluru; Karnataka 560068",
+          "bbox": [
+            39,
+            165,
+            206,
+            181
+          ],
+          "bbox_norm": [
+            47,
+            287,
+            250,
+            315
+          ],
+          "confidence": 0.7484,
+          "word_count": 3,
+          "column_index": 0,
+          "importance_score": 0.9263,
+          "layoutlm_norm": 17.8286,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b003",
+          "page_number": 1,
+          "reading_order": 3,
+          "block_type": "header",
+          "text": "GSTIN O4ARCPD98743125",
+          "bbox": [
+            40,
+            181,
+            191,
+            196
+          ],
+          "bbox_norm": [
+            49,
+            315,
+            232,
+            341
+          ],
+          "confidence": 0.9608,
+          "word_count": 2,
+          "column_index": 0,
+          "importance_score": 0.9193,
+          "layoutlm_norm": 18.8273,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b004",
+          "page_number": 1,
+          "reading_order": 4,
+          "block_type": "paragraph",
+          "text": "Description",
+          "bbox": [
+            50,
+            274,
+            118,
+            286
+          ],
+          "bbox_norm": [
+            61,
+            477,
+            143,
+            498
+          ],
+          "confidence": 0.6772,
+          "word_count": 1,
+          "column_index": 0,
+          "importance_score": 0.7765,
+          "layoutlm_norm": 20.0233,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b005",
+          "page_number": 1,
+          "reading_order": 5,
+          "block_type": "header",
+          "text": "HSN 34011111",
+          "bbox": [
+            224,
+            274,
+            278,
+            314
+          ],
+          "bbox_norm": [
+            272,
+            477,
+            338,
+            547
+          ],
+          "confidence": 0.8298,
+          "word_count": 2,
+          "column_index": 0,
+          "importance_score": 0.9151,
+          "layoutlm_norm": 18.3298,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b006",
+          "page_number": 1,
+          "reading_order": 6,
+          "block_type": "paragraph",
+          "text": "Shampoo",
+          "bbox": [
+            52,
+            302,
+            106,
+            314
+          ],
+          "bbox_norm": [
+            63,
+            526,
+            129,
+            547
+          ],
+          "confidence": 0.9965,
+          "word_count": 1,
+          "column_index": 0,
+          "importance_score": 0.7814,
+          "layoutlm_norm": 19.2931,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b007",
+          "page_number": 1,
+          "reading_order": 7,
+          "block_type": "header",
+          "text": "34011110",
+          "bbox": [
+            224,
+            328,
+            280,
+            342
+          ],
+          "bbox_norm": [
+            272,
+            571,
+            340,
+            596
+          ],
+          "confidence": 0.9358,
+          "word_count": 1,
+          "column_index": 0,
+          "importance_score": 0.8935,
+          "layoutlm_norm": 19.1717,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b008",
+          "page_number": 1,
+          "reading_order": 8,
+          "block_type": "header",
+          "text": "5,000",
+          "bbox": [
+            388,
+            328,
+            422,
+            342
+          ],
+          "bbox_norm": [
+            471,
+            571,
+            513,
+            596
+          ],
+          "confidence": 0.9978,
+          "word_count": 1,
+          "column_index": 0,
+          "importance_score": 0.879,
+          "layoutlm_norm": 18.8406,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b009",
+          "page_number": 1,
+          "reading_order": 9,
+          "block_type": "paragraph",
+          "text": "Soap",
+          "bbox": [
+            52,
+            330,
+            82,
+            342
+          ],
+          "bbox_norm": [
+            63,
+            575,
+            100,
+            596
+          ],
+          "confidence": 0.938,
+          "word_count": 1,
+          "column_index": 0,
+          "importance_score": 0.7695,
+          "layoutlm_norm": 19.9583,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b010",
+          "page_number": 1,
+          "reading_order": 10,
+          "block_type": "paragraph",
+          "text": "Total in words Rupees One Lakh Filly Seven Thousand Five Hundred",
+          "bbox": [
+            40,
+            502,
+            338,
+            532
+          ],
+          "bbox_norm": [
+            49,
+            875,
+            411,
+            927
+          ],
+          "confidence": 0.649,
+          "word_count": 11,
+          "column_index": 0,
+          "importance_score": 0.791,
+          "layoutlm_norm": 17.4367,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b011",
+          "page_number": 1,
+          "reading_order": 11,
+          "block_type": "paragraph",
+          "text": "Invoice date Vijaya Traders Private Limited 30/06/2017 5/1,Penthouse 01,6th Floor Rich Homes ~parment Richmond Road",
+          "bbox": [
+            468,
+            114,
+            778,
+            162
+          ],
+          "bbox_norm": [
+            569,
+            199,
+            945,
+            282
+          ],
+          "confidence": 0.7994,
+          "word_count": 15,
+          "column_index": 1,
+          "importance_score": 0.8569,
+          "layoutlm_norm": 17.2807,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b012",
+          "page_number": 1,
+          "reading_order": 12,
+          "block_type": "paragraph",
+          "text": "Due date",
+          "bbox": [
+            486,
+            160,
+            538,
+            172
+          ],
+          "bbox_norm": [
+            591,
+            279,
+            654,
+            300
+          ],
+          "confidence": 0.7335,
+          "word_count": 2,
+          "column_index": 1,
+          "importance_score": 0.7845,
+          "layoutlm_norm": 19.0195,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b013",
+          "page_number": 1,
+          "reading_order": 13,
+          "block_type": "header",
+          "text": "Bengaluru; Karnataka 560025",
+          "bbox": [
+            577,
+            165,
+            742,
+            181
+          ],
+          "bbox_norm": [
+            701,
+            287,
+            902,
+            315
+          ],
+          "confidence": 0.664,
+          "word_count": 3,
+          "column_index": 1,
+          "importance_score": 0.9233,
+          "layoutlm_norm": 17.9771,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b014",
+          "page_number": 1,
+          "reading_order": 14,
+          "block_type": "header",
+          "text": "14/07/2017 GSTIN O4ARCPD98743125",
+          "bbox": [
+            476,
+            176,
+            729,
+            196
+          ],
+          "bbox_norm": [
+            578,
+            307,
+            886,
+            341
+          ],
+          "confidence": 0.8719,
+          "word_count": 3,
+          "column_index": 1,
+          "importance_score": 0.9244,
+          "layoutlm_norm": 17.8172,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b015",
+          "page_number": 1,
+          "reading_order": 15,
+          "block_type": "paragraph",
+          "text": "Invoice number",
+          "bbox": [
+            448,
+            204,
+            538,
+            216
+          ],
+          "bbox_norm": [
+            544,
+            355,
+            654,
+            376
+          ],
+          "confidence": 0.9723,
+          "word_count": 2,
+          "column_index": 1,
+          "importance_score": 0.7836,
+          "layoutlm_norm": 18.8485,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b016",
+          "page_number": 1,
+          "reading_order": 16,
+          "block_type": "paragraph",
+          "text": "Unit price",
+          "bbox": [
+            460,
+            274,
+            516,
+            286
+          ],
+          "bbox_norm": [
+            559,
+            477,
+            627,
+            498
+          ],
+          "confidence": 0.9293,
+          "word_count": 2,
+          "column_index": 1,
+          "importance_score": 0.781,
+          "layoutlm_norm": 19.3731,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b017",
+          "page_number": 1,
+          "reading_order": 17,
+          "block_type": "paragraph",
+          "text": "Tax",
+          "bbox": [
+            592,
+            274,
+            614,
+            286
+          ],
+          "bbox_norm": [
+            719,
+            477,
+            746,
+            498
+          ],
+          "confidence": 0.3704,
+          "word_count": 1,
+          "column_index": 1,
+          "importance_score": 0.7809,
+          "layoutlm_norm": 20.6515,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b018",
+          "page_number": 1,
+          "reading_order": 18,
+          "block_type": "paragraph",
+          "text": "Amount 10,000 10.0U CGST 14\" SGST 149 1,00,000.00 5.00 CGST 99 SGST 99 25,000.00",
+          "bbox": [
+            386,
+            274,
+            768,
+            342
+          ],
+          "bbox_norm": [
+            469,
+            477,
+            933,
+            596
+          ],
+          "confidence": 0.652,
+          "word_count": 14,
+          "column_index": 1,
+          "importance_score": 0.8318,
+          "layoutlm_norm": 17.1786,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        },
+        {
+          "id": "p1_b019",
+          "page_number": 1,
+          "reading_order": 19,
+          "block_type": "paragraph",
+          "text": "Sub-tota {1,25,000.00 CGST {16,250.00 3GST {16,250.00 Total {1,57,500.00",
+          "bbox": [
+            620,
+            374,
+            766,
+            472
+          ],
+          "bbox_norm": [
+            753,
+            652,
+            931,
+            822
+          ],
+          "confidence": 0.8186,
+          "word_count": 8,
+          "column_index": 1,
+          "importance_score": 0.7935,
+          "layoutlm_norm": 17.6224,
+          "key": null,
+          "value": null,
+          "entity_label": null
+        }
+      ],
+      "key_values": [
+        {
+          "key": "Kantech Solutions Private Limited",
+          "value": "Invoice date Vijaya Traders Private Limited",
+          "page_number": 1,
+          "block_id": "p1_kv_adj_1",
+          "bbox": [
+            40,
+            114,
+            748,
+            128
+          ],
+          "bbox_norm": [
+            49,
+            199,
+            909,
+            223
+          ],
+          "confidence": 0.8322
+        },
+        {
+          "key": "GSTIN O4ARCPD98743125",
+          "value": "14/07/2017 GSTIN O4ARCPD98743125",
+          "page_number": 1,
+          "block_id": "p1_kv_adj_5",
+          "bbox": [
+            40,
+            176,
+            729,
+            196
+          ],
+          "bbox_norm": [
+            49,
+            307,
+            886,
+            341
+          ],
+          "confidence": 0.9164
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p1_tbl_1",
+          "page_number": 1,
+          "rows": [
+            [
+              "Description",
+              "HSN",
+              "Unit price",
+              "Tax",
+              "Amount"
+            ],
+            [
+              "Shampoo",
+              "34011111",
+              "10,000 10.0U CGST 14\" SGST 149 1,00,000.00"
+            ],
+            [
+              "Soap",
+              "34011110",
+              "5,000",
+              "5.00 CGST 99 SGST 99 25,000.00"
+            ]
+          ],
+          "bbox": [
+            50,
+            274,
+            768,
+            342
+          ],
+          "bbox_norm": [
+            61,
+            477,
+            933,
+            596
+          ]
+        }
+      ]
+    }
+  ],
+  "key_values": [
+    {
+      "key": "Kantech Solutions Private Limited",
+      "value": "Invoice date Vijaya Traders Private Limited",
+      "page_number": 1,
+      "block_id": "p1_kv_adj_1",
+      "bbox": [
+        40,
+        114,
+        748,
+        128
+      ],
+      "bbox_norm": [
+        49,
+        199,
+        909,
+        223
+      ],
+      "confidence": 0.8322
+    },
+    {
+      "key": "GSTIN O4ARCPD98743125",
+      "value": "14/07/2017 GSTIN O4ARCPD98743125",
+      "page_number": 1,
+      "block_id": "p1_kv_adj_5",
+      "bbox": [
+        40,
+        176,
+        729,
+        196
+      ],
+      "bbox_norm": [
+        49,
+        307,
+        886,
+        341
+      ],
+      "confidence": 0.9164
+    }
+  ],
+  "combined_text": "[Page 1 - SampleInvoice.png]\nInvoice\n\nKantech Solutions Private Limited Ground Floor; Building 24 23 & 24 AMR Tech Park Internal Rd, Hongasandra\n\nBengaluru; Karnataka 560068\n\nGSTIN O4ARCPD98743125\n\nDescription\n\nHSN 34011111\n\nShampoo\n\n34011110\n\n5,000\n\nSoap\n\nTotal in words Rupees One Lakh Filly Seven Thousand Five Hundred\n\nInvoice date Vijaya Traders Private Limited 30/06/2017 5/1,Penthouse 01,6th Floor Rich Homes ~parment Richmond Road\n\nDue date\n\nBengaluru; Karnataka 560025\n\n14/07/2017 GSTIN O4ARCPD98743125\n\nInvoice number\n\nUnit price\n\nTax\n\nAmount 10,000 10.0U CGST 14\" SGST 149 1,00,000.00 5.00 CGST 99 SGST 99 25,000.00\n\nSub-tota {1,25,000.00 CGST {16,250.00 3GST {16,250.00 Total {1,57,500.00",
+  "summary": {
+    "model_used": "builtin:layout-extractive (LayoutLMv3-weighted)",
+    "method": "layout-extractive",
+    "overview": "Kantech Solutions Private Limited Ground Floor; Building 24 23 & 24 AMR Tech Park Internal Rd, Hongasandra Total in words Rupees One Lakh Filly Seven Thousand Five Hundred Invoice date Vijaya Traders Private Limited 30/06/2017 5/1,Penthouse 01,6th Floor Rich Homes ~parment Richmond Road Amount 10,000 10.0U CGST 14\" SGST 149 1,00,000.00 5.00 CGST 99 SGST 99 25,000.00 Sub-tota {1,25,000.00 CGST {16,250.00 3GST {16,250.00 Total {1,57,500.00",
+    "key_points": [
+      "[Page 1] Kantech Solutions Private Limited Ground Floor; Building 24 23 & 24 AMR Tech Park Internal Rd, Hongasandra",
+      "[Page 1] Invoice date Vijaya Traders Private Limited 30/06/2017 5/1,Penthouse 01,6th Floor Rich Homes ~parment Richmond Road",
+      "[Page 1] Sub-tota {1,25,000.00 CGST {16,250.00 3GST {16,250.00 Total {1,57,500.00",
+      "[Page 1] Amount 10,000 10.0U CGST 14\" SGST 149 1,00,000.00 5.00 CGST 99 SGST 99 25,000.00",
+      "[Page 1] Total in words Rupees One Lakh Filly Seven Thousand Five Hundred"
+    ],
+    "section_summaries": [
+      {
+        "section": "Invoice",
+        "page": 1,
+        "summary": "Kantech Solutions Private Limited Ground Floor; Building 24 23 & 24 AMR Tech Park Internal Rd, Hongasandra",
+        "block_count": 1
+      },
+      {
+        "section": "GSTIN O4ARCPD98743125",
+        "page": 1,
+        "summary": "Description",
+        "block_count": 1
+      },
+      {
+        "section": "HSN 34011111",
+        "page": 1,
+        "summary": "Shampoo",
+        "block_count": 1
+      },
+      {
+        "section": "5,000",
+        "page": 1,
+        "summary": "Soap Total in words Rupees One Lakh Filly Seven Thousand Five Hundred Invoice date Vijaya Traders Private Limited 30/06/2017 5/1,Penthouse 01,6th Floor Rich Homes ~parment Richmond Road Due date",
+        "block_count": 4
+      },
+      {
+        "section": "14/07/2017 GSTIN O4ARCPD98743125",
+        "page": 1,
+        "summary": "Invoice number Unit price Tax Amount 10,000 10.0U CGST 14\" SGST 149 1,00,000.00 5.00 CGST 99 SGST 99 25,000.00 Sub-tota {1,25,000.00 CGST {16,250.00 3GST {16,250.00 Total {1,57,500.00",
+        "block_count": 5
+      }
+    ],
+    "metadata_highlights": [
+      {
+        "key": "Kantech Solutions Private Limited",
+        "value": "Invoice date Vijaya Traders Private Limited",
+        "page": "1"
+      },
+      {
+        "key": "GSTIN O4ARCPD98743125",
+        "value": "14/07/2017 GSTIN O4ARCPD98743125",
+        "page": "1"
+      }
+    ],
+    "stats": {
+      "candidate_sentences": 5,
+      "selected_sentences": 5,
+      "sections_found": 5,
+      "header_terms_used": 12
+    }
+  },
+  "export_paths": {}
+}
