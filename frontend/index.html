@@ -267,8 +267,8 @@
           <div class="card qa-main">
             <div class="qa-header">
               <div>
-                <h2>Ask Questions About Your Documents</h2>
-                <p class="muted small">Answers use LayoutLMv3 embeddings, layout structure, and Key-Value extraction with visual bounding-box citations.</p>
+                <h2>Ask Questions</h2>
+                <p class="muted small">Ask in plain English. Sources stay neatly tucked away until you want to inspect the page.</p>
               </div>
               <div class="qa-scope">
                 <label class="inline-label">
@@ -281,29 +281,32 @@
               </div>
             </div>
 
-            <div class="suggested-prompts" id="suggestedPrompts">
-              <button class="chip" data-q="What is this document about?">What is this document about?</button>
-              <button class="chip" data-q="What is the date?">What is the date?</button>
-              <button class="chip" data-q="What is the total amount?">What is the total amount?</button>
-              <button class="chip" data-q="Who is listed or involved?">Who is listed?</button>
-            </div>
+            <div class="suggested-prompts" id="suggestedPrompts"></div>
 
             <div class="qa-thread" id="qaThread">
-              <div class="empty-state">Ask a question below to get a grounded answer with page &amp; bounding-box citations.</div>
+              <div class="qa-welcome">
+                <div class="qa-welcome-title">Ask anything about your document</div>
+                <div class="qa-welcome-sub">Try a suggestion above or type a question like <em>"What is the total amount?"</em> or <em>"Which products are listed?"</em></div>
+              </div>
             </div>
 
             <form class="qa-form" id="qaForm">
-              <input type="text" id="qaInput" placeholder="Ask anything about the uploaded document(s)..." required />
+              <input type="text" id="qaInput" placeholder="Ask a question about this document..." required autocomplete="off" />
               <button type="submit" class="btn btn-primary" id="qaSubmitBtn">Ask</button>
             </form>
           </div>
 
           <div class="card qa-side">
-            <h3>Active QA Engine</h3>
-            <div id="qaModelInfo" class="muted small"></div>
-            <div class="inspector-divider"></div>
-            <h3>Recent Q&amp;A History</h3>
+            <div class="qa-side-head">
+              <h3>Recent Questions</h3>
+              <button class="link-btn" id="newChatBtn" type="button">Clear Chat</button>
+            </div>
             <div id="qaHistoryList" class="qa-history-list"></div>
+            <div class="inspector-divider"></div>
+            <details class="engine-details">
+              <summary class="muted small">Engine details</summary>
+              <div id="qaModelInfo" class="muted small mt-6"></div>
+            </details>
           </div>
         </div>
       </section>
