@@ -125,6 +125,7 @@ async function selectDocument(docId, switchToTab = null) {
     renderLayoutViewer();
     renderSummary();
     renderStructuredData();
+    renderSuggestedPrompts();
     loadQaHistory();
 
     if (switchToTab) switchTab(switchToTab);
@@ -542,14 +543,95 @@ $("resummarizeBtn").addEventListener("click", async () => {
 });
 
 /* -------------------------------------------------------------------------
- * Question Answering
+ * Question Answering (Human-Friendly Conversational UI)
  * ------------------------------------------------------------------------- */
-document.querySelectorAll("#suggestedPrompts .chip").forEach((c) => {
-  c.addEventListener("click", () => {
-    $("qaInput").value = c.dataset.q;
-    $("qaForm").dispatchEvent(new Event("submit"));
+function formatInlineMarkdown(raw) {
+  let s = escapeHtml(raw);
+  s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  s = s.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+  return s;
+}
+
+function renderReadableAnswer(text) {
+  const lines = String(text || "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  if (!lines.length) return "<p>No answer generated.</p>";
+
+  let html = "";
+  let inList = false;
+  for (const line of lines) {
+    if (line.startsWith("- ") || line.startsWith("• ")) {
+      if (!inList) {
+        html += `<ul class="qa-answer-list">`;
+        inList = true;
+      }
+      html += `<li>${formatInlineMarkdown(line.slice(2))}</li>`;
+    } else {
+      if (inList) {
+        html += `</ul>`;
+        inList = false;
+      }
+      html += `<p>${formatInlineMarkdown(line)}</p>`;
+    }
+  }
+  if (inList) html += `</ul>`;
+  return html;
+}
+
+function confidenceLabel(conf) {
+  const pct = Math.round((conf || 0) * 100);
+  if (pct >= 80) return { label: "High confidence", cls: "high" };
+  if (pct >= 55) return { label: "Good match", cls: "med" };
+  if (pct > 0) return { label: "Best guess", cls: "low" };
+  return { label: "Not found", cls: "low" };
+}
+
+function stripMarkdown(text) {
+  return String(text || "").replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1");
+}
+
+function renderSuggestedPrompts() {
+  const box = $("suggestedPrompts");
+  if (!box) return;
+  const doc = state.activeDoc;
+  const combined = doc ? ((doc.title || "") + " " + (doc.combined_text || "")).toLowerCase() : "";
+  const isInvoice = doc && (combined.includes("invoice") || combined.includes("sub-total") || combined.includes("subtotal"));
+
+  const prompts = isInvoice
+    ? [
+        "What is this document?",
+        "What is the total amount?",
+        "Which products are listed?",
+        "What is the invoice date?",
+        "What is the tax breakdown?",
+        "Who is listed?",
+      ]
+    : [
+        "What is this document about?",
+        "What are the key points?",
+        "Who prepared this?",
+        "What dates are mentioned?",
+      ];
+
+  box.innerHTML = prompts
+    .map((p) => `<button type="button" class="chip" data-q="${escapeHtml(p)}">${escapeHtml(p)}</button>`)
+    .join("");
+  box.querySelectorAll(".chip").forEach((c) => {
+    c.addEventListener("click", () => {
+      $("qaInput").value = c.dataset.q;
+      $("qaForm").dispatchEvent(new Event("submit"));
+    });
   });
-});
+}
+
+function resetQaWelcome() {
+  $("qaThread").innerHTML = `
+    <div class="qa-welcome">
+      <div class="qa-welcome-title">Ask anything about your document</div>
+      <div class="qa-welcome-sub">Try a suggestion above or type a plain-English question like <em>"What is the total amount?"</em> or <em>"Which products are listed?"</em></div>
+    </div>`;
+}
+
+$("newChatBtn").addEventListener("click", resetQaWelcome);
 
 $("qaForm").addEventListener("submit", async (e) => {
   e.preventDefault();
@@ -557,7 +639,7 @@ $("qaForm").addEventListener("submit", async (e) => {
   if (!question) return;
 
   const scope = $("qaScopeSelect").value;
-  let payload = { question, top_k: 4 };
+  let payload = { question, top_k: 3 };
   if (scope === "all") {
     if (!state.docs.length) {
       toast("Upload a document first.", "error");
@@ -573,7 +655,9 @@ $("qaForm").addEventListener("submit", async (e) => {
   }
 
   const thread = $("qaThread");
-  if (thread.querySelector(".empty-state")) thread.innerHTML = "";
+  if (thread.querySelector(".qa-welcome") || thread.querySelector(".empty-state")) {
+    thread.innerHTML = "";
+  }
 
   const userDiv = document.createElement("div");
   userDiv.className = "qa-msg user";
@@ -581,8 +665,8 @@ $("qaForm").addEventListener("submit", async (e) => {
   thread.appendChild(userDiv);
 
   const waitDiv = document.createElement("div");
-  waitDiv.className = "qa-msg assistant muted";
-  waitDiv.textContent = "Searching layout blocks & LayoutLMv3 embeddings...";
+  waitDiv.className = "qa-msg assistant";
+  waitDiv.innerHTML = `<div class="qa-typing"><div class="spinner" style="width:16px;height:16px;border-width:2px"></div> Reading document...</div>`;
   thread.appendChild(waitDiv);
   thread.scrollTop = thread.scrollHeight;
 
@@ -596,32 +680,65 @@ $("qaForm").addEventListener("submit", async (e) => {
       body: JSON.stringify(payload),
     });
 
-    const confPct = Math.round((resp.confidence || 0) * 100);
-    const citesHtml = (resp.citations || [])
+    const conf = confidenceLabel(resp.confidence);
+    const cites = resp.citations || [];
+    const citesHtml = cites
       .map(
         (c, i) => `
         <div class="citation-card" data-doc="${escapeHtml(resp.doc_id)}" data-page="${c.page_number}" data-bid="${escapeHtml(c.block_id)}">
-          <div>
-            <strong>Source #${i + 1}</strong> &bull;
-            <span class="badge badge-info">Page ${c.page_number}</span>
-            <span class="badge badge-gray">${escapeHtml(c.block_type)}</span>
-            <span class="muted">score ${c.score} &bull; click to highlight on page</span>
+          <div class="citation-head">
+            <span>Source ${i + 1} &middot; Page ${c.page_number}</span>
+            <span>Highlight on page &rarr;</span>
           </div>
-          <div class="mt-6">${escapeHtml(c.snippet)}</div>
+          <div class="citation-snippet">${escapeHtml(c.snippet)}</div>
         </div>`
       )
       .join("");
 
-    waitDiv.className = "qa-msg assistant";
+    const sourceToggleHtml = cites.length
+      ? `<button type="button" class="qa-action-btn toggle-sources-btn">&#9656; View source${cites.length > 1 ? `s (${cites.length})` : ""}</button>`
+      : "";
+
     waitDiv.innerHTML = `
-      <div class="qa-answer-text">${escapeHtml(resp.answer)}</div>
-      <div class="qa-meta-row">
-        <span class="badge ${confPct >= 65 ? "badge-ok" : "badge-warn"}">Confidence ${confPct}%</span>
-        <span>Method: <code>${escapeHtml(resp.method)}</code></span>
-        <span>Model: <code>${escapeHtml(resp.model_used)}</code></span>
+      <div class="qa-answer-text">${renderReadableAnswer(resp.answer)}</div>
+      <div class="qa-footer-row">
+        <div class="qa-footer-left">
+          <span class="qa-conf-pill ${conf.cls}">${conf.label}</span>
+          ${sourceToggleHtml}
+        </div>
+        <div class="qa-footer-right">
+          <button type="button" class="qa-action-btn copy-answer-btn">Copy</button>
+        </div>
       </div>
-      <div class="citations-list">${citesHtml}</div>
+      ${cites.length ? `<div class="qa-sources-drawer" hidden>${citesHtml}</div>` : ""}
     `;
+
+    const toggleBtn = waitDiv.querySelector(".toggle-sources-btn");
+    const drawer = waitDiv.querySelector(".qa-sources-drawer");
+    if (toggleBtn && drawer) {
+      toggleBtn.addEventListener("click", () => {
+        const opening = drawer.hidden;
+        drawer.hidden = !opening;
+        toggleBtn.classList.toggle("active", opening);
+        toggleBtn.innerHTML = opening
+          ? `&#9662; Hide source${cites.length > 1 ? `s (${cites.length})` : ""}`
+          : `&#9656; View source${cites.length > 1 ? `s (${cites.length})` : ""}`;
+        thread.scrollTop = thread.scrollHeight;
+      });
+    }
+
+    const copyBtn = waitDiv.querySelector(".copy-answer-btn");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(stripMarkdown(resp.answer));
+          copyBtn.textContent = "Copied!";
+          setTimeout(() => (copyBtn.textContent = "Copy"), 1500);
+        } catch (_) {
+          toast("Could not copy automatically.", "error");
+        }
+      });
+    }
 
     waitDiv.querySelectorAll(".citation-card").forEach((card) => {
       card.addEventListener("click", async () => {
@@ -641,8 +758,7 @@ $("qaForm").addEventListener("submit", async (e) => {
 
     loadQaHistory();
   } catch (err) {
-    waitDiv.className = "qa-msg assistant";
-    waitDiv.innerHTML = `<span style="color:#dc2626">${escapeHtml(err.message)}</span>`;
+    waitDiv.innerHTML = `<div class="qa-answer-text" style="color:#dc2626">${escapeHtml(err.message)}</div>`;
   } finally {
     $("qaSubmitBtn").disabled = false;
     thread.scrollTop = thread.scrollHeight;
@@ -651,7 +767,7 @@ $("qaForm").addEventListener("submit", async (e) => {
 
 async function loadQaHistory() {
   try {
-    const q = state.activeDoc ? `?doc_id=${encodeURIComponent(state.activeDoc.doc_id)}&limit=15` : "?limit=15";
+    const q = state.activeDoc ? `?doc_id=${encodeURIComponent(state.activeDoc.doc_id)}&limit=12` : "?limit=12";
     const data = await apiFetch(`/api/qa/history${q}`);
     const list = $("qaHistoryList");
     if (!data.history || !data.history.length) {
@@ -661,12 +777,18 @@ async function loadQaHistory() {
     list.innerHTML = data.history
       .map(
         (h) => `
-        <div class="hist-item">
-          <div><strong>Q:</strong> ${escapeHtml(h.question)}</div>
-          <div class="mt-6 muted"><strong>A:</strong> ${escapeHtml(h.answer.slice(0, 140))}</div>
+        <div class="hist-item" data-q="${escapeHtml(h.question)}" title="Click to ask again">
+          <div class="hist-q">${escapeHtml(h.question)}</div>
+          <div class="hist-a">${escapeHtml(stripMarkdown(h.answer).slice(0, 110))}</div>
         </div>`
       )
       .join("");
+    list.querySelectorAll(".hist-item").forEach((el) => {
+      el.addEventListener("click", () => {
+        $("qaInput").value = el.dataset.q;
+        $("qaForm").dispatchEvent(new Event("submit"));
+      });
+    });
   } catch (_) {}
 }
 
@@ -905,6 +1027,7 @@ $("clearCacheBtn").addEventListener("click", async () => {
  * ------------------------------------------------------------------------- */
 (async function init() {
   await Promise.all([loadSettings(), loadDocumentList()]);
+  renderSuggestedPrompts();
   if (state.docs.length > 0 && !state.activeDoc) {
     await selectDocument(state.docs[0].doc_id);
   }
